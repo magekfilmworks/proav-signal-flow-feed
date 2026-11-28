@@ -5,15 +5,13 @@
       "key": "adobe",
       "label": "Adobe",
       "match": "adobe|premiere ?pro|after effects|firefly",
-      "tags": [
-        "premierepro"
-      ],
       "newsroom": [
         "https://blog.adobe.com/en/topics/video",
         "https://blog.adobe.com/en/topics/3d-ar-vr"
       ],
       "direct": true,
-      "items": []
+      "items": [],
+      "owner_note": "Owner rule: on every Adobe item that is about Premiere Pro (new features, releases, workflows, integrations), add \"tags\": [\"premierepro\"] to that item. Items not about Premiere Pro get no tag. Pull only Adobe's own blog posts (blog.adobe.com), dated, never trade coverage. Keep this field unchanged."
     },
     {
       "key": "blackmagic",
