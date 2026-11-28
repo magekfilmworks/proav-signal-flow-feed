@@ -72,10 +72,10 @@
           "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-02",
           "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
+          "name": "LDI 2026",
+          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
           "place": "Las Vegas"
         },
         {
@@ -124,6 +124,13 @@
           "url": "https://millumin.com/nyc/"
         },
         {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "name": "ISE 2027",
+          "note": "Integrated Systems Europe, dates from iseurope.org.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
           "date": "2027-02-11",
           "end": "2027-02-13",
           "kind": "class",
@@ -131,14 +138,28 @@
           "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
+          "place": "Venue not yet stated"
         }
-      ],
-      "open_questions": [
-        "Fetching now works. Barco portal and all barco.com pages returned client_error, so Barco is left out; PixelHue returned ROBOTS_UNREACHABLE.",
-        "Panasonic detail pages (eww.pass.panasonic.co.jp) returned ROBOTS_UNREACHABLE, so KAIROS 2.1.7 and the LED Color Adjustment firmware use the What's New listing date and title only.",
-        "Blackmagic /media/ and release archive render no entries and dated release probes were empty; release-notes versions (ATEM 11.0.1, HyperDeck 9.0.2, Videohub 11.0.1, Resolve 21.2, Camera 10.3.4) were already covered and are undated. Cloud Store 2.1.1 is undated, so not reported.",
-        "SMPTE ST 2110 blog (newest Nov 19) and AWS Media Services blog (newest Mar 2, 2026) had nothing new. NovaStar and Analog Way news had nothing dated inside the window.",
-        "Evolve class years are inferred. Pixera also lists \"December 7-9 Orlando\" with no year; list order suggests Dec 2027, so the Feb 11-13, 2027 Las Vegas session is kept as the next one. Encore3 and PixelHue Level 2 pages show out of stock with no sessions, so they are left out."
       ]
     },
     {
@@ -227,11 +248,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "All page fetches failed again this run (permission request unanswered): Panasonic What's New, SMPTE ST 2110 blog, AWS Media Services blog, Blackmagic /media/ and release-notes, Barco portal (left out per portal rule), Analog Way news and Academy sessions, PixelHue, NovaStar, Evolve Academy. WebSearch returns no dates, so nothing could be verified.",
-        "Coming up entries are carried forward unchanged from Nov 26 (none has started); Analog Way Buford seat status and Evolve sessions were not re-checked. Evolve class years remain inferred.",
-        "vendors.json was not changed this run."
       ]
     },
     {
@@ -320,11 +336,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "All WebFetch calls failed this run (permission request unanswered): Panasonic What's New, SMPTE ST 2110 blog, AWS Media Services blog, Blackmagic /media/ and release URLs, Barco portal, Analog Way news center and Academy sessions, PixelHue, NovaStar. WebSearch returns titles and URLs without dates, so nothing could be dated or verified. Barco left out per portal rule.",
-        "Coming up entries are carried forward unchanged from Nov 25 (none has started); Analog Way Buford seat status and Evolve sessions were not re-checked. Evolve class years remain inferred.",
-        "vendors.json was not changed this run."
       ]
     },
     {
@@ -413,12 +424,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "Re-checked Nov 25: Panasonic What's New (newest Nov 19 FAQ; Nov 17 AU-SHX1/AU-LPU1 and firmware entries), SMPTE ST 2110 blog (newest Nov 19, Content Provenance and Authenticity post), AWS Media Services blog (newest listed is a March 2026 roundup) and NovaStar news (no dated in-window posts) had nothing dated Nov 23-25. Blackmagic /media/ returned no dated entries.",
-        "Could not be read this run (client error): Barco portal, PixelHue news, Analog Way news center. Barco left out per portal rule.",
-        "Coming up classes are carried forward unchanged from Nov 24 (none has started); session changes and seat status were not re-checked. Evolve class years remain inferred.",
-        "vendors.json was not changed this run."
       ]
     },
     {
@@ -507,11 +512,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "Every WebFetch this run failed (permission request unanswered): Barco portal (could not be read), Blackmagic news/release notes, Panasonic What's New, SMPTE ST 2110 blog, AWS Media Services blog, Analog Way / PixelHue / NovaStar newsrooms, Evolve Academy and Analog Way Academy. Only web search was usable, and it returned no dated in-window news.",
-        "Coming up classes are carried forward unchanged from Nov 23 (none has started); session changes and seat status were not re-checked. Evolve class years remain inferred.",
-        "vendors.json was not changed this run."
       ]
     },
     {
@@ -601,11 +601,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "Every WebFetch this run failed (permission request unanswered): Barco portal, Blackmagic news/release pages and release notes, Panasonic What's New, SMPTE ST 2110 blog, AWS Media Services blog, Analog Way / PixelHue / NovaStar newsrooms, Evolve Academy and Analog Way Academy pages. Nothing was confirmed for those sources; the Barco portal could not be read.",
-        "Coming up list is carried forward unchanged from Nov 22 (no class has started); session changes and seat status were not re-checked, and Evolve class years remain inferred.",
-        "Web search found no dated in-window news for Barco, Analog Way, PixelHue or NovaStar."
       ]
     },
     {
@@ -694,11 +689,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "This run's page fetches were all refused (permission prompt unanswered), so the Barco portal, Blackmagic news and release-notes pages, Panasonic What's New, SMPTE ST 2110 blog, AWS Media Services blog, Analog Way / PixelHue / NovaStar newsrooms and the Evolve Academy and Analog Way Academy class pages could not be read. Only web search results were used; nothing was confirmed for Barco, Blackmagic, Panasonic, SMPTE or AWS.",
-        "Coming up classes are carried forward unchanged from the Nov 21 entry (none has started); session changes, seat status and cancellations were not re-checked today. Evolve class years remain inferred.",
-        "Searches turned up no in-window vendor news for the four screen-processing vendors."
       ]
     },
     {
@@ -804,13 +794,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "Barco portal (filtered view and Live Events page) returned client_error again; no Barco items. Barco's ENCORE3 article page was not retried.",
-        "Blackmagic Design: the news page returned only menus and release probes for Nov 19–21 had no content (20261119-01 loaded as a menu-only page, the others errored); no release dates could be confirmed. Release-notes summary shows ATEM Switchers 11.0.1, HyperDeck 9.0.2, Converters 12.4.2, Videohub 11.0.1, Desktop Video 16.5, DaVinci Resolve 21.2 and Blackmagic Camera 10.3.4, but without dates, so none are reported.",
-        "No in-window news from Analog Way (newest entries are event pages for LDI and ISE 2027 and a Nov 6 customer story), PixelHue (newest press release Aug 14), NovaStar (news page shows no 2026 entries), Panasonic (Nov 19 entry is an FAQ addition; other newest entries are Nov 17 and already covered), SMPTE ST 2110 blog (newest post Nov 19, already covered) or the AWS Media Services blog (newest post Mar 2, 2026).",
-        "Evolve Academy: Encore3 Certified Specialist and PixelHue Level 2 show out of stock with no dates, so they are left out. Millumin shows 2027; other Evolve years are inferred from session order.",
-        "Analog Way Academy Buford: Dec 7–11, 2026 Level 3 is the only upcoming Aquilon session found; the listing shows both '1 seats left' and 'Full session', and the session page shows no price amount (consult sales), so seat status is unconfirmed."
       ]
     },
     {
@@ -979,14 +962,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "Evolve Academy PixelHue Level 2 Advanced Certification now shows \"out of stock\" with no dates (yesterday it listed Dec 16–17 Las Vegas); dropped from Coming up. Barco Encore3 Certified Specialist is still out of stock with no dates.",
-        "Analog Way Academy Buford: the Dec 7–11 Level 3 session shows both \"1 seat left\" and \"Full session\"; no later Buford Aquilon sessions are listed.",
-        "Evolve Academy class years are inferred from the session order (Millumin shows 2027).",
-        "Barco portal (filtered Projection / Image Processing / Video Walls view and article pages) could not be read again (client_error); no Barco items included.",
-        "Blackmagic Design news page returned no entries and release URLs for Nov 18–20 did not load; the release-notes summary lists ATEM Switchers 11.0.1, HyperDeck 9.0.2 and Converters 12.4.2, but their release dates could not be confirmed, so they are not reported.",
-        "No new in-window news from Analog Way (latest Nov 6 customer story), PixelHue (newsroom unreachable), NovaStar (newsroom shows no dated entries), Panasonic (latest product/firmware entries Nov 17), the AWS Media Services blog, or the SMPTE ST 2110 blog beyond the Nov 19 provenance report already covered."
       ]
     },
     {
@@ -1188,16 +1163,6 @@
           "place": "Las Vegas · Evolve Academy",
           "url": "https://evolveacademy.live/product/pixera/"
         }
-      ],
-      "open_questions": [
-        "NDI 6.4 Bridge service: TV Tech says Linux; NDI's page describes the headless Bridge as a Windows service with REST API. Confirm which.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; first deliveries early 2027.",
-        "Brompton SQ200: shipping date, price and the firmware version that enables IPMX not yet stated.",
-        "Yamaha/disguise: price still undisclosed; any change to Designer or X Series licensing after the December close.",
-        "Analog Way: no Aquilon firmware since 6.2 (Jul 16); watch LDI booth 4430.",
-        "Evolve Academy lists no years on most class dates (years inferred from the sequence; Millumin shows 2027). Barco Encore3 Certified Specialist is listed as out of stock with no dates.",
-        "Analog Way Academy Buford GA: only one upcoming Aquilon session was visible (Level 3, Dec 7–11, 2026). Listing is JavaScript-rendered, so later sessions may not show; time (3–11 pm) and seat status not confirmed.",
-        "Barco portal (filtered Projection / Image Processing / Video Walls view) could not be read on the evening re-check (client_error); no Barco items included."
       ]
     },
     {
@@ -1385,13 +1350,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; first deliveries early 2027.",
-        "Barco Infinipix + Absen KLCOB V3: ship date and which Infinipix processor model.",
-        "Brompton SQ200: shipping date, price and the firmware version that enables IPMX not yet stated.",
-        "Yamaha/disguise: price still undisclosed; any change to Designer or X Series licensing after the December close.",
-        "Analog Way: no Aquilon firmware since 6.2 (Jul 16); watch LDI booth 4430."
       ]
     },
     {
@@ -1579,13 +1537,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "EVS Q3 trading update: not on the EVS newsroom yet; XT-S channel counts, ST 2110 support and price still unpublished.",
-        "Brompton SQ200: shipping date, price and the firmware version that enables IPMX not yet stated.",
-        "Panasonic Kairos Core 210: U.S. price and North American availability.",
-        "Yamaha/disguise: price still undisclosed; any change to Designer or X Series licensing after the December close.",
-        "Analog Way: no Aquilon firmware since 6.2 (Jul 16); watch LDI booth 4430."
       ]
     },
     {
@@ -1950,14 +1901,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "Yamaha/disguise: price still undisclosed; any change to Designer or X Series licensing and support after the December close.",
-        "Vizrt/Chyron: roadmap for PRIME, Paint and CAMIO for existing Chyron customers not yet announced.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update due Nov 17.",
-        "ESPN Super Bowl LXI: truck vendors and switcher/replay platforms not yet named.",
-        "LED processors: no new Brompton, Megapixel or NovaStar release again this week; LDI (Dec 4–8) is the next likely window.",
-        "Analog Way: no Aquilon firmware since 6.2 (Jul 16); watch LDI booth 4430."
       ]
     },
     {
@@ -2062,13 +2005,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "Yamaha/disguise: price, closing date, and any change to Designer or X Series licensing/support.",
-        "Vizrt/Chyron: roadmap for PRIME and Paint for existing Chyron customers still not announced.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update due Nov 17.",
-        "ESPN Super Bowl LXI: truck vendors and switcher/replay platforms not yet named.",
-        "LED processors: still no new Brompton, Megapixel or NovaStar release; LDI (Dec 4–8) is the next likely window."
       ]
     },
     {
@@ -2209,12 +2145,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "Yamaha/disguise: price, exact closing date, and whether licensing or support terms for Designer and the X Series change.",
-        "Vizrt/Chyron: product roadmap for PRIME and Paint, and changes for existing Chyron customers, still not announced.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update Nov 17.",
-        "LED processors: still no new Brompton, Megapixel or NovaStar release; LDI (Dec 4–8) is the next likely window."
       ]
     },
     {
@@ -2403,12 +2333,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "Vizrt/Chyron: product roadmap for PRIME and Paint, and pricing or support changes for existing Chyron customers, not yet announced.",
-        "Blackmagic Ambisonic Microphone: price of the USB-to-SMPTE 2110 converter and the Resolve/Fairlight version that supports the mic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update Nov 17.",
-        "LED processors: still no new Brompton, Megapixel or NovaStar release; LDI (Dec 4–8) is the next likely window."
       ]
     },
     {
@@ -2592,12 +2516,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "Flanders Scientific VP/V: brightness ratings and per-size pricing not yet published.",
-        "ESPN cloud super-slo-mo: still no coverage of what ran at the Nov 10 Champions Classic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update Nov 17.",
-        "LED processors: still no new Brompton, Megapixel or NovaStar release; LDI (Dec 4–8) is the next likely window."
       ]
     },
     {
@@ -2759,12 +2677,6 @@
           "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
           "place": "PSD Bank Dome, Düsseldorf"
         }
-      ],
-      "open_questions": [
-        "ESPN cloud super-slo-mo: no coverage yet of what ran at the Nov 10 Champions Classic. Vendor and camera feed still unconfirmed.",
-        "Pliant CrewCom Flex: price and NMOS support not published.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update Nov 17.",
-        "LED processors: still no new Brompton, Megapixel or NovaStar release (latest Tessera is 3.5.4 beta, July). LDI (Dec 6–8) is the next likely window."
       ]
     },
     {
@@ -2946,12 +2858,6 @@
           "note": "Four on-campus playoff builds; from 2027-28 the bracket doubles and on-campus games jump to 16.",
           "place": "On campus"
         }
-      ],
-      "open_questions": [
-        "ESPN cloud super-slo-mo: does tonight's Champions Classic confirm the vendor and camera feed?",
-        "CFP 24-team bracket: who gets sublicensed games, and can the truck fleet cover 8 on-campus games per weekend in December?",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update Nov 17.",
-        "LED processors: still no new Brompton, Megapixel or NovaStar release; LDI (Dec 6–8) is the next likely window."
       ]
     },
     {
@@ -3315,13 +3221,6 @@
           "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
           "place": "Japan"
         }
-      ],
-      "open_questions": [
-        "NEP IP flypacks: which switcher and router hardware, and is the transport ST 2110?",
-        "ESPN cloud super-slo-mo: which vendor and camera feed? Watch the Nov 10 Champions Classic.",
-        "Macnica ProRes over ST 2110-22: will the packetization be published for other vendors?",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished; Q3 update Nov 17.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release; LDI (Dec 6–8) is the next likely window."
       ]
     },
     {
@@ -3472,15 +3371,6 @@
           "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
           "place": "Japan"
         }
-      ],
-      "open_questions": [
-        "Macnica ProRes over ST 2110-22: will the packetization be published for other vendors?",
-        "NEP IP flypacks: which switcher and router hardware, and is the transport ST 2110?",
-        "Canon Cinema EOS firmware: version numbers and international date (Japan is Dec 17).",
-        "ESPN cloud super-slo-mo: which vendor and camera feed? Watch the Nov 10 Champions Classic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release seen this week.",
-        "Henley: what switcher, replay and encoding sat behind the Woking remote gallery?"
       ]
     },
     {
@@ -3695,15 +3585,6 @@
           "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
           "place": "Japan"
         }
-      ],
-      "open_questions": [
-        "MLS 2027: does moving all replay to SimplyLive in Stamford retire EVS from the NEP REMI trucks entirely?",
-        "Macnica ProRes over ST 2110-22: will the packetization be published for other vendors?",
-        "NEP IP flypacks: which switcher and router hardware, and is the transport ST 2110?",
-        "Canon Cinema EOS firmware: version numbers and international date (Japan is Dec 17).",
-        "ESPN cloud super-slo-mo: which vendor and camera feed? Watch the Nov 10 Champions Classic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release seen this week."
       ]
     },
     {
@@ -3927,14 +3808,6 @@
           "note": "Analog Way booth 4430; Yes Tech booth 2622. Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "NEP IP flypacks: which switcher and router hardware, and is the transport ST 2110?",
-        "The CW and USA Sports both use Pac-12 Enterprises in San Ramon. How many control rooms are left on peak nights?",
-        "Canon Cinema EOS firmware: version numbers and the Camera Control Center ship date.",
-        "ESPN cloud super-slo-mo: which vendor and camera feed? Watch the Nov 10 Champions Classic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release seen this week."
       ]
     },
     {
@@ -4134,14 +4007,6 @@
           "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "USA Sports REMI: which transmission and switcher sit at the Pac-12 Enterprises / Ross Production Services hubs?",
-        "Datapath to VITEC: any change to warranty, part numbers or firmware portal?",
-        "Extron 8-channel Quantum cards: price and ship date?",
-        "ESPN cloud super-slo-mo: which vendor and camera feed? Watch the Nov 10 Champions Classic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release seen."
       ]
     },
     {
@@ -4340,15 +4205,6 @@
           "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "Gravity Nova 110: switcher, router and ST 2110/NMOS stack not yet published.",
-        "FOX LATAM 26.6M-pixel wall: LED and processor vendor not named.",
-        "Upper C-band: earth station transition deadlines and opex reimbursement still unclear.",
-        "Blackmagic UltraStudio Express HD: outlets report US$565 and US$639. Which is the current U.S. list?",
-        "ESPN cloud super-slo-mo: which vendor and camera feed? Watch the Nov 10 Champions Classic.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release seen."
       ]
     },
     {
@@ -4567,14 +4423,6 @@
           "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "Blackmagic UltraStudio Express HD: outlets report US$565 and US$639. Which is the current U.S. list?",
-        "ESPN cloud super-slo-mo: which vendor and camera feed, and is it actually airing this season?",
-        "Election night: FNC, NBC and ABC still haven't named their graphics/AR engines.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "Grass Valley AVORA: no U.S. price or ship date after NAB NY.",
-        "LED processors: still no new Brompton, Megapixel, NovaStar or Analog Way release seen; Tessera 3.6 still in beta."
       ]
     },
     {
@@ -4915,13 +4763,6 @@
           "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "Election night: which graphics/AR engines and data pipelines are FNC, NBC and ABC running? Still not disclosed.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished.",
-        "Grass Valley AVORA: no U.S. price or ship date after NAB NY.",
-        "PlexusAV P-AVN-6-S: no published price.",
-        "LED processors: no new Brompton, Megapixel, NovaStar or Analog Way release seen this week; Tessera 3.6 still in beta."
       ]
     },
     {
@@ -5052,12 +4893,6 @@
           "note": "Analog Way booth 4430. Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "Election night: which graphics/AR engines and data pipelines are FNC, NBC and ABC running? Not disclosed in the announcements.",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished",
-        "Grass Valley AVORA: no U.S. price or ship date after NAB NY",
-        "LED processors: no new Brompton, Megapixel, NovaStar or Analog Way release seen since the last check"
       ]
     },
     {
@@ -5211,14 +5046,6 @@
           "note": "Analog Way booth 4430. Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "WNBA Game 7: what transport does Mobile TV Group use for remote EVS control from the Denver MMC?",
-        "NHL Productions: which cloud platform, switcher and replay sit behind the road-game control rooms?",
-        "Blackmagic Ethernet Switch 820: NMOS / SDN controller support and multicast table size not published",
-        "Grass Valley AVORA: no U.S. price or ship date after NAB NY",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished",
-        "LED processors: Brompton stable is still Tessera 3.5.2 (3.5.4 BETA 1 and 3.6 BETA 1 listed); no new Megapixel, NovaStar or Analog Way release seen"
       ]
     },
     {
@@ -5359,14 +5186,6 @@
           "note": "Analog Way booth 4430. Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
-      ],
-      "open_questions": [
-        "NHL Productions: which cloud platform, switcher and replay sit behind the road-game control rooms?",
-        "Blackmagic Ethernet Switch 820: NMOS / SDN controller support and multicast table size not published",
-        "PHP2Shell: which broadcast/AV vendors embed PHP in device web UIs? No list published yet.",
-        "Grass Valley AVORA: no U.S. price or ship date after NAB NY",
-        "EVS XT-S: channel counts, ST 2110 support and price still unpublished",
-        "LED processors: Brompton stable is still Tessera 3.5.2 (3.5.4 BETA 1 and 3.6 BETA 1 listed); no new Megapixel, NovaStar or Analog Way release seen"
       ]
     }
   ]
