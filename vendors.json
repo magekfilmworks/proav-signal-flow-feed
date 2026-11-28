@@ -2,6 +2,20 @@
   "updated": "2026-11-28",
   "vendors": [
     {
+      "key": "adobe",
+      "label": "Adobe",
+      "match": "adobe|premiere ?pro|after effects|firefly",
+      "tags": [
+        "premierepro"
+      ],
+      "newsroom": [
+        "https://blog.adobe.com/en/topics/video",
+        "https://blog.adobe.com/en/topics/3d-ar-vr"
+      ],
+      "direct": true,
+      "items": []
+    },
+    {
       "key": "blackmagic",
       "label": "Blackmagic",
       "match": "blackmagic",
