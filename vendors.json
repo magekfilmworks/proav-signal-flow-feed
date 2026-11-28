@@ -127,6 +127,17 @@
       "items": []
     },
     {
+      "key": "imimot",
+      "label": "imimot",
+      "match": "imimot|mitti",
+      "newsroom": [
+        "https://imimot.com/blog"
+      ],
+      "direct": true,
+      "owner_note": "Owner rule: pull imimot's own blog posts about Mitti (updates, releases, features) and imimot general news. Add \"tags\": [\"mittiplayback\"] to every item about Mitti or Mitti updates; general imimot news gets no tag unless it concerns Mitti. Only imimot.com posts, dated, never trade coverage. Keep this field unchanged.",
+      "items": []
+    },
+    {
       "key": "barco",
       "items": [],
       "label": "Barco",
