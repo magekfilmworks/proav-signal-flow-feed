@@ -1,0 +1,30 @@
+name: Rebuild site after feed update
+# When the daily task publishes new issues.json / vendors.json, ask Amplify to rebuild
+# the site so its bundled fallback copies (signal-flow/*.json) are refreshed from the feed.
+on:
+  push:
+    branches: [main]
+    paths:
+      - issues.json
+      - vendors.json
+  workflow_dispatch: {}
+concurrency:
+  group: notify-site
+  cancel-in-progress: true
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger Amplify build
+        env:
+          AMPLIFY_WEBHOOK_URL: ${{ secrets.AMPLIFY_WEBHOOK_URL }}
+        run: |
+          if [ -z "$AMPLIFY_WEBHOOK_URL" ]; then
+            echo "AMPLIFY_WEBHOOK_URL secret is not set; skipping (nothing is broken, the site just is not told to rebuild)."
+            exit 0
+          fi
+          # raw.githubusercontent.com has the new files immediately, so no wait is needed.
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -d '{}' "$AMPLIFY_WEBHOOK_URL")
+          echo "Amplify webhook returned HTTP $code"
+          case "$code" in 2*) ;; *) exit 1;; esac
