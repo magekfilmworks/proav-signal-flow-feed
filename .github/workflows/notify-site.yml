@@ -25,6 +25,6 @@ jobs:
             exit 0
           fi
           # raw.githubusercontent.com has the new files immediately, so no wait is needed.
-          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -d '{}' "$AMPLIFY_WEBHOOK_URL")
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -d '{}' -H 'Content-Type: application/json' "$AMPLIFY_WEBHOOK_URL")
           echo "Amplify webhook returned HTTP $code"
           case "$code" in 2*) ;; *) exit 1;; esac
