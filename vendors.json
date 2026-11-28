@@ -116,6 +116,17 @@
       "direct": true
     },
     {
+      "key": "owc",
+      "label": "OWC",
+      "match": "\\bowc\\b|other world computing",
+      "newsroom": [
+        "https://www.owc.com/blog/archive"
+      ],
+      "direct": true,
+      "owner_note": "Owner rule: on every OWC item about specific OWC gear (a named product: drive, dock, hub, card, enclosure, etc.), add \"tags\": [\"OWC\"] to that item. General or non-product posts get no tag. Pull only OWC's own blog posts (owc.com/blog), dated, never trade coverage. Keep this field unchanged.",
+      "items": []
+    },
+    {
       "key": "barco",
       "items": [],
       "label": "Barco",

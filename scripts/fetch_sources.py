@@ -33,6 +33,7 @@ SOURCES = [
     ("aws_media_services", "https://aws.amazon.com/blogs/aws/category/media-services/", 8000),
     ("adobe_video", "https://blog.adobe.com/en/topics/video", 10000),
     ("adobe_3d_ar_vr", "https://blog.adobe.com/en/topics/3d-ar-vr", 8000),
+    ("owc_blog", "https://www.owc.com/blog/archive", 10000),
     ("analogway_news", "https://www.analogway.com/news-center", 10000),
     ("novastar_news", "https://www.novastar.tech/content/content.html?catid=19", 6000),
     ("pixelhue_home", "https://pixelhue.com", 8000),
