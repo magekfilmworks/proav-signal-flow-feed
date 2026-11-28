@@ -10,7 +10,52 @@
         "https://blog.adobe.com/en/topics/3d-ar-vr"
       ],
       "direct": true,
-      "items": [],
+      "items": [
+        {
+          "id": "adobe-premiere-max-2026",
+          "beat": "field",
+          "title": "Premiere: Color Mode and generative tools from MAX 2026",
+          "vendor": "Adobe",
+          "date": "2026-11-10",
+          "when": "Nov 10, 2026",
+          "brief": "Premiere gets Color Mode, in-timeline generative media and audio clean-up tools.",
+          "status_label": "MAX 2026",
+          "tags": [
+            "premierepro"
+          ],
+          "what": "Adobe lists Color Mode as generally available in Premiere. Generative Media (Generate Video, Sound Effects, Soundscape, Music) is in the timeline using Firefly and partner models, with Enhance Audio, Separate Crosstalk and Separate Sound Source. Generative Remove and an AI Assistant are in beta.",
+          "why": "Grading, audio clean-up and generative fills inside the edit timeline change how fast post can turn around event content.",
+          "watch": "Adobe says MCP integrations come to Creative Cloud customers in early 2027; versions, pricing and exact dates for these Premiere features are not stated.",
+          "sources": [
+            {
+              "label": "Adobe Blog",
+              "url": "https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control"
+            }
+          ]
+        },
+        {
+          "id": "adobe-premiere-mobile-firefly-music",
+          "beat": "field",
+          "title": "Premiere mobile adds licensed music; Firefly expands",
+          "vendor": "Adobe",
+          "date": "2026-11-10",
+          "when": "Nov 10, 2026",
+          "brief": "Licensed UMG and WMG tracks arrive in Premiere mobile on iPhone; Android is coming soon.",
+          "status_label": "iPhone now",
+          "tags": [
+            "premierepro"
+          ],
+          "what": "Adobe says hundreds of thousands of licensed UMG and WMG tracks are available in Premiere mobile on iPhone, for personal, non-commercial videos; commercial projects use Adobe Stock Audio. A Premiere mobile AI Assistant is in private beta, and Firefly video and image features are in beta.",
+          "why": "This is the mobile app, not desktop Premiere Pro, so it matters for quick social cuts rather than broadcast timelines.",
+          "watch": "Android availability, Quick Cut timing and Premiere mobile pricing are not stated.",
+          "sources": [
+            {
+              "label": "Adobe Blog",
+              "url": "https://blog.adobe.com/en/publish/2026/11/10/adobe-firefly-premiere-mobile-ways-create-videos-edit-content-perfect-soundtrack-stories"
+            }
+          ]
+        }
+      ],
       "owner_note": "Owner rule: on every Adobe item that is about Premiere Pro (new features, releases, workflows, integrations), add \"tags\": [\"premierepro\"] to that item. Items not about Premiere Pro get no tag. Pull only Adobe's own blog posts (blog.adobe.com), dated, never trade coverage. Keep this field unchanged."
     },
     {
@@ -124,7 +169,31 @@
       ],
       "direct": true,
       "owner_note": "Owner rule: on every OWC item about specific OWC gear (a named product: drive, dock, hub, card, enclosure, etc.), add \"tags\": [\"OWC\"] to that item. General or non-product posts get no tag. Pull only OWC's own blog posts (owc.com/blog), dated, never trade coverage. Keep this field unchanged.",
-      "items": []
+      "items": [
+        {
+          "id": "owc-thunderbay-4-tb5",
+          "beat": "replay",
+          "title": "ThunderBay 4 adds Thunderbolt 5 and up to 128TB",
+          "vendor": "OWC",
+          "date": "2026-11-10",
+          "when": "Nov 10, 2026",
+          "brief": "Four-bay Thunderbolt 5 RAID enclosure, up to 128TB raw, from $549.99 empty.",
+          "spec": "Up to 1,268MB/s (HDD), 1,703MB/s (2.5-inch SATA SSD); RAID 5 default; SoftRAID 9",
+          "status_label": "Pre-order",
+          "tags": [
+            "OWC"
+          ],
+          "what": "OWC lists the ThunderBay 4 with a Thunderbolt 5 host port and a downstream Thunderbolt 5 port. Raw capacity is up to 128TB, about 96TB usable in the 128TB configuration before formatting. Pre-orders began Nov 10, with shipments expected the week of Nov 16, 2026.",
+          "why": "Fast local RAID for ingest, proxies and show-file archives on laptops and edit stations.",
+          "watch": "Price: $549.99 for the empty enclosure, $1,499.99 for preconfigured systems. OWC showed it at Inter BEE 2026.",
+          "sources": [
+            {
+              "label": "OWC",
+              "url": "https://www.owc.com/blog/new-owc-thunderbay-4-adds-thunderbolt-5-and-up-to-128tb-for-streamlined-post-production-photography-workflows"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "imimot",
@@ -135,7 +204,49 @@
       ],
       "direct": true,
       "owner_note": "Owner rule: pull imimot's own blog posts about Mitti (updates, releases, features) and imimot general news. Add \"tags\": [\"mittiplayback\"] to every item about Mitti or Mitti updates; general imimot news gets no tag unless it concerns Mitti. Only imimot.com posts, dated, never trade coverage. Keep this field unchanged.",
-      "items": []
+      "items": [
+        {
+          "id": "imimot-mitti-3",
+          "beat": "replay",
+          "title": "Mitti 3.0 released",
+          "vendor": "imimot",
+          "date": "2026-11-26",
+          "when": "Nov 26, 2026",
+          "brief": "Mitti 3 adds Playback Groups, a new Blackmagic playout engine and an HTTP REST API.",
+          "status_label": "Mitti 3.0",
+          "tags": [
+            "mittiplayback"
+          ],
+          "what": "Playback Groups play up to eight Cues at once in three modes, and Cues can be assigned to specific video outputs. A new Blackmagic playout engine adds 10-bit keying on supported hardware and synchronized multiple Blackmagic outputs. Also new: web-based Countdown and Playlist outputs, Audio Countdown, an HTTP REST API, multi-track audio, customizable keyboard shortcuts and portable project bundles.",
+          "why": "Multi-cue playback, synced Blackmagic outputs and an API make Mitti easier to run as a show-control playback node.",
+          "watch": "Holders of a 2026 perpetual license get Mitti 3 free; other upgrade prices are shown per account and are not stated in the post.",
+          "sources": [
+            {
+              "label": "imimot",
+              "url": "https://imimot.com/blog/mitti-3-has-arrived"
+            }
+          ]
+        },
+        {
+          "id": "imimot-black-friday-2026",
+          "beat": "field",
+          "title": "Black Friday / Cyber Monday: 30% off",
+          "vendor": "imimot",
+          "date": "2026-11-26",
+          "when": "Nov 26, 2026",
+          "brief": "30% off all imimot products, applied at checkout, ending Dec 1.",
+          "status_label": "Sale to Dec 1",
+          "what": "imimot takes 30% off Mitti perpetual licenses and 30-day rentals, upgrades, extra seats and Vezér perpetual licenses, with no coupon. It ends December 1, 2026 at midnight UTC and cannot be combined with the educational discount.",
+          "why": "A window to buy or upgrade to Mitti 3 at a discount.",
+          "watch": "Sale ends Dec 1, 2026, midnight UTC.",
+          "sources": [
+            {
+              "label": "imimot",
+              "url": "https://imimot.com/blog/black-friday-2026"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "barco",
