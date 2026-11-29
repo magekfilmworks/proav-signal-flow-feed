@@ -933,6 +933,87 @@
           ]
         }
       ]
+    },
+    {
+      "key": "arri",
+      "label": "ARRI Live",
+      "match": "\\barri\\b|alexa 35 live|amira live|multicam|lps-1",
+      "newsroom": [
+        "https://www.arri.com/en/live-systems/live-cameras",
+        "https://www.arri.com/en/company/arri-news"
+      ],
+      "direct": true,
+      "owner_note": "Owner rule (ARRI Live): pull ARRI's own content only. Sources: the Video Room section of https://www.arri.com/en/live-systems/live-cameras (videos on ARRI's own YouTube/Vimeo channel are allowed; take the date from the video page, never guess) and live/multicam/ALEXA 35 Live/AMIRA Live items in the ARRI newsroom (arri.com/en/company/arri-news, arri.com/news-en/...). Never trade coverage. The Video Room has no dates on the page, so add a video only when its upload date can be read. ALSO tag every item with topic tags from top-level tag_guide. Keep this field unchanged.",
+      "items": [
+        {
+          "id": "arri-eurovision-2026",
+          "beat": "field",
+          "title": "ARRI makes history at Eurovision 2026",
+          "vendor": "ARRI",
+          "date": "2026-06-19",
+          "when": "Jun 19, 2026",
+          "brief": "24 ALEXA 35 Live cameras and the LPS-1 live production system shot Eurovision 2026 in Vienna.",
+          "spec": "24 ALEXA 35 Live; LPS-1, FBS-1 fiber base stations, FCA-1 fiber camera adapters; Skaarhoj RCPs",
+          "status_label": "Eurovision 2026",
+          "tags": [
+            "cameras",
+            "deployment"
+          ],
+          "what": "ARRI says Eurovision 2026 in Vienna was captured with 24 ALEXA 35 Live cameras, the ARRI Live Production System LPS-1, FBS-1 Fiber Base Stations, FCA-1 Fiber Camera Adapters and Skaarhoj RCP units. A firmware update added multi-matrix color correction and continuous fine adjustment of gain, plus a look book of about 50 looks with automated shot-by-shot look-switching.",
+          "why": "A major live-broadcast reference for a cinema-look multicam system, with the shading and look-management tools live engineers care about.",
+          "watch": "Availability and pricing are not stated; the date comes from the newsroom listing.",
+          "sources": [
+            {
+              "label": "ARRI",
+              "url": "https://www.arri.com/news-en/arri-makes-history-at-eurovision-2026"
+            }
+          ]
+        },
+        {
+          "id": "arri-alexa-35-live-guided-tour",
+          "beat": "field",
+          "title": "ALEXA 35 Live - Multicam System: Guided Tour (Video Room)",
+          "vendor": "ARRI",
+          "date": "2024-04-10",
+          "when": "Apr 10, 2024",
+          "brief": "ARRI video introducing the ALEXA 35 Live Multicam System: camera, LPS-1, Skaarhoj RCP and accessories.",
+          "status_label": "Video",
+          "tags": [
+            "cameras"
+          ],
+          "what": "The system combines the ALEXA 35 Live camera, the LPS-1 (Fiber Camera Adapter and Fiber Base Station), the Skaarhoj RCP and bespoke accessories, with a cinematic 4K ARRI look, HDR and a dockable multi-camera setup.",
+          "why": "The quickest walk-through of how the ARRI live camera chain is put together.",
+          "watch": "Price and availability are not stated in the video description.",
+          "sources": [
+            {
+              "label": "ARRI on YouTube",
+              "url": "https://www.youtube.com/watch?v=tJ2_QtibLdE"
+            }
+          ]
+        },
+        {
+          "id": "arri-alexa-35-live-tech-talk",
+          "beat": "field",
+          "title": "ARRI Tech Talk: Introducing the ALEXA 35 Live (Video Room)",
+          "vendor": "ARRI",
+          "date": "2024-04-10",
+          "when": "Apr 10, 2024",
+          "brief": "Product manager Marc Shipman-Mueller on the ALEXA 35 Live, LPS-1 and the Multicam license.",
+          "status_label": "Video",
+          "tags": [
+            "cameras"
+          ],
+          "what": "The talk covers the ALEXA 35 Live, the LPS-1 Fiber Camera Adapter and Fiber Base Station, the remote control panel, the Live sets and extension sets and the Multicam license. ARRI notes the correct set names are 'ALEXA 35 Live - Multicam System Entry' and 'ALEXA 35 - Multicam Expansion Set Entry'.",
+          "why": "Explains how the system is packaged and licensed, which matters when specifying a camera package.",
+          "watch": "Price and availability are not stated in the description.",
+          "sources": [
+            {
+              "label": "ARRI on YouTube",
+              "url": "https://www.youtube.com/watch?v=y3H_08fKzL8"
+            }
+          ]
+        }
+      ]
     }
   ],
   "tag_guide": {
