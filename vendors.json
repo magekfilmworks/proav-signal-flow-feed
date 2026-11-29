@@ -21,7 +21,10 @@
           "brief": "Premiere gets Color Mode, in-timeline generative media and audio clean-up tools.",
           "status_label": "MAX 2026",
           "tags": [
-            "premierepro"
+            "premierepro",
+            "editing",
+            "ai",
+            "software"
           ],
           "what": "Adobe lists Color Mode as generally available in Premiere. Generative Media (Generate Video, Sound Effects, Soundscape, Music) is in the timeline using Firefly and partner models, with Enhance Audio, Separate Crosstalk and Separate Sound Source. Generative Remove and an AI Assistant are in beta.",
           "why": "Grading, audio clean-up and generative fills inside the edit timeline change how fast post can turn around event content.",
@@ -43,7 +46,9 @@
           "brief": "Licensed UMG and WMG tracks arrive in Premiere mobile on iPhone; Android is coming soon.",
           "status_label": "iPhone now",
           "tags": [
-            "premierepro"
+            "premierepro",
+            "editing",
+            "ai"
           ],
           "what": "Adobe says hundreds of thousands of licensed UMG and WMG tracks are available in Premiere mobile on iPhone, for personal, non-commercial videos; commercial projects use Adobe Stock Audio. A Premiere mobile AI Assistant is in private beta, and Firefly video and image features are in beta.",
           "why": "This is the mobile app, not desktop Premiere Pro, so it matters for quick social cuts rather than broadcast timelines.",
@@ -56,7 +61,7 @@
           ]
         }
       ],
-      "owner_note": "Owner rule: on every Adobe item that is about Premiere Pro (new features, releases, workflows, integrations), add \"tags\": [\"premierepro\"] to that item. Items not about Premiere Pro get no tag. Pull only Adobe's own blog posts (blog.adobe.com), dated, never trade coverage. Keep this field unchanged."
+      "owner_note": "Owner rule: on every Adobe item that is about Premiere Pro (new features, releases, workflows, integrations), add \"tags\": [\"premierepro\"] to that item. Items not about Premiere Pro get no tag. Pull only Adobe's own blog posts (blog.adobe.com), dated, never trade coverage. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     },
     {
       "key": "blackmagic",
@@ -83,7 +88,10 @@
             }
           ],
           "spec": "108 MEMS microphones · 7th order · single USB-C · US$1,909 (kit US$2,405)",
-          "what": "Blackmagic Design lists it as the world's first 7th order ambisonic microphone, with 108 MEMS microphones and a built-in spatial encoder, connecting over a single USB-C cable. The kit adds a windshield and a locking USB-C cable. MSRP excludes sales tax and shipping."
+          "what": "Blackmagic Design lists it as the world's first 7th order ambisonic microphone, with 108 MEMS microphones and a built-in spatial encoder, connecting over a single USB-C cable. The kit adds a windshield and a locking USB-C cable. MSRP excludes sales tax and shipping.",
+          "tags": [
+            "audio"
+          ]
         },
         {
           "id": "blackmagic-ultrastudio-express-hd",
@@ -101,7 +109,11 @@
             }
           ],
           "spec": "3G-SDI, HDMI, analog · ref in · RS-422 · up to 1080p60, 10-bit · US$639",
-          "what": "Blackmagic Design lists UltraStudio Express HD with 3G-SDI, HDMI and analog connections, video reference and RS-422 remote control, and dual SDI outputs that can switch to fill and key. It connects to Mac, Windows or Linux over USB4 or Thunderbolt 4 and draws power from the connection. MSRP excludes sales tax and shipping."
+          "what": "Blackmagic Design lists UltraStudio Express HD with 3G-SDI, HDMI and analog connections, video reference and RS-422 remote control, and dual SDI outputs that can switch to fill and key. It connects to Mac, Windows or Linux over USB4 or Thunderbolt 4 and draws power from the connection. MSRP excludes sales tax and shipping.",
+          "tags": [
+            "capture",
+            "playback"
+          ]
         },
         {
           "id": "blackmagic-fusion-studio-21-1-2",
@@ -119,7 +131,11 @@
             }
           ],
           "spec": "OGraf up to 4x faster · select and multi-select template controls · Linux OGraf and Lottie",
-          "what": "Blackmagic Design's release notes list up to 4x faster OGraf playback, support for select and multi-select template controls, OGraf templates that adapt to aspect ratio, and OGraf and Lottie graphics support on Linux. They also add custom clip input and output labels for OpenFX."
+          "what": "Blackmagic Design's release notes list up to 4x faster OGraf playback, support for select and multi-select template controls, OGraf templates that adapt to aspect ratio, and OGraf and Lottie graphics support on Linux. They also add custom clip input and output labels for OpenFX.",
+          "tags": [
+            "graphics",
+            "software"
+          ]
         },
         {
           "id": "blackmagic-ethernet-switch-820",
@@ -137,7 +153,10 @@
             }
           ],
           "spec": "8x 100G QSFP · 2x 10G · 2 PTP clock ports · NMOS control port · redundant PSU · US$2,525",
-          "what": "Blackmagic Design lists the Ethernet Switch 820 with eight 100G QSFP ports, two 10G ports, two redundant PTP clock ports, a dedicated NMOS control port and a separate management port, with dual redundant power supplies. It offers basic SMPTE 2110 routing with simple router control. MSRP includes duties and excludes sales tax and shipping."
+          "what": "Blackmagic Design lists the Ethernet Switch 820 with eight 100G QSFP ports, two 10G ports, two redundant PTP clock ports, a dedicated NMOS control port and a separate management port, with dual redundant power supplies. It offers basic SMPTE 2110 routing with simple router control. MSRP includes duties and excludes sales tax and shipping.",
+          "tags": [
+            "avoip"
+          ]
         },
         {
           "id": "davinci-resolve-21-1",
@@ -155,10 +174,15 @@
             }
           ],
           "spec": "Announced at IBC 2026",
-          "what": "Blackmagic Design announced DaVinci Resolve 21.1 at IBC 2026. It adds AI assistant integration, expanded camera support on the Photo page, more than 25 new Krokodove tools for Fusion's 3D and shape toolkit, and over 100 new tools and controls for editing and color grading."
+          "what": "Blackmagic Design announced DaVinci Resolve 21.1 at IBC 2026. It adds AI assistant integration, expanded camera support on the Photo page, more than 25 new Krokodove tools for Fusion's 3D and shape toolkit, and over 100 new tools and controls for editing and color grading.",
+          "tags": [
+            "editing",
+            "software"
+          ]
         }
       ],
-      "direct": true
+      "direct": true,
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     },
     {
       "key": "owc",
@@ -170,7 +194,7 @@
         "https://www.owc.com/blog/categories/storage"
       ],
       "direct": true,
-      "owner_note": "Owner rules (OWC): pull only owc.com pages, dated, never trade coverage. Sources: blog archive, owc.com/news (press releases) and the Storage category. Tags on items: \"owcnews\" for posts from owc.com/news (pull the newest 3 each run); \"owcstorage\" for posts from the Storage category (owc.com/blog/categories/storage); \"OWC\" for posts about a specific named OWC product. An item may carry several tags. OWC blog posts about other companies' gear (cameras, apps) are not pulled. Keep this field unchanged.",
+      "owner_note": "Owner rules (OWC): pull only owc.com pages, dated, never trade coverage. Sources: blog archive, owc.com/news (press releases) and the Storage category. Tags on items: \"owcnews\" for posts from owc.com/news (pull the newest 3 each run); \"owcstorage\" for posts from the Storage category (owc.com/blog/categories/storage); \"OWC\" for posts about a specific named OWC product. An item may carry several tags. OWC blog posts about other companies' gear (cameras, apps) are not pulled. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about.",
       "items": [
         {
           "id": "owc-nas-vs-raid",
@@ -182,7 +206,8 @@
           "brief": "OWC explainer on choosing between direct-attached RAID and a NAS for a studio.",
           "status_label": "Explainer",
           "tags": [
-            "owcstorage"
+            "owcstorage",
+            "storage"
           ],
           "what": "The post compares direct-attached RAID with NAS and points to the ThunderBay 4 (four SATA bays, Thunderbolt 5), Express 4M2 (four M.2 NVMe slots, USB4), ThunderBlade X12 (Thunderbolt 5, up to 6,600MB/s) and the Jellyfish line for shared storage.",
           "why": "Useful framing when deciding between per-station RAID and shared storage for a post team.",
@@ -204,7 +229,9 @@
           "brief": "OWC shows ThunderBay 4 and its card, reader and dock lineup at Inter BEE, Nov 18-20.",
           "status_label": "Show news",
           "tags": [
-            "owcnews"
+            "owcnews",
+            "show-news",
+            "storage"
           ],
           "what": "OWC is at Inter BEE 2026, Nov 18-20, Makuhari Messe, Japan (Hall 7, Stand 7510). It lists live demos of the Atlas Ultra CFexpress Type B cards, Atlas CFexpress readers, Jellyfish Nomad, ThunderBlade X12, StudioStack, a TB5 Dual 10GbE Network Dock and a TB5 Dock with Dual HDMI.",
           "why": "A look at OWC's current capture-to-storage lineup for broadcast and production.",
@@ -226,7 +253,8 @@
           "brief": "OWC explainer on NAS, with stated capacities for its Jellyfish and Jupiter lines.",
           "status_label": "Explainer",
           "tags": [
-            "owcstorage"
+            "owcstorage",
+            "storage"
           ],
           "what": "The post lists Jellyfish Nomad (up to 64TB NVMe, six 10GbE ports), Studio (up to 128TB SSD or 192TB HDD), Tower (up to 480TB), R24, B24, S24 and XT (up to 300TB all-flash, expandable to 1.5PB), plus Jupiter Mini (up to 120TB) and Callisto (up to 320TB internal).",
           "why": "A quick reference for shared-storage options when a team outgrows direct-attached drives.",
@@ -251,7 +279,8 @@
           "tags": [
             "OWC",
             "owcstorage",
-            "owcnews"
+            "owcnews",
+            "storage"
           ],
           "what": "OWC lists the ThunderBay 4 with a Thunderbolt 5 host port and a downstream Thunderbolt 5 port. Raw capacity is up to 128TB, about 96TB usable in the 128TB configuration before formatting. Pre-orders began Nov 10, with shipments expected the week of Nov 16, 2026.",
           "why": "Fast local RAID for ingest, proxies and show-file archives on laptops and edit stations.",
@@ -279,7 +308,8 @@
           "status_label": "Explainer",
           "tags": [
             "OWC",
-            "owcstorage"
+            "owcstorage",
+            "storage"
           ],
           "what": "The Express 1M2 takes M.2 2230, 2242 and 2280 blades; the 1M2 80G takes 2242 and 2280 and is built to PCIe Gen4 spec, so a Gen5 blade tops out around 6-7GB/s in it.",
           "why": "Helps decide whether a faster enclosure is worth it for offload and editing drives.",
@@ -301,7 +331,9 @@
           "brief": "OWC shows cards, readers, docks and storage at ProFusion Expo, Toronto, Nov 11-12.",
           "status_label": "Show news",
           "tags": [
-            "owcnews"
+            "owcnews",
+            "show-news",
+            "storage"
           ],
           "what": "OWC exhibits at ProFusion Expo 2026, Nov 11-12, Metro Toronto Convention Centre, Booth 2522, Hall B, including Atlas CFexpress and SD cards and readers, TB5 and USB4 hubs and docks, Envoy portable SSDs, Express 1M2 and 4M2, ThunderBlade X8, ThunderBay 4 and 8, Jellyfish Nomad, SoftRAID 9 Premium and Strada.",
           "why": "A snapshot of OWC's full production-storage lineup.",
@@ -323,7 +355,7 @@
         "https://imimot.com/blog"
       ],
       "direct": true,
-      "owner_note": "Owner rule (Imimot): pull imimot's own blog posts only (imimot.com/blog), dated, never trade coverage. Mitti is imimot's video playback software, so EVERY imimot item (Mitti updates, releases, sales and general imimot news) gets \"tags\": [\"mittiplayback\"]. Keep this field unchanged.",
+      "owner_note": "Owner rule (Imimot): pull imimot's own blog posts only (imimot.com/blog), dated, never trade coverage. Mitti is imimot's video playback software, so EVERY imimot item (Mitti updates, releases, sales and general imimot news) gets \"tags\": [\"mittiplayback\"]. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about.",
       "items": [
         {
           "id": "imimot-mitti-3",
@@ -335,7 +367,9 @@
           "brief": "Mitti 3 adds Playback Groups, a new Blackmagic playout engine and an HTTP REST API.",
           "status_label": "Mitti 3.0",
           "tags": [
-            "mittiplayback"
+            "mittiplayback",
+            "playback",
+            "software"
           ],
           "what": "Playback Groups play up to eight Cues at once in three modes, and Cues can be assigned to specific video outputs. A new Blackmagic playout engine adds 10-bit keying on supported hardware and synchronized multiple Blackmagic outputs. Also new: web-based Countdown and Playlist outputs, Audio Countdown, an HTTP REST API, multi-track audio, customizable keyboard shortcuts and portable project bundles.",
           "why": "Multi-cue playback, synced Blackmagic outputs and an API make Mitti easier to run as a show-control playback node.",
@@ -366,7 +400,9 @@
             }
           ],
           "tags": [
-            "mittiplayback"
+            "mittiplayback",
+            "playback",
+            "sale"
           ]
         }
       ]
@@ -435,7 +471,8 @@
             }
           ]
         }
-      ]
+      ],
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     },
     {
       "key": "analogway",
@@ -462,6 +499,9 @@
               "label": "Product page",
               "url": "https://www.analogway.com/products/tetra"
             }
+          ],
+          "tags": [
+            "playback"
           ]
         },
         {
@@ -478,6 +518,10 @@
               "label": "Analog Way",
               "url": "https://www.analogway.com/news-center/powerwall-at-germanys-university-of-konstanz"
             }
+          ],
+          "tags": [
+            "switching",
+            "deployment"
           ]
         },
         {
@@ -502,6 +546,10 @@
               "label": "Live Design",
               "url": "https://www.livedesignonline.com/news/korean-broadcaster-mbc-deploys-analog-way-aquilon-rs4-systems-live-countrywide-election"
             }
+          ],
+          "tags": [
+            "switching",
+            "deployment"
           ]
         },
         {
@@ -521,6 +569,10 @@
               "label": "Analog Way",
               "url": "https://www.analogway.com/news-center/aquilon-firmware-6-2-stereoscopic-3d-and-backup-groups"
             }
+          ],
+          "tags": [
+            "switching",
+            "firmware"
           ]
         }
       ],
@@ -528,7 +580,8 @@
       "match": "analog ?way|aquilon|livepremier",
       "newsroom": [
         "https://www.analogway.com/news-center"
-      ]
+      ],
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     },
     {
       "key": "pixelhue",
@@ -550,6 +603,10 @@
               "label": "Inavate",
               "url": "https://www.inavateonthenet.net/features/article/pixelhue-calls-for-lighter-avoverip-deployments-in-enterprise-retail-and-education"
             }
+          ],
+          "tags": [
+            "avoip",
+            "led-processing"
           ]
         },
         {
@@ -569,6 +626,10 @@
               "label": "Audio Effetti",
               "url": "https://audioeffetti.com/en/news/pixelflow-2-0-enhanced-control-new-features-and-improved-performance-for-pixelhue-n219419"
             }
+          ],
+          "tags": [
+            "led-processing",
+            "software"
           ]
         }
       ],
@@ -576,7 +637,8 @@
       "match": "pixel ?hue|\\b(q8|p80|p20)\\b",
       "newsroom": [
         "https://pixelhue.com"
-      ]
+      ],
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     },
     {
       "key": "smpte",
@@ -600,6 +662,10 @@
               "label": "SMPTE",
               "url": "https://www.smpte.org/blog/smpte-identifies-key-requirements-for-content-provenance-and-authenticity-in-the-age-of-ai"
             }
+          ],
+          "tags": [
+            "standards",
+            "ai"
           ]
         },
         {
@@ -616,6 +682,10 @@
               "label": "SMPTE",
               "url": "https://www.smpte.org/blog/the-studio-bh-and-riedel-communications-power-the-smpte-mts-solutions-hub-with-advanced-video-infrastructure-and-communications-technology"
             }
+          ],
+          "tags": [
+            "avoip",
+            "deployment"
           ]
         }
       ],
@@ -637,7 +707,8 @@
           ],
           "pinned": true
         }
-      ]
+      ],
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     },
     {
       "key": "panasonic",
@@ -662,6 +733,10 @@
               "label": "Panasonic Connect",
               "url": "https://pro-av.panasonic.net/en/whatsnew/"
             }
+          ],
+          "tags": [
+            "switching",
+            "firmware"
           ]
         },
         {
@@ -684,7 +759,10 @@
             }
           ],
           "spec": "6K full-frame sensor · L-Mount · Blackmagic RAW and ProRes RAW · 4K 120p",
-          "what": "Panasonic lists the AU-SHX1 as a 4K video camera built on the full-frame LUMIX S Series imaging system, with a 6K (24.1MP) full-frame partially stacked CMOS sensor and the L-Mount. It records Blackmagic RAW to an external SSD, ProRes RAW and unlimited 4K 120p. The AU-LPU1 Live Production Unit, sold separately, is designed for multi-camera recording at live events and adds live streaming and remote control. Price and release date are not stated on the page."
+          "what": "Panasonic lists the AU-SHX1 as a 4K video camera built on the full-frame LUMIX S Series imaging system, with a 6K (24.1MP) full-frame partially stacked CMOS sensor and the L-Mount. It records Blackmagic RAW to an external SSD, ProRes RAW and unlimited 4K 120p. The AU-LPU1 Live Production Unit, sold separately, is designed for multi-camera recording at live events and adds live streaming and remote control. Price and release date are not stated on the page.",
+          "tags": [
+            "cameras"
+          ]
         },
         {
           "id": "panasonic-led-color-adjustment-fw",
@@ -700,6 +778,10 @@
               "label": "Panasonic Connect",
               "url": "https://pro-av.panasonic.net/en/whatsnew/"
             }
+          ],
+          "tags": [
+            "cameras",
+            "firmware"
           ]
         },
         {
@@ -716,6 +798,9 @@
               "label": "Panasonic Connect",
               "url": "https://pro-av.panasonic.net/en/whatsnew/"
             }
+          ],
+          "tags": [
+            "switching"
           ]
         },
         {
@@ -733,7 +818,11 @@
               "url": "https://pro-av.panasonic.net/en/whatsnew/"
             }
           ],
-          "what": "Panasonic's What's New list shows the KAIROS firmware updated to ver. 2.1.6. The change notes sit behind Panasonic's support login, so what changed is not stated here."
+          "what": "Panasonic's What's New list shows the KAIROS firmware updated to ver. 2.1.6. The change notes sit behind Panasonic's support login, so what changed is not stated here.",
+          "tags": [
+            "switching",
+            "firmware"
+          ]
         },
         {
           "id": "panasonic-aw-ue200k",
@@ -755,6 +844,10 @@
               "label": "Panasonic press release",
               "url": "https://news.panasonic.com/global/press/en260902-4"
             }
+          ],
+          "tags": [
+            "ptz",
+            "cameras"
           ]
         }
       ],
@@ -800,7 +893,36 @@
           ],
           "pinned": true
         }
-      ]
+      ],
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
     }
-  ]
+  ],
+  "tag_guide": {
+    "purpose": "Owner-approved tagging. The daily task tags EVERY item it writes (vendor tabs and briefing) by reading the post itself, not the vendor. Tags are lowercase, no spaces, hyphens allowed. Use 1 to 4 topic tags from the vocabulary, plus any vendor-specific tags from that vendor's owner_note (e.g. premierepro, OWC, owcnews, owcstorage, mittiplayback). If a post clearly covers a topic that has no vocabulary tag, create a short new lowercase tag and mention it in open_questions so the owner can approve it. Never tag from the vendor name alone. The 'beat' stays one of led, switching, replay, cloud, field (it drives the card label); tags carry the finer topic.",
+    "vocabulary": {
+      "playback": "media servers and playback software or engines (Mitti, Millumin, Pixera, CorePlay, HyperDeck playback)",
+      "capture": "capture and ingest devices, cards, readers (UltraStudio, Atlas cards)",
+      "recording": "recorders and record workflows",
+      "storage": "drives, RAID, NAS, shared storage",
+      "audio": "microphones, mixers, audio interfaces, intercom, Dante, Fairlight",
+      "avoip": "AV over IP: ST 2110, IPMX, NDI, SRT, network switches and IP video gear",
+      "led-processing": "LED and screen processors, image processing, blending, warping",
+      "projection": "projectors, lenses, projection mapping",
+      "switching": "production and presentation switchers and routers",
+      "cameras": "cameras and camera control",
+      "ptz": "PTZ and remote cameras",
+      "graphics": "graphics, titling, OGraf, motion graphics engines",
+      "streaming": "encoding, streaming and contribution",
+      "cloud": "cloud production and cloud services",
+      "editing": "editing, color and finishing software",
+      "ai": "AI and generative features",
+      "standards": "standards, bodies, interoperability, provenance",
+      "firmware": "a firmware release",
+      "software": "a software release or version",
+      "deployment": "a named customer deployment or case study",
+      "show-news": "trade-show announcements and booth news",
+      "training": "classes and certification",
+      "sale": "pricing offers and promotions"
+    }
+  }
 }
