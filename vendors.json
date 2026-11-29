@@ -34,7 +34,8 @@
               "label": "Adobe Blog",
               "url": "https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control"
             }
-          ]
+          ],
+          "category": "Editing"
         },
         {
           "id": "adobe-premiere-mobile-firefly-music",
@@ -58,7 +59,8 @@
               "label": "Adobe Blog",
               "url": "https://blog.adobe.com/en/publish/2026/11/10/adobe-firefly-premiere-mobile-ways-create-videos-edit-content-perfect-soundtrack-stories"
             }
-          ]
+          ],
+          "category": "Editing"
         }
       ],
       "owner_note": "Owner rule: on every Adobe item that is about Premiere Pro (new features, releases, workflows, integrations), add \"tags\": [\"premierepro\"] to that item. Items not about Premiere Pro get no tag. Pull only Adobe's own blog posts (blog.adobe.com), dated, never trade coverage. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
@@ -91,7 +93,8 @@
           "what": "Blackmagic Design lists it as the world's first 7th order ambisonic microphone, with 108 MEMS microphones and a built-in spatial encoder, connecting over a single USB-C cable. The kit adds a windshield and a locking USB-C cable. MSRP excludes sales tax and shipping.",
           "tags": [
             "audio"
-          ]
+          ],
+          "category": "Audio"
         },
         {
           "id": "blackmagic-ultrastudio-express-hd",
@@ -113,7 +116,8 @@
           "tags": [
             "capture",
             "playback"
-          ]
+          ],
+          "category": "Capture"
         },
         {
           "id": "blackmagic-fusion-studio-21-1-2",
@@ -135,7 +139,8 @@
           "tags": [
             "graphics",
             "software"
-          ]
+          ],
+          "category": "Graphics"
         },
         {
           "id": "blackmagic-ethernet-switch-820",
@@ -156,7 +161,8 @@
           "what": "Blackmagic Design lists the Ethernet Switch 820 with eight 100G QSFP ports, two 10G ports, two redundant PTP clock ports, a dedicated NMOS control port and a separate management port, with dual redundant power supplies. It offers basic SMPTE 2110 routing with simple router control. MSRP includes duties and excludes sales tax and shipping.",
           "tags": [
             "avoip"
-          ]
+          ],
+          "category": "AV over IP"
         },
         {
           "id": "davinci-resolve-21-1",
@@ -178,7 +184,8 @@
           "tags": [
             "editing",
             "software"
-          ]
+          ],
+          "category": "Editing"
         }
       ],
       "direct": true,
@@ -217,7 +224,8 @@
               "label": "OWC Blog",
               "url": "https://www.owc.com/blog/nas-vs-raid-whats-the-difference-and-which-does-your-studio-need"
             }
-          ]
+          ],
+          "category": "Storage"
         },
         {
           "id": "owc-inter-bee-2026",
@@ -241,7 +249,8 @@
               "label": "OWC News",
               "url": "https://www.owc.com/news/other-world-computing-owc-to-showcase-unprecedented-breadth-and-depth-of-memory-cards-readers-storage-and-connectivity-solutions-at-inter-bee-2026"
             }
-          ]
+          ],
+          "category": "Show news"
         },
         {
           "id": "owc-what-is-a-nas",
@@ -264,7 +273,8 @@
               "label": "OWC Blog",
               "url": "https://www.owc.com/blog/what-is-a-nas-and-when-does-your-creative-team-need-it"
             }
-          ]
+          ],
+          "category": "Storage"
         },
         {
           "id": "owc-thunderbay-4-tb5",
@@ -294,7 +304,8 @@
               "label": "OWC",
               "url": "https://www.owc.com/blog/new-owc-thunderbay-4-adds-thunderbolt-5-and-up-to-128tb-for-streamlined-post-production-photography-workflows"
             }
-          ]
+          ],
+          "category": "Storage"
         },
         {
           "id": "owc-express-1m2-80g",
@@ -319,7 +330,8 @@
               "label": "OWC Blog",
               "url": "https://www.owc.com/blog/owc-express-1m2-vs-express-1m2-80g-when-to-step-up-to-80gb-s"
             }
-          ]
+          ],
+          "category": "Storage"
         },
         {
           "id": "owc-profusion-expo-2026",
@@ -343,7 +355,8 @@
               "label": "OWC News",
               "url": "https://www.owc.com/news/other-world-computing-owc-to-showcase-lineup-of-memory-cards-readers-storage-and-connectivity-solutions-at-profusion-expo-2026"
             }
-          ]
+          ],
+          "category": "Show news"
         }
       ]
     },
@@ -379,7 +392,8 @@
               "label": "imimot",
               "url": "https://imimot.com/blog/mitti-3-has-arrived"
             }
-          ]
+          ],
+          "category": "Playback"
         },
         {
           "id": "imimot-black-friday-2026",
@@ -403,7 +417,8 @@
             "mittiplayback",
             "playback",
             "sale"
-          ]
+          ],
+          "category": "Sale"
         }
       ]
     },
@@ -430,7 +445,8 @@
             }
           ],
           "pinned": true,
-          "status_label": "Pinned"
+          "status_label": "Pinned",
+          "category": "LED / Processing"
         },
         {
           "id": "barco-encore3-10-2",
@@ -443,7 +459,8 @@
               "label": "Barco",
               "url": "https://www.barco.com/en/news/news-insights/live-events/encore3-toolsetv102"
             }
-          ]
+          ],
+          "category": "LED / Processing"
         },
         {
           "id": "barco-qdx-rentex",
@@ -456,7 +473,8 @@
               "label": "Barco",
               "url": "https://www.barco.com/en/news/news-insights/live-events/qdx-rentex"
             }
-          ]
+          ],
+          "category": "Projection"
         },
         {
           "id": "barco-qdx-fuse",
@@ -469,7 +487,8 @@
               "label": "Barco",
               "url": "https://www.barco.com/en/inspiration/news-insights/live-events/qdx-fuse"
             }
-          ]
+          ],
+          "category": "Projection"
         }
       ],
       "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
@@ -502,7 +521,8 @@
           ],
           "tags": [
             "playback"
-          ]
+          ],
+          "category": "Playback"
         },
         {
           "id": "analogway-konstanz-powerwall-aquilon-cplus",
@@ -522,7 +542,8 @@
           "tags": [
             "switching",
             "deployment"
-          ]
+          ],
+          "category": "Switching"
         },
         {
           "id": "analogway-mbc-aquilon-rs4-election",
@@ -550,7 +571,8 @@
           "tags": [
             "switching",
             "deployment"
-          ]
+          ],
+          "category": "Switching"
         },
         {
           "id": "analogway-aquilon-firmware-6-2",
@@ -573,7 +595,8 @@
           "tags": [
             "switching",
             "firmware"
-          ]
+          ],
+          "category": "Switching"
         }
       ],
       "label": "Analog Way",
@@ -607,7 +630,8 @@
           "tags": [
             "avoip",
             "led-processing"
-          ]
+          ],
+          "category": "AV over IP"
         },
         {
           "id": "pixelhue-pixelflow-2-0",
@@ -630,7 +654,8 @@
           "tags": [
             "led-processing",
             "software"
-          ]
+          ],
+          "category": "LED / Processing"
         }
       ],
       "label": "PixelHue",
@@ -666,7 +691,8 @@
           "tags": [
             "standards",
             "ai"
-          ]
+          ],
+          "category": "Standards"
         },
         {
           "id": "smpte-bh-riedel-mts-solutions-hub",
@@ -686,7 +712,8 @@
           "tags": [
             "avoip",
             "deployment"
-          ]
+          ],
+          "category": "AV over IP"
         }
       ],
       "curated": [
@@ -705,7 +732,8 @@
               "url": "https://www.smpte.org/blog/smpte-identifies-key-requirements-for-content-provenance-and-authenticity-in-the-age-of-ai"
             }
           ],
-          "pinned": true
+          "pinned": true,
+          "category": "Standards"
         }
       ],
       "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
@@ -737,7 +765,8 @@
           "tags": [
             "switching",
             "firmware"
-          ]
+          ],
+          "category": "Switching"
         },
         {
           "id": "panasonic-au-shx1-au-lpu1",
@@ -762,7 +791,8 @@
           "what": "Panasonic lists the AU-SHX1 as a 4K video camera built on the full-frame LUMIX S Series imaging system, with a 6K (24.1MP) full-frame partially stacked CMOS sensor and the L-Mount. It records Blackmagic RAW to an external SSD, ProRes RAW and unlimited 4K 120p. The AU-LPU1 Live Production Unit, sold separately, is designed for multi-camera recording at live events and adds live streaming and remote control. Price and release date are not stated on the page.",
           "tags": [
             "cameras"
-          ]
+          ],
+          "category": "Cameras"
         },
         {
           "id": "panasonic-led-color-adjustment-fw",
@@ -782,7 +812,8 @@
           "tags": [
             "cameras",
             "firmware"
-          ]
+          ],
+          "category": "Cameras"
         },
         {
           "id": "panasonic-kairos-alliance-media-links",
@@ -801,7 +832,8 @@
           ],
           "tags": [
             "switching"
-          ]
+          ],
+          "category": "Switching"
         },
         {
           "id": "panasonic-kairos-firmware-2-1-6",
@@ -822,7 +854,8 @@
           "tags": [
             "switching",
             "firmware"
-          ]
+          ],
+          "category": "Switching"
         },
         {
           "id": "panasonic-aw-ue200k",
@@ -848,7 +881,8 @@
           "tags": [
             "ptz",
             "cameras"
-          ]
+          ],
+          "category": "PTZ"
         }
       ],
       "curated": [
@@ -868,7 +902,8 @@
             }
           ],
           "what": "Panasonic's What's New list shows the KAIROS firmware updated to ver. 2.1.6. The change notes sit behind Panasonic's support login, so what changed is not stated here.",
-          "pinned": true
+          "pinned": true,
+          "category": "Switching"
         },
         {
           "id": "panasonic-aw-ue200k",
@@ -891,7 +926,8 @@
               "url": "https://news.panasonic.com/global/press/en260902-4"
             }
           ],
-          "pinned": true
+          "pinned": true,
+          "category": "PTZ"
         }
       ],
       "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
@@ -905,7 +941,7 @@
         "https://www.reddigitalcinema.com/stories"
       ],
       "direct": true,
-      "owner_note": "Owner rule (RED Broadcast): pull RED's own pages only (reddigitalcinema.com), dated, never trade coverage. Cover Cine-Broadcast and live-production news: broadcast and live camera configurations, V-RAPTOR XL, Cine-Broadcast products, workflows and live-event case studies. The cine-broadcast page is a landing page with no post list, so also check reddigitalcinema.com/stories for broadcast or live posts. The pinned Monolith Show story lives in curated and stays. ALSO tag every item with topic tags from top-level tag_guide. Keep this field unchanged.",
+      "owner_note": "Owner rule (RED Broadcast): pull RED's own pages only (reddigitalcinema.com), dated, never trade coverage. Cover Cine-Broadcast and live-production news: broadcast and live camera configurations, V-RAPTOR XL, Cine-Broadcast products, workflows and live-event case studies. The cine-broadcast page is a landing page with no post list, so also check reddigitalcinema.com/stories for broadcast or live posts. The pinned Monolith Show story lives in curated and stays. ALSO tag every item with topic tags from top-level tag_guide. Keep this field unchanged. The vendor's learn_more block (title, summary, links) is owner-written product info for a pop-out; keep it unchanged.",
       "items": [],
       "curated": [
         {
@@ -930,9 +966,24 @@
               "label": "RED",
               "url": "https://www.reddigitalcinema.com/stories/monolith-show"
             }
-          ]
+          ],
+          "category": "Cameras"
         }
-      ]
+      ],
+      "learn_more": {
+        "title": "About RED Cine-Broadcast",
+        "summary": "RED's Cine-Broadcast line brings the RED cinematic look to broadcast and live events, built around the V-RAPTOR and V-RAPTOR XL cameras.",
+        "links": [
+          {
+            "label": "RED Cine-Broadcast",
+            "url": "https://www.reddigitalcinema.com/cine-broadcast"
+          },
+          {
+            "label": "RED stories",
+            "url": "https://www.reddigitalcinema.com/stories"
+          }
+        ]
+      }
     },
     {
       "key": "arri",
@@ -943,7 +994,7 @@
         "https://www.arri.com/en/company/arri-news"
       ],
       "direct": true,
-      "owner_note": "Owner rule (ARRI Live): pull ARRI's own content only. Sources: the Video Room section of https://www.arri.com/en/live-systems/live-cameras (videos on ARRI's own YouTube/Vimeo channel are allowed; take the date from the video page, never guess) and live/multicam/ALEXA 35 Live/AMIRA Live items in the ARRI newsroom (arri.com/en/company/arri-news, arri.com/news-en/...). Never trade coverage. The Video Room has no dates on the page, so add a video only when its upload date can be read. ALSO tag every item with topic tags from top-level tag_guide. Keep this field unchanged.",
+      "owner_note": "Owner rule (ARRI Live): pull ARRI's own content only. Sources: the Video Room section of https://www.arri.com/en/live-systems/live-cameras (videos on ARRI's own YouTube/Vimeo channel are allowed; take the date from the video page, never guess) and live/multicam/ALEXA 35 Live/AMIRA Live items in the ARRI newsroom (arri.com/en/company/arri-news, arri.com/news-en/...). Never trade coverage. The Video Room has no dates on the page, so add a video only when its upload date can be read. ALSO tag every item with topic tags from top-level tag_guide. Keep this field unchanged. The vendor's learn_more block (title, summary, links) is owner-written product info for a pop-out; keep it unchanged.",
       "items": [
         {
           "id": "arri-eurovision-2026",
@@ -967,7 +1018,8 @@
               "label": "ARRI",
               "url": "https://www.arri.com/news-en/arri-makes-history-at-eurovision-2026"
             }
-          ]
+          ],
+          "category": "Cameras"
         },
         {
           "id": "arri-alexa-35-live-guided-tour",
@@ -989,7 +1041,8 @@
               "label": "ARRI on YouTube",
               "url": "https://www.youtube.com/watch?v=tJ2_QtibLdE"
             }
-          ]
+          ],
+          "category": "Cameras"
         },
         {
           "id": "arri-alexa-35-live-tech-talk",
@@ -1011,13 +1064,32 @@
               "label": "ARRI on YouTube",
               "url": "https://www.youtube.com/watch?v=y3H_08fKzL8"
             }
-          ]
+          ],
+          "category": "Cameras"
         }
-      ]
+      ],
+      "learn_more": {
+        "title": "About ARRI Live",
+        "summary": "ARRI's live camera range pairs the ARRI Multicam System with the ALEXA 35 Live, ALEXA 35 Live Xtreme and AMIRA Live cameras for live entertainment and multi-camera productions.",
+        "links": [
+          {
+            "label": "ARRI Live cameras",
+            "url": "https://www.arri.com/en/live-systems/live-cameras"
+          },
+          {
+            "label": "ARRI newsroom",
+            "url": "https://www.arri.com/en/company/arri-news"
+          },
+          {
+            "label": "ALEXA 35 Live guided tour (video)",
+            "url": "https://www.youtube.com/watch?v=tJ2_QtibLdE"
+          }
+        ]
+      }
     }
   ],
   "tag_guide": {
-    "purpose": "Owner-approved tagging, self-growing. The daily task tags EVERY item it writes (vendor tabs and briefing) by reading the post itself, never from the vendor name alone. Tags are lowercase, no spaces, hyphens allowed. Use 1 to 4 topic tags from 'vocabulary', plus any vendor-specific tags from that vendor's owner_note (e.g. premierepro, OWC, owcnews, owcstorage, mittiplayback; keep their casing as written). GROWING THE LIST (owner chose this): when a post clearly covers a topic with no suitable tag, the task may ADD a new tag to 'vocabulary' in this file with a one-line meaning and a leading 'NEW: ' on the meaning. Rules: reuse an existing tag before inventing one; keep it short, lowercase and reusable across vendors; it must plausibly apply to more than one post; product names are not tags (except the owner's vendor tags); never rename, delete or reorder existing tags; write the new tag with the rest of vendors.json in the same run and keep this whole tag_guide block in the file unchanged otherwise. REPORTING: whenever a tag is added, say so in the final run summary on one line (e.g. 'New tag: lighting - lighting consoles and fixtures') and in open_questions. When used, the owner may later ask to keep, rename or merge new tags; the leading 'NEW: ' stays until the owner approves. The 'beat' stays one of led, switching, replay, cloud, field (it drives the card label); tags carry the finer topic.",
+    "purpose": "Owner-approved tagging, self-growing. The daily task tags EVERY item it writes (vendor tabs and briefing) by reading the post itself, never from the vendor name alone. Tags are lowercase, no spaces, hyphens allowed. Use 1 to 4 topic tags from 'vocabulary', plus any vendor-specific tags from that vendor's owner_note (e.g. premierepro, OWC, owcnews, owcstorage, mittiplayback; keep their casing as written). GROWING THE LIST (owner chose this): when a post clearly covers a topic with no suitable tag, the task may ADD a new tag to 'vocabulary' in this file with a one-line meaning and a leading 'NEW: ' on the meaning. Rules: reuse an existing tag before inventing one; keep it short, lowercase and reusable across vendors; it must plausibly apply to more than one post; product names are not tags (except the owner's vendor tags); never rename, delete or reorder existing tags; write the new tag with the rest of vendors.json in the same run and keep this whole tag_guide block in the file unchanged otherwise. REPORTING: whenever a tag is added, say so in the final run summary on one line (e.g. 'New tag: lighting - lighting consoles and fixtures') and in open_questions. When used, the owner may later ask to keep, rename or merge new tags; the leading 'NEW: ' stays until the owner approves. The 'beat' stays one of led, switching, replay, cloud, field (it drives the card label); tags carry the finer topic. CATEGORY (card label): every item the task writes ALSO gets a short 'category' string, the label of the item's MAIN topic from category_labels (e.g. Mitti 3.0 -> 'Playback', an ambisonic microphone -> 'Audio', an Ethernet switch -> 'AV over IP', a camera -> 'Cameras'). Pick the single topic the post is mainly about, not the vendor. If the post's main topic is new, add a label for the new tag to category_labels the same way new tags are added. Never leave a vendor item without a category. 'beat' stays as it is for internal use; the page shows 'category' on the card and falls back to the beat label only when category is missing.",
     "vocabulary": {
       "playback": "media servers and playback software or engines (Mitti, Millumin, Pixera, CorePlay, HyperDeck playback)",
       "capture": "capture and ingest devices, cards, readers (UltraStudio, Atlas cards)",
@@ -1042,6 +1114,31 @@
       "show-news": "trade-show announcements and booth news",
       "training": "classes and certification",
       "sale": "pricing offers and promotions"
+    },
+    "category_labels": {
+      "playback": "Playback",
+      "capture": "Capture",
+      "recording": "Recording",
+      "storage": "Storage",
+      "audio": "Audio",
+      "avoip": "AV over IP",
+      "led-processing": "LED / Processing",
+      "projection": "Projection",
+      "switching": "Switching",
+      "cameras": "Cameras",
+      "ptz": "PTZ",
+      "graphics": "Graphics",
+      "streaming": "Streaming",
+      "cloud": "Cloud",
+      "editing": "Editing",
+      "ai": "AI",
+      "standards": "Standards",
+      "firmware": "Firmware",
+      "software": "Software",
+      "deployment": "Deployment",
+      "show-news": "Show news",
+      "training": "Training",
+      "sale": "Sale"
     }
   }
 }
