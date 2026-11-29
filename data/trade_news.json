@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:22:29Z",
+ "generated_at": "2026-11-29T13:47:01Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -466,42 +466,6 @@
      "url": "https://www.tvtechnology.com/regulatory-legal/newsmax-asks-court-to-block-foxs-acquisition-of-roku",
      "date": "2026-11-19",
      "relevant": false
-    },
-    {
-     "title": "NDI Releases Latest Version With Recording, Playback APIs",
-     "url": "https://www.tvtechnology.com/infrastructure/ip-networking/ndi-releases-latest-version-with-recording-playback-apis",
-     "date": "2026-11-18",
-     "relevant": true
-    },
-    {
-     "title": "BPS Trial at Dominion Energy Substation Proves Successful",
-     "url": "https://www.tvtechnology.com/platform/broadcast/bps-trial-at-dominion-energy-substation-proves-successful",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "Rise Awards 2026 Celebrate Inspirational Women in Broadcast",
-     "url": "https://www.tvtechnology.com/business/people/rise-awards-2026-celebrate-inspirational-women-in-broadcast",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "AES Adds Dialogue Intelligibility to Loudness Website",
-     "url": "https://www.tvtechnology.com/standards/aes-adds-dialogue-intelligibility-to-loudness-website",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "Spanish Media Group Deploys Lawo IP Audio Infrastructure",
-     "url": "https://www.tvtechnology.com/production/spanish-media-group-deploys-lawo-ip-audio-infrastructure",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "wTVision Qualifies NEOiD PTZ Cameras for Virtual Sets, AR",
-     "url": "https://www.tvtechnology.com/production/virtual-production/wtvision-qualifies-neoid-ptz-cameras-for-virtual-sets-ar",
-     "date": "2026-11-18",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -900,42 +864,6 @@
      "url": "https://www.avnetwork.com/news/avpro-edge-delivers-4k-sdvoe-performance-and-h-265-efficiency-simultaneously",
      "date": "2026-11-19",
      "relevant": false
-    },
-    {
-     "title": "Now Available: NDI 6.4 Adds Recording, Playback, and More",
-     "url": "https://www.avnetwork.com/news/now-available-ndi-6-4-adds-recording-playback-and-more",
-     "date": "2026-11-18",
-     "relevant": true
-    },
-    {
-     "title": "On Audio: SoundTube Entertainment",
-     "url": "https://www.avnetwork.com/news/on-audio-soundtube-entertainment",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "Nominations Open for ISE 2027 Best of Show Awards",
-     "url": "https://www.avnetwork.com/news/enter-the-ise-2027-best-of-show-awards",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "AV Storage, Refined: Peerless-AV Introduces the Refinio Credenza",
-     "url": "https://www.avnetwork.com/news/av-storage-refined-peerless-av-introduces-the-refinio-credenza",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "Auracast Goes Off-Broadway to Ensure Assistive Listening Is Always On",
-     "url": "https://www.avnetwork.com/news/auracast-goes-off-broadway-to-ensure-assistive-listening-is-always-on",
-     "date": "2026-11-18",
-     "relevant": false
-    },
-    {
-     "title": "Viewpoint: Stop Counting Badge Swipes",
-     "url": "https://www.avnetwork.com/business/expert-opinions/viewpoint-stop-counting-badge-swipes",
-     "date": "2026-11-18",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -1209,8 +1137,20 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-11-27",
+   "newest_item_date": "2026-11-28",
    "items": [
+    {
+     "title": "Why Jan Wegener Picks Canon’s RF 200-800mm for Unpredictable Wildlife",
+     "url": "https://www.provideocoalition.com/canon-rf-200-800mm-wildlife-photography/",
+     "date": "2026-11-28",
+     "relevant": false
+    },
+    {
+     "title": "Avid Ready to Edit & Ready to Play",
+     "url": "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play/",
+     "date": "2026-11-28",
+     "relevant": false
+    },
     {
      "title": "How Five Movie Parade Scenes Were Filmed: Real Events and Built Crowds",
      "url": "https://www.provideocoalition.com/how-movie-parade-scenes-were-filmed/",
@@ -1257,18 +1197,6 @@
      "title": "Plugs, Boots, Copper – Know Your Cable Maintenance & Replacement Parts",
      "url": "https://www.provideocoalition.com/plugs-boots-copper-know-your-cable-maintenance-replacement-parts/",
      "date": "2026-11-24",
-     "relevant": false
-    },
-    {
-     "title": "Tool Tip Tuesday for Adobe Premiere: Creating Groups in Color Mode",
-     "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-creating-groups-in-color-mode/",
-     "date": "2026-11-24",
-     "relevant": false
-    },
-    {
-     "title": "What Editors Can Learn from the Greatest Ad Agencies",
-     "url": "https://www.provideocoalition.com/what-editors-can-learn-from-the-greatest-ad-agencies/",
-     "date": "2026-11-23",
      "relevant": false
     }
    ],
