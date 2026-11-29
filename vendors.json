@@ -446,7 +446,7 @@
           ],
           "pinned": true,
           "status_label": "Pinned",
-          "category": "High Resolution Switcher"
+          "category": "High Resolution Switching"
         },
         {
           "id": "barco-encore3-10-2",
@@ -460,7 +460,7 @@
               "url": "https://www.barco.com/en/news/news-insights/live-events/encore3-toolsetv102"
             }
           ],
-          "category": "High Resolution Switcher"
+          "category": "High Resolution Switching"
         },
         {
           "id": "barco-qdx-rentex",
@@ -491,7 +491,7 @@
           "category": "Projection"
         }
       ],
-      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULE (owner): anything about ENCORE3 gets category \"High Resolution Switcher\"."
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULE (owner): anything about ENCORE3 gets category \"High Resolution Switching\"."
     },
     {
       "key": "analogway",
@@ -543,7 +543,7 @@
             "switching",
             "deployment"
           ],
-          "category": "High Resolution Switcher"
+          "category": "High Resolution Switching"
         },
         {
           "id": "analogway-mbc-aquilon-rs4-election",
@@ -572,7 +572,7 @@
             "switching",
             "deployment"
           ],
-          "category": "High Resolution Switcher"
+          "category": "High Resolution Switching"
         },
         {
           "id": "analogway-aquilon-firmware-6-2",
@@ -596,7 +596,7 @@
             "switching",
             "firmware"
           ],
-          "category": "High Resolution Switcher"
+          "category": "High Resolution Switching"
         }
       ],
       "label": "Analog Way",
@@ -604,7 +604,7 @@
       "newsroom": [
         "https://www.analogway.com/news-center"
       ],
-      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULES (owner): Aquilon items get category \"High Resolution Switcher\"; CorePlay / CorePlay Tetra items get \"Playback\"; anything about an LED product or LED processing gets \"LED / Processing\"."
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULES (owner): Aquilon items get category \"High Resolution Switching\"; CorePlay / CorePlay Tetra items get \"Playback\"; anything about an LED product or LED processing gets \"LED / Processing\"."
     },
     {
       "key": "pixelhue",
@@ -1140,7 +1140,7 @@
       "show-news": "Show news",
       "training": "Training",
       "sale": "Sale",
-      "high-res-switching": "High Resolution Switcher",
+      "high-res-switching": "High Resolution Switching",
       "broadcast-switching": "Broadcast Switcher",
       "capture-playback": "Capture / Playback",
       "class": "Class"
@@ -1169,7 +1169,7 @@
       "Training": "#86EFAC",
       "Sale": "#FCA5A5",
       "Motion Graphics": "#A3E635",
-      "High Resolution Switcher": "#5B8CFF",
+      "High Resolution Switching": "#5B8CFF",
       "Broadcast Switcher": "#FF7A59",
       "Capture / Playback": "#5EEAD4",
       "Class": "#F0ABFC"
