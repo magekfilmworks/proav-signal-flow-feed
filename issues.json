@@ -4516,7 +4516,7 @@
           "watch": "Reseller stock and confirmed U.S. list price.",
           "what": "Blackmagic launched UltraStudio Express HD, its first UltraStudio on USB4/Thunderbolt 4. It is a single-cable, bus-powered capture and playback unit with 3G-SDI I/O (dual outputs switchable to fill and key), an HDMI monitor out, analog video and audio inputs for tape archiving, reference input and RS-422 deck control. It supports SD and HD up to 1080p60 and works with the DeckLink API and Desktop Video SDK.",
           "why": "It's a cheap laptop-based way to add fill/key playback, ingest or a deck-controlled capture station for a flypack or graphics position. Published prices differ between outlets, so check the reseller quote, especially after Blackmagic's Oct 20 price increase.",
-          "category": "Capture"
+          "category": "Capture / Playback"
         },
         {
           "beat": "cloud",

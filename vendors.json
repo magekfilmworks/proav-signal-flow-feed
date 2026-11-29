@@ -117,7 +117,7 @@
             "capture",
             "playback"
           ],
-          "category": "Capture"
+          "category": "Capture / Playback"
         },
         {
           "id": "blackmagic-fusion-studio-21-1-2",
@@ -140,7 +140,7 @@
             "graphics",
             "software"
           ],
-          "category": "Graphics"
+          "category": "Motion Graphics"
         },
         {
           "id": "blackmagic-ethernet-switch-820",
@@ -185,11 +185,11 @@
             "editing",
             "software"
           ],
-          "category": "Editing"
+          "category": "Motion Graphics"
         }
       ],
       "direct": true,
-      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULES (owner): Fusion gets \"Motion Graphics\"; DaVinci Resolve gets \"Editing\"; ATEM gets \"Broadcast Switcher\"; anything UltraStudio gets \"Capture / Playback\" (tags capture and playback)."
     },
     {
       "key": "owc",
@@ -446,7 +446,7 @@
           ],
           "pinned": true,
           "status_label": "Pinned",
-          "category": "LED / Processing"
+          "category": "High Resolution Switcher"
         },
         {
           "id": "barco-encore3-10-2",
@@ -460,7 +460,7 @@
               "url": "https://www.barco.com/en/news/news-insights/live-events/encore3-toolsetv102"
             }
           ],
-          "category": "LED / Processing"
+          "category": "High Resolution Switcher"
         },
         {
           "id": "barco-qdx-rentex",
@@ -491,7 +491,7 @@
           "category": "Projection"
         }
       ],
-      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULE (owner): anything about ENCORE3 gets category \"High Resolution Switcher\"."
     },
     {
       "key": "analogway",
@@ -543,7 +543,7 @@
             "switching",
             "deployment"
           ],
-          "category": "Switching"
+          "category": "High Resolution Switcher"
         },
         {
           "id": "analogway-mbc-aquilon-rs4-election",
@@ -572,7 +572,7 @@
             "switching",
             "deployment"
           ],
-          "category": "Switching"
+          "category": "High Resolution Switcher"
         },
         {
           "id": "analogway-aquilon-firmware-6-2",
@@ -596,7 +596,7 @@
             "switching",
             "firmware"
           ],
-          "category": "Switching"
+          "category": "High Resolution Switcher"
         }
       ],
       "label": "Analog Way",
@@ -604,7 +604,7 @@
       "newsroom": [
         "https://www.analogway.com/news-center"
       ],
-      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
+      "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about. CATEGORY RULES (owner): Aquilon items get category \"High Resolution Switcher\"; CorePlay / CorePlay Tetra items get \"Playback\"; anything about an LED product or LED processing gets \"LED / Processing\"."
     },
     {
       "key": "pixelhue",
@@ -1127,7 +1127,7 @@
       "switching": "Switching",
       "cameras": "Cameras",
       "ptz": "PTZ",
-      "graphics": "Graphics",
+      "graphics": "Motion Graphics",
       "streaming": "Streaming",
       "cloud": "Cloud",
       "editing": "Editing",
@@ -1138,7 +1138,10 @@
       "deployment": "Deployment",
       "show-news": "Show news",
       "training": "Training",
-      "sale": "Sale"
+      "sale": "Sale",
+      "high-res-switching": "High Resolution Switcher",
+      "broadcast-switching": "Broadcast Switcher",
+      "capture-playback": "Capture / Playback"
     },
     "category_colors": {
       "Playback": "#38BDF8",
@@ -1152,7 +1155,6 @@
       "Switching": "#60A5FA",
       "Cameras": "#F472B6",
       "PTZ": "#E879F9",
-      "Graphics": "#A3E635",
       "Streaming": "#22D3EE",
       "Cloud": "#818CF8",
       "Editing": "#FB7185",
@@ -1163,7 +1165,11 @@
       "Deployment": "#34D399",
       "Show news": "#FDBA74",
       "Training": "#86EFAC",
-      "Sale": "#FCA5A5"
+      "Sale": "#FCA5A5",
+      "Motion Graphics": "#A3E635",
+      "High Resolution Switcher": "#5B8CFF",
+      "Broadcast Switcher": "#FF7A59",
+      "Capture / Playback": "#5EEAD4"
     },
     "category_colors_note": "Keyed by category LABEL (the exact string in item.category). Hex is the label text/accent colour on the dark theme; the pill background is the same colour at about 14% opacity and the border at about 35%. Unknown or missing label: keep the current grey pill. When the task adds a NEW label it must add a colour here too, picked from an unused hue."
   }
