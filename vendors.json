@@ -323,7 +323,7 @@
         "https://imimot.com/blog"
       ],
       "direct": true,
-      "owner_note": "Owner rule: pull imimot's own blog posts about Mitti (updates, releases, features) and imimot general news. Add \"tags\": [\"mittiplayback\"] to every item about Mitti or Mitti updates; general imimot news gets no tag unless it concerns Mitti. Only imimot.com posts, dated, never trade coverage. Keep this field unchanged.",
+      "owner_note": "Owner rule (Imimot): pull imimot's own blog posts only (imimot.com/blog), dated, never trade coverage. Mitti is imimot's video playback software, so EVERY imimot item (Mitti updates, releases, sales and general imimot news) gets \"tags\": [\"mittiplayback\"]. Keep this field unchanged.",
       "items": [
         {
           "id": "imimot-mitti-3",
@@ -364,6 +364,9 @@
               "label": "imimot",
               "url": "https://imimot.com/blog/black-friday-2026"
             }
+          ],
+          "tags": [
+            "mittiplayback"
           ]
         }
       ]
