@@ -165,11 +165,79 @@
       "label": "OWC",
       "match": "\\bowc\\b|other world computing",
       "newsroom": [
-        "https://www.owc.com/blog/archive"
+        "https://www.owc.com/blog/archive",
+        "https://www.owc.com/news",
+        "https://www.owc.com/blog/categories/storage"
       ],
       "direct": true,
-      "owner_note": "Owner rule: on every OWC item about specific OWC gear (a named product: drive, dock, hub, card, enclosure, etc.), add \"tags\": [\"OWC\"] to that item. General or non-product posts get no tag. Pull only OWC's own blog posts (owc.com/blog), dated, never trade coverage. Keep this field unchanged.",
+      "owner_note": "Owner rules (OWC): pull only owc.com pages, dated, never trade coverage. Sources: blog archive, owc.com/news (press releases) and the Storage category. Tags on items: \"owcnews\" for posts from owc.com/news (pull the newest 3 each run); \"owcstorage\" for posts from the Storage category (owc.com/blog/categories/storage); \"OWC\" for posts about a specific named OWC product. An item may carry several tags. OWC blog posts about other companies' gear (cameras, apps) are not pulled. Keep this field unchanged.",
       "items": [
+        {
+          "id": "owc-nas-vs-raid",
+          "beat": "replay",
+          "title": "NAS vs. RAID: which does your studio need?",
+          "vendor": "OWC",
+          "date": "2026-11-13",
+          "when": "Nov 13, 2026",
+          "brief": "OWC explainer on choosing between direct-attached RAID and a NAS for a studio.",
+          "status_label": "Explainer",
+          "tags": [
+            "owcstorage"
+          ],
+          "what": "The post compares direct-attached RAID with NAS and points to the ThunderBay 4 (four SATA bays, Thunderbolt 5), Express 4M2 (four M.2 NVMe slots, USB4), ThunderBlade X12 (Thunderbolt 5, up to 6,600MB/s) and the Jellyfish line for shared storage.",
+          "why": "Useful framing when deciding between per-station RAID and shared storage for a post team.",
+          "watch": "No new product, price or availability stated in the post.",
+          "sources": [
+            {
+              "label": "OWC Blog",
+              "url": "https://www.owc.com/blog/nas-vs-raid-whats-the-difference-and-which-does-your-studio-need"
+            }
+          ]
+        },
+        {
+          "id": "owc-inter-bee-2026",
+          "beat": "field",
+          "title": "OWC at Inter BEE 2026",
+          "vendor": "OWC",
+          "date": "2026-11-11",
+          "when": "Nov 11, 2026",
+          "brief": "OWC shows ThunderBay 4 and its card, reader and dock lineup at Inter BEE, Nov 18-20.",
+          "status_label": "Show news",
+          "tags": [
+            "owcnews"
+          ],
+          "what": "OWC is at Inter BEE 2026, Nov 18-20, Makuhari Messe, Japan (Hall 7, Stand 7510). It lists live demos of the Atlas Ultra CFexpress Type B cards, Atlas CFexpress readers, Jellyfish Nomad, ThunderBlade X12, StudioStack, a TB5 Dual 10GbE Network Dock and a TB5 Dock with Dual HDMI.",
+          "why": "A look at OWC's current capture-to-storage lineup for broadcast and production.",
+          "watch": "Price and availability are not stated in the release.",
+          "sources": [
+            {
+              "label": "OWC News",
+              "url": "https://www.owc.com/news/other-world-computing-owc-to-showcase-unprecedented-breadth-and-depth-of-memory-cards-readers-storage-and-connectivity-solutions-at-inter-bee-2026"
+            }
+          ]
+        },
+        {
+          "id": "owc-what-is-a-nas",
+          "beat": "replay",
+          "title": "What is a NAS and when does a creative team need one?",
+          "vendor": "OWC",
+          "date": "2026-11-11",
+          "when": "Nov 11, 2026",
+          "brief": "OWC explainer on NAS, with stated capacities for its Jellyfish and Jupiter lines.",
+          "status_label": "Explainer",
+          "tags": [
+            "owcstorage"
+          ],
+          "what": "The post lists Jellyfish Nomad (up to 64TB NVMe, six 10GbE ports), Studio (up to 128TB SSD or 192TB HDD), Tower (up to 480TB), R24, B24, S24 and XT (up to 300TB all-flash, expandable to 1.5PB), plus Jupiter Mini (up to 120TB) and Callisto (up to 320TB internal).",
+          "why": "A quick reference for shared-storage options when a team outgrows direct-attached drives.",
+          "watch": "No price or availability stated.",
+          "sources": [
+            {
+              "label": "OWC Blog",
+              "url": "https://www.owc.com/blog/what-is-a-nas-and-when-does-your-creative-team-need-it"
+            }
+          ]
+        },
         {
           "id": "owc-thunderbay-4-tb5",
           "beat": "replay",
@@ -181,15 +249,67 @@
           "spec": "Up to 1,268MB/s (HDD), 1,703MB/s (2.5-inch SATA SSD); RAID 5 default; SoftRAID 9",
           "status_label": "Pre-order",
           "tags": [
-            "OWC"
+            "OWC",
+            "owcstorage",
+            "owcnews"
           ],
           "what": "OWC lists the ThunderBay 4 with a Thunderbolt 5 host port and a downstream Thunderbolt 5 port. Raw capacity is up to 128TB, about 96TB usable in the 128TB configuration before formatting. Pre-orders began Nov 10, with shipments expected the week of Nov 16, 2026.",
           "why": "Fast local RAID for ingest, proxies and show-file archives on laptops and edit stations.",
           "watch": "Price: $549.99 for the empty enclosure, $1,499.99 for preconfigured systems. OWC showed it at Inter BEE 2026.",
           "sources": [
             {
+              "label": "OWC News",
+              "url": "https://www.owc.com/news/other-world-computing-owc-upgrades-owc-thunderbay-4-with-thunderbolt-5-expands-capacity-by-33-with-options-up-to-128tb"
+            },
+            {
               "label": "OWC",
               "url": "https://www.owc.com/blog/new-owc-thunderbay-4-adds-thunderbolt-5-and-up-to-128tb-for-streamlined-post-production-photography-workflows"
+            }
+          ]
+        },
+        {
+          "id": "owc-express-1m2-80g",
+          "beat": "replay",
+          "title": "Express 1M2 vs. Express 1M2 80G",
+          "vendor": "OWC",
+          "date": "2026-11-02",
+          "when": "Nov 2, 2026",
+          "brief": "OWC compares its 40Gb/s and 80Gb/s USB4 M.2 enclosures.",
+          "spec": "1M2: USB4 40Gb/s, up to 3,863MB/s. 1M2 80G: USB4 80Gb/s, over 6,000MB/s",
+          "status_label": "Explainer",
+          "tags": [
+            "OWC",
+            "owcstorage"
+          ],
+          "what": "The Express 1M2 takes M.2 2230, 2242 and 2280 blades; the 1M2 80G takes 2242 and 2280 and is built to PCIe Gen4 spec, so a Gen5 blade tops out around 6-7GB/s in it.",
+          "why": "Helps decide whether a faster enclosure is worth it for offload and editing drives.",
+          "watch": "Price and availability are not stated in the post.",
+          "sources": [
+            {
+              "label": "OWC Blog",
+              "url": "https://www.owc.com/blog/owc-express-1m2-vs-express-1m2-80g-when-to-step-up-to-80gb-s"
+            }
+          ]
+        },
+        {
+          "id": "owc-profusion-expo-2026",
+          "beat": "field",
+          "title": "OWC at ProFusion Expo 2026",
+          "vendor": "OWC",
+          "date": "2026-11-02",
+          "when": "Nov 2, 2026",
+          "brief": "OWC shows cards, readers, docks and storage at ProFusion Expo, Toronto, Nov 11-12.",
+          "status_label": "Show news",
+          "tags": [
+            "owcnews"
+          ],
+          "what": "OWC exhibits at ProFusion Expo 2026, Nov 11-12, Metro Toronto Convention Centre, Booth 2522, Hall B, including Atlas CFexpress and SD cards and readers, TB5 and USB4 hubs and docks, Envoy portable SSDs, Express 1M2 and 4M2, ThunderBlade X8, ThunderBay 4 and 8, Jellyfish Nomad, SoftRAID 9 Premium and Strada.",
+          "why": "A snapshot of OWC's full production-storage lineup.",
+          "watch": "Price and availability are not stated.",
+          "sources": [
+            {
+              "label": "OWC News",
+              "url": "https://www.owc.com/news/other-world-computing-owc-to-showcase-lineup-of-memory-cards-readers-storage-and-connectivity-solutions-at-profusion-expo-2026"
             }
           ]
         }

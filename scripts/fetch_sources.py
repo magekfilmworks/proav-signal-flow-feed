@@ -33,6 +33,8 @@ SOURCES = [
     ("aws_media_services", "https://aws.amazon.com/blogs/aws/category/media-services/", 8000),
     ("adobe_video", "https://blog.adobe.com/en/topics/video", 10000),
     ("adobe_3d_ar_vr", "https://blog.adobe.com/en/topics/3d-ar-vr", 8000),
+    ("owc_news", "https://www.owc.com/news", 10000),
+    ("owc_storage", "https://www.owc.com/blog/categories/storage", 10000),
     ("owc_blog", "https://www.owc.com/blog/archive", 10000),
     ("imimot_blog", "https://imimot.com/blog", 10000),
     ("analogway_news", "https://www.analogway.com/news-center", 10000),
