@@ -1139,6 +1139,32 @@
       "show-news": "Show news",
       "training": "Training",
       "sale": "Sale"
-    }
+    },
+    "category_colors": {
+      "Playback": "#38BDF8",
+      "Capture": "#2DD4BF",
+      "Recording": "#F87171",
+      "Storage": "#94A3B8",
+      "Audio": "#C084FC",
+      "AV over IP": "#4ADE80",
+      "LED / Processing": "#FBBF24",
+      "Projection": "#FB923C",
+      "Switching": "#60A5FA",
+      "Cameras": "#F472B6",
+      "PTZ": "#E879F9",
+      "Graphics": "#A3E635",
+      "Streaming": "#22D3EE",
+      "Cloud": "#818CF8",
+      "Editing": "#FB7185",
+      "AI": "#D8B4FE",
+      "Standards": "#FCD34D",
+      "Firmware": "#A8A29E",
+      "Software": "#7DD3FC",
+      "Deployment": "#34D399",
+      "Show news": "#FDBA74",
+      "Training": "#86EFAC",
+      "Sale": "#FCA5A5"
+    },
+    "category_colors_note": "Keyed by category LABEL (the exact string in item.category). Hex is the label text/accent colour on the dark theme; the pill background is the same colour at about 14% opacity and the border at about 35%. Unknown or missing label: keep the current grey pill. When the task adds a NEW label it must add a colour here too, picked from an unused hue."
   }
 }
