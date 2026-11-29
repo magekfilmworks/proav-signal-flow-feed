@@ -895,6 +895,44 @@
         }
       ],
       "owner_note": "ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about."
+    },
+    {
+      "key": "red",
+      "label": "RED Broadcast",
+      "match": "\\bred\\b|v-raptor|komodo|cine-broadcast",
+      "newsroom": [
+        "https://www.reddigitalcinema.com/cine-broadcast",
+        "https://www.reddigitalcinema.com/stories"
+      ],
+      "direct": true,
+      "owner_note": "Owner rule (RED Broadcast): pull RED's own pages only (reddigitalcinema.com), dated, never trade coverage. Cover Cine-Broadcast and live-production news: broadcast and live camera configurations, V-RAPTOR XL, Cine-Broadcast products, workflows and live-event case studies. The cine-broadcast page is a landing page with no post list, so also check reddigitalcinema.com/stories for broadcast or live posts. The pinned Monolith Show story lives in curated and stays. ALSO tag every item with topic tags from top-level tag_guide. Keep this field unchanged.",
+      "items": [],
+      "curated": [
+        {
+          "id": "red-monolith-show-guetta",
+          "beat": "field",
+          "title": "RED powers Epic Cinema's multi-camera capture of David Guetta's The Ultimate Monolith Show",
+          "vendor": "RED",
+          "date": "2026-07-01",
+          "when": "Jul 1, 2026",
+          "brief": "22-camera RED Cine-Broadcast setup for three sold-out nights at Stade de France.",
+          "spec": "KOMODO-X and V-RAPTOR cameras; V-RAPTOR XL [X] for live; Fujinon DUVO 25-1000mm PL box lenses",
+          "status_label": "Pinned",
+          "tags": [
+            "cameras",
+            "deployment"
+          ],
+          "what": "For Guetta's three sold-out nights at Stade de France (June 11-13), Epic Cinema ran a 22-camera setup, mostly KOMODO-X and V-RAPTOR, with V-RAPTOR XL [X] systems in RED Cine-Broadcast configurations and Fujinon DUVO 25-1000mm box lenses for long-range stage coverage. The rig also used handheld and gimbal cameras, a Spidercam, a telescopic jib and remote cameras on the DJ booth. Live feeds were color-matched and switched in real time for IMAG screens.",
+          "why": "A large-scale example of cinema-sensor cameras in a live IMAG and broadcast workflow, with the global-shutter, low-latency output RED cites.",
+          "watch": "Price and product availability are not stated on the page; the year is not printed in the body text.",
+          "sources": [
+            {
+              "label": "RED",
+              "url": "https://www.reddigitalcinema.com/stories/monolith-show"
+            }
+          ]
+        }
+      ]
     }
   ],
   "tag_guide": {

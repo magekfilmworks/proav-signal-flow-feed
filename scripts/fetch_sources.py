@@ -37,6 +37,8 @@ SOURCES = [
     ("owc_storage", "https://www.owc.com/blog/categories/storage", 10000),
     ("owc_blog", "https://www.owc.com/blog/archive", 10000),
     ("imimot_blog", "https://imimot.com/blog", 10000),
+    ("red_cine_broadcast", "https://www.reddigitalcinema.com/cine-broadcast", 8000),
+    ("red_stories", "https://www.reddigitalcinema.com/stories", 10000),
     ("analogway_news", "https://www.analogway.com/news-center", 10000),
     ("novastar_news", "https://www.novastar.tech/content/content.html?catid=19", 6000),
     ("pixelhue_home", "https://pixelhue.com", 8000),
