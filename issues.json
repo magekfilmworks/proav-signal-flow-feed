@@ -269,7 +269,12 @@
           "vendor": "Analog Way",
           "watch": "Whether the detail page or Analog Way sales shows a waitlist for Dec 7.",
           "what": "The Analog Way Academy listing shows the Dec 7, 2026 Buford, GA Aquilon certification (5 days) as \"0 seats left, Full session\", while the detail page shows seat status as N/A. The listing's next Buford sessions are Level 3 on Feb 1, 2027 ($2,400, \"10 seats left\"), Mar 1 and Mar 15, 2027.",
-          "why": "If you need Aquilon certification for the spring season, the Dec session appears gone and February is the next window."
+          "why": "If you need Aquilon certification for the spring season, the Dec session appears gone and February is the next window.",
+          "category": "Class",
+          "tags": [
+            "high-res-switching",
+            "training"
+          ]
         }
       ],
       "watch": [

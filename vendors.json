@@ -1113,7 +1113,8 @@
       "deployment": "a named customer deployment or case study",
       "show-news": "trade-show announcements and booth news",
       "training": "classes and certification",
-      "sale": "pricing offers and promotions"
+      "sale": "pricing offers and promotions",
+      "high-res-switching": "High resolution switchers: Aquilon, LivePremier, ENCORE3 / E2 / Event Master, PixelHue P-series. Combine with \"training\" for classes."
     },
     "category_labels": {
       "playback": "Playback",
@@ -1141,7 +1142,8 @@
       "sale": "Sale",
       "high-res-switching": "High Resolution Switcher",
       "broadcast-switching": "Broadcast Switcher",
-      "capture-playback": "Capture / Playback"
+      "capture-playback": "Capture / Playback",
+      "class": "Class"
     },
     "category_colors": {
       "Playback": "#38BDF8",
@@ -1169,8 +1171,10 @@
       "Motion Graphics": "#A3E635",
       "High Resolution Switcher": "#5B8CFF",
       "Broadcast Switcher": "#FF7A59",
-      "Capture / Playback": "#5EEAD4"
+      "Capture / Playback": "#5EEAD4",
+      "Class": "#F0ABFC"
     },
-    "category_colors_note": "Keyed by category LABEL (the exact string in item.category). Hex is the label text/accent colour on the dark theme; the pill background is the same colour at about 14% opacity and the border at about 35%. Unknown or missing label: keep the current grey pill. When the task adds a NEW label it must add a colour here too, picked from an unused hue."
+    "category_colors_note": "Keyed by category LABEL (the exact string in item.category). Hex is the label text/accent colour on the dark theme; the pill background is the same colour at about 14% opacity and the border at about 35%. Unknown or missing label: keep the current grey pill. When the task adds a NEW label it must add a colour here too, picked from an unused hue.",
+    "class_rule": "Training classes and certification sessions (Evolve Academy, Analog Way Academy, Millumin) get category \"Class\" and tags training plus the product topic tag, e.g. high-res-switching for Aquilon / LivePremier / ENCORE3 classes."
   }
 }
