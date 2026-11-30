@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:41:31Z",
+ "generated_at": "2026-11-30T22:41:48Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -7,6 +7,12 @@
    "error": null,
    "newest_item_date": "2026-11-30",
    "items": [
+    {
+     "title": "Free Registration for the 2026 SVG SUMMIT Closes on Dec. 1 at 5 p.m. ET!",
+     "url": "https://www.sportsvideo.org/2026/11/30/free-registration-for-the-2026-svg-summit-closes-on-dec-1-at-5-p-m-et/",
+     "date": "2026-11-30",
+     "relevant": false
+    },
     {
      "title": "MASV’s New ‘Gameday’ Solution Offers Near Real-Time Automated Delivery of Sports Media",
      "url": "https://www.sportsvideo.org/2026/11/30/masv-announces-near-real-time-automated-delivery-of-sports-media-with-new-gameday-solution/",
@@ -441,6 +447,24 @@
    "newest_item_date": "2026-11-30",
    "items": [
     {
+     "title": "Dow Adds 49, Nasdaq Rallies 350, S&P 500 Gains 47",
+     "url": "https://tvnewscheck.com/business/article/dow-adds-49-nasdaq-rallies-350-sp-500-gains-47/",
+     "date": "2026-11-30",
+     "relevant": false
+    },
+    {
+     "title": "Rachel Maddow, MS NOW Stars Turn Up Heat On Bosses As Strike Threat Looms",
+     "url": "https://tvnewscheck.com/journalism/article/rachel-maddow-ms-now-stars-turn-up-heat-on-bosses-as-strike-threat-looms/",
+     "date": "2026-11-30",
+     "relevant": false
+    },
+    {
+     "title": "Netflix’s Gaming Strategy Is Maturing. Will It Pay Off?",
+     "url": "https://tvnewscheck.com/business/article/netflixs-gaming-strategy-is-maturing-will-it-pay-off/",
+     "date": "2026-11-30",
+     "relevant": false
+    },
+    {
      "title": "Organic Ad Demand Accelerates In October, Signals Year-End Run",
      "url": "https://tvnewscheck.com/business/article/organic-ad-demand-accelerates-in-october-signals-year-end-run/",
      "date": "2026-11-30",
@@ -659,24 +683,6 @@
     {
      "title": "Dow Gains 164, Nasdaq Falls 148, S&P 500 Loses 18",
      "url": "https://tvnewscheck.com/business/article/dow-gains-164-nasdaq-falls-148-sp-500-loses-18/",
-     "date": "2026-11-25",
-     "relevant": false
-    },
-    {
-     "title": "MLB Launches Legal Action Against Its Players — Before The Lockout Even Begins",
-     "url": "https://tvnewscheck.com/business/article/mlb-launches-legal-action-against-its-players-before-the-lockout-even-begins/",
-     "date": "2026-11-25",
-     "relevant": false
-    },
-    {
-     "title": "Wall Street Journal Joins A Growing List Of Publishers Disallowing Bots By Default",
-     "url": "https://tvnewscheck.com/journalism/article/wall-street-journal-joins-a-growing-list-of-publishers-disallowing-bots-by-default/",
-     "date": "2026-11-25",
-     "relevant": false
-    },
-    {
-     "title": "Netflix As The New Cable",
-     "url": "https://tvnewscheck.com/business/article/netflix-as-the-new-cable/",
      "date": "2026-11-25",
      "relevant": false
     }
