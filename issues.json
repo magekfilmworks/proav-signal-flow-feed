@@ -4,9 +4,56 @@
   {
    "kind": "daily",
    "date": "2026-12-01",
-   "headline": "Quiet day ahead of LDI",
-   "topline": "Quiet day: no new dated vendor releases surfaced in the pre-fetched sources; LDI 2026 opens tomorrow (Dec 2) and AWS re:Invent runs through Dec 4.",
+   "headline": "Viz Engine 5.6 splats; Absen LED court",
+   "topline": "Vizrt adds Gaussian splatting to Viz Engine 5.6 as a licensed feature, and a 900 sqm-plus Absen LED floor ran the German Handball Cup in Cologne; LDI opens tomorrow.",
    "items": [
+    {
+     "id": "vizrt-viz-engine-5-6-gaussian-splatting",
+     "beat": "field",
+     "category": "Motion Graphics",
+     "title": "Viz Engine 5.6 adds Gaussian splatting",
+     "vendor": "Vizrt",
+     "brief": "Viz Engine 5.6 can bring captured Gaussian-splat environments into real-time graphics, as a licensed feature.",
+     "status": "announced",
+     "status_label": "Viz Engine 5.6",
+     "what": "Per TV Technology's report of Vizrt's announcement, Viz Engine 5.6 integrates Gaussian splatting so photorealistic captured environments can be used in its real-time 3D rendering and compositing engine, as a new licensed feature. Set extensions and backdrops are inserted as still images that keep perspective and parallax under a moving tracked camera. Viz Artist 5.6 also adds a template library browsable from the welcome screen.",
+     "why": "Capturing a venue or set instead of modeling it could shorten virtual set and AR backdrop builds for live shows, if tracked-camera performance holds up on your engine hardware.",
+     "watch": "Price, availability date and hardware requirements are not stated in the report; check Vizrt's own release notes.",
+     "tags": [
+      "graphics",
+      "software"
+     ],
+     "sources": [
+      {
+       "label": "TV Technology",
+       "url": "https://www.tvtechnology.com/production/virtual-production/new-viz-engine-5-6-integrates-gaussian-splatting"
+      }
+     ]
+    },
+    {
+     "id": "absen-lanxess-handball-led-court",
+     "beat": "led",
+     "category": "LED / Processing",
+     "title": "Absen LED court at German Handball Cup",
+     "vendor": "Absen / ASB GlassFloor",
+     "brief": "900 sqm-plus of Absen PL4.8W Lite V10 LED under an ASB GlassFloor court in Cologne.",
+     "spec": "900+ sqm Absen PL4.8W Lite V10; almost 1,000 sqm court; IHF-accredited",
+     "status": "field",
+     "status_label": "Deployed",
+     "what": "Installation reports that ASB GlassFloor delivered a full-court LED playing surface at the German Handball Cup 2026 in the LANXESS Arena, Cologne, using more than 900 sqm of Absen PL4.8W Lite V10 panels across almost 1,000 sqm of court. It showed player introductions, reactive match graphics and sponsor activations, and was installed between an ice hockey playoff game on Wednesday evening and Friday team training, then removed after two days so the arena could return to ice hockey on Monday. The article says the system is accredited by the International Handball Federation and that Absen provided two on-site service engineers.",
+     "why": "A two-day load-in/strike of a floor-level LED surface in a multi-sport arena is a useful reference for turnaround planning and for feeding sponsor and graphics content to a non-standard canvas.",
+     "watch": "The article does not name the processing or control system, resolution or pixel pitch; watch for a vendor write-up with the signal path.",
+     "tags": [
+      "led-processing",
+      "deployment"
+     ],
+     "sources": [
+      {
+       "label": "Installation",
+       "url": "https://www.installation-international.com/case-studies/absen-led-brings-digital-court-to-german-handball-cup"
+      }
+     ]
+    },
     {
      "beat": "field",
      "brief": "30% off all imimot products, applied at checkout, ending Dec 1.",
