@@ -1,6 +1,136 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "issues": [
+  {
+   "kind": "daily",
+   "date": "2026-12-01",
+   "headline": "Quiet day ahead of LDI",
+   "topline": "Quiet day: no new dated vendor releases surfaced in the pre-fetched sources; LDI 2026 opens tomorrow (Dec 2) and AWS re:Invent runs through Dec 4.",
+   "items": [
+    {
+     "beat": "field",
+     "brief": "30% off all imimot products, applied at checkout, ending Dec 1.",
+     "category": "Sale",
+     "id": "imimot-black-friday-2026-ends-dec1",
+     "sources": [
+      {
+       "label": "imimot",
+       "url": "https://imimot.com/blog/black-friday-2026"
+      }
+     ],
+     "status": "field",
+     "status_label": "Ends today",
+     "tags": [
+      "mittiplayback",
+      "playback",
+      "sale"
+     ],
+     "title": "Black Friday / Cyber Monday: 30% off",
+     "vendor": "imimot",
+     "watch": "Sale ends Dec 1, 2026 at midnight UTC; the Mitti 3.0 release (Nov 26) is the product to look at.",
+     "what": "imimot takes 30% off Mitti perpetual licenses and 30-day rentals, upgrades, extra seats and Vezér perpetual licenses, with no coupon. It ends December 1, 2026 at midnight UTC and cannot be combined with the educational discount.",
+     "why": "A window to buy or upgrade to Mitti 3 at a discount."
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-11-30",
+     "end": "2026-12-04",
+     "name": "AWS re:Invent 2026",
+     "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
+     "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
+    },
+    {
+     "date": "2026-12-02",
+     "end": "2026-12-08",
+     "name": "LDI 2026",
+     "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
+     "place": "Las Vegas"
+    },
+    {
+     "date": "2026-12-07",
+     "end": "2026-12-11",
+     "kind": "class",
+     "name": "Class: Aquilon Certified Operator Training, Level 3",
+     "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
+     "place": "Buford, GA · Analog Way Academy",
+     "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+    },
+    {
+     "date": "2026-12-07",
+     "end": "2026-12-07",
+     "kind": "class",
+     "name": "Class: PixelHue Remote Training",
+     "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
+     "place": "Remote, 1–5 pm ET · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+    },
+    {
+     "date": "2027-01-13",
+     "end": "2027-01-13",
+     "kind": "class",
+     "name": "Class: Millumin Operator Fundamentals Workshop",
+     "note": "1-day in-person workshop, $500, no certification.",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/millumin/"
+    },
+    {
+     "date": "2027-01-21",
+     "end": "2027-01-22",
+     "kind": "class",
+     "name": "Class: Analog Way LivePremier Level 1",
+     "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
+     "place": "Orlando · Evolve Academy",
+     "url": "https://evolveacademy.live/product/live-premier-level-1/"
+    },
+    {
+     "date": "2027-01-25",
+     "end": "2027-01-26",
+     "kind": "class",
+     "name": "Class: Millumin Certified Training in New York (advanced)",
+     "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
+     "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+     "url": "https://millumin.com/nyc/"
+    },
+    {
+     "date": "2027-02-02",
+     "end": "2027-02-05",
+     "name": "ISE 2027",
+     "note": "Integrated Systems Europe, dates from iseurope.org.",
+     "place": "Fira Barcelona Gran Via, Barcelona"
+    },
+    {
+     "date": "2027-02-11",
+     "end": "2027-02-13",
+     "kind": "class",
+     "name": "Class: Pixera Operator Training",
+     "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixera/"
+    },
+    {
+     "date": "2027-04-04",
+     "end": "2027-04-07",
+     "name": "NAB Show 2027",
+     "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+     "place": "Las Vegas Convention Center, Las Vegas"
+    },
+    {
+     "date": "2027-06-12",
+     "end": "2027-06-18",
+     "name": "InfoComm 2027 (exhibits Jun 16-18)",
+     "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
+     "place": "Orange County Convention Center, Orlando"
+    },
+    {
+     "date": "2027-09-10",
+     "end": "2027-09-13",
+     "name": "IBC2027",
+     "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
+     "place": "Venue not yet stated"
+    }
+   ]
+  },
   {
    "kind": "weekly",
    "date": "2026-11-30",
@@ -5106,136 +5236,6 @@
      "end": "2026-12-08",
      "name": "LDI 2026",
      "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
-     "place": "Las Vegas"
-    }
-   ]
-  },
-  {
-   "kind": "daily",
-   "date": "2026-11-01",
-   "headline": "Quiet day",
-   "topline": "Quiet weekend with no new shipping product, firmware or pricing news. The next big live build is U.S. midterm election night on Tuesday, Nov 3.",
-   "items": [
-    {
-     "beat": "field",
-     "brief": "Networks lock long election-night windows built on AR and automated, template-driven graphics.",
-     "id": "midterm-election-night-2026-builds",
-     "sources": [
-      {
-       "label": "FOX News Media via Yahoo Finance",
-       "url": "https://finance.yahoo.com/media-advertising/articles/fox-news-media-present-live-195500484.html"
-      },
-      {
-       "label": "NewscastStudio (NBC)",
-       "url": "https://www.newscaststudio.com/2026/10/28/nbc-news-2026-midterms-coverage/"
-      },
-      {
-       "label": "NewscastStudio (ABC)",
-       "url": "https://newscaststudio.com/2026/10/30/abc-news-2026-midterm-election-coverage"
-      }
-     ],
-     "spec": "FNC 6 p.m. ET start, FBN simulcast to 6 a.m. Nov 4; NBC 13 hrs; ABC 7 hrs",
-     "status": "field",
-     "status_label": "Airs Nov 3",
-     "title": "2026 midterm election night coverage",
-     "vendor": "FOX News Media, NBC News, ABC News",
-     "watch": "Post-show trade coverage naming the graphics engines, AR tracking and failover each network used.",
-     "what": "FOX News Channel starts 'FOX News Democracy 26' at 6 p.m. ET Nov 3, with FOX Business simulcasting until 6 a.m. Nov 4. Fox says it is expanding augmented reality and data-driven graphics for county-level vote shifts and using templates and automated production so teams can turn results quickly. NBC News has announced 13 hours of coverage with an expanded 'Kornacki Cam', and ABC News seven hours of live coverage.",
-     "why": "It's a 10-plus-hour live data-graphics show running on automation and AR. That stresses render engines, data feeds and graphics redundancy in ways a sports or corporate show rarely does."
-    },
-    {
-     "beat": "field",
-     "brief": "Cologne news control room rebuilt around a Lawo mc²96 on the HOME IP platform, 5.1 surround.",
-     "id": "rtl-news-lawo-mc296-tr1",
-     "sources": [
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/production/rtl-news-rebuilds-audio-control-room-with-5-1-surround-ip-stream-support"
-      }
-     ],
-     "spec": "Lawo mc²96 Grand Production Console; ST 2110, AES67, RAVENNA, Dante; Lawo HOME",
-     "status": "field",
-     "status_label": "On air since Aug",
-     "title": "RTL News audio control room TR 1 rebuild",
-     "vendor": "RTL News, Lawo",
-     "watch": "Whether RTL extends HOME to its video and other control rooms.",
-     "what": "RTL News in Cologne rebuilt Audio Control Room TR 1 around a Lawo mc²96 managed through Lawo's HOME IP platform, with 5.1 surround and IP stream support. It has been in regular operation since August; Lawo and RTL tested the setup together.",
-     "why": "It's a working reference for a news control room that runs ST 2110 and AES67 audio alongside Dante on one desk, under HOME management."
-    },
-    {
-     "beat": "cloud",
-     "brief": "First update since 1997, adding fiber time transfer, satellite dissemination and time-as-a-service.",
-     "id": "itu-precise-time-handbook-2026",
-     "sources": [
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/standards/itu-updates-handbook-on-precise-frequency-time-systems"
-      }
-     ],
-     "status": "announced",
-     "status_label": "Published Oct 30",
-     "title": "Handbook on Selection and Use of Precise Frequency and Time Systems, 2026 edition",
-     "vendor": "ITU-R",
-     "watch": "Time-as-a-service offerings showing up as a GNSS backup option for broadcast PTP.",
-     "what": "ITU-R published the 2026 edition of its precise frequency and time handbook, its first revision since 1997. New sections cover radio and satellite time dissemination, optical-fiber time transfer, optical atomic clocks and time as a service.",
-     "why": "It's background reading on where PTP grandmasters get their reference time (GNSS vs. fiber-delivered time) for ST 2110 and cloud-edge sites. It doesn't cover PTP or ST 2059 directly."
-    }
-   ],
-   "watch": [
-    {
-     "date": "2026-10-31",
-     "end": "2026-11-07",
-     "name": "Melbourne Cup Carnival",
-     "note": "Gravity Media 48-camera host broadcast with JockeyCam and Orbit Fusion; Cup Day is Nov 3.",
-     "place": "Flemington, Melbourne"
-    },
-    {
-     "date": "2026-11-01",
-     "end": "2026-11-01",
-     "name": "FOX Sports Rome college basketball doubleheader",
-     "note": "Villanova v Notre Dame men (FOX, 09:30 ET) and women (FS1, 12:00 ET); four mobile units plus uplink truck in a venue built from scratch.",
-     "place": "Palazzo dello Sport, Rome"
-    },
-    {
-     "date": "2026-11-03",
-     "end": "2026-11-04",
-     "name": "U.S. midterm election night",
-     "note": "FNC/FBN 6 p.m.–6 a.m. ET simulcast, NBC News 13 hours, ABC News seven hours; heavy AR and data-driven graphics.",
-     "place": "Network studios / Washington, D.C."
-    },
-    {
-     "date": "2026-11-04",
-     "end": "2026-11-05",
-     "name": "SATIS 2026",
-     "note": "Ross Video at Booth B15; PROTON showing the FLEXY micro POV camera.",
-     "place": "Docks de Paris, La Plaine Saint-Denis"
-    },
-    {
-     "date": "2026-11-06",
-     "end": "2026-11-08",
-     "name": "PBR Teams Championship",
-     "note": "Season finale for PBR's two-truck, 30-plus-camera Team Series production.",
-     "place": "T-Mobile Arena, Las Vegas"
-    },
-    {
-     "date": "2026-11-16",
-     "end": "2026-11-19",
-     "name": "SMPTE Media Technology Summit",
-     "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers. Last West Coast summit before the 2027 move to Javits.",
-     "place": "Pasadena"
-    },
-    {
-     "date": "2026-11-17",
-     "end": "2026-11-17",
-     "name": "EVS Q3 trading update",
-     "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-     "place": "Online"
-    },
-    {
-     "date": "2026-12-06",
-     "end": "2026-12-08",
-     "name": "LDI 2026",
-     "note": "Analog Way booth 4430. Last LED/processing show of the year.",
      "place": "Las Vegas"
     }
    ]
