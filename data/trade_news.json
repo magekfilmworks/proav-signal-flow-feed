@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:10:35Z",
+ "generated_at": "2026-12-03T11:44:32Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -513,6 +513,60 @@
    "newest_item_date": "2026-12-03",
    "items": [
     {
+     "title": "Sony Unveils Three New 4K Pro BRAVIA Displays",
+     "url": "https://www.tvtechnology.com/production/sony-unveils-three-new-4k-pro-bravia-displays",
+     "date": "2026-12-03",
+     "relevant": true
+    },
+    {
+     "title": "Meta Cracks Down On ‘Realistic’ AI-Generated Content",
+     "url": "https://tvnewscheck.com/ai/article/meta-cracks-down-on-realistic-ai-generated-content/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Will A Hollywood Tax Credit Be Ripe For Fraud?",
+     "url": "https://tvnewscheck.com/business/article/will-a-hollywood-tax-credit-be-ripe-for-fraud/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Chi McBride, ‘Hawaii Five-0’ & ‘Boston Public’ Actor, Dies At 65",
+     "url": "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Tim Cunningham, Longtime Bar Patron On ‘Cheers,’ Dies At 80",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/tim-cunningham-dead-cheers-little-league-northridge-1236767923/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Satellite Will Ultimately End Up With 7% Of U.S. Broadband Market",
+     "url": "https://tvnewscheck.com/business/article/satellite-will-ultimately-end-up-with-7-of-u-s-broadband-market/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief",
+     "url": "https://tvnewscheck.com/promotion/article/oliver-rawlins-exits-netflix-after-seven-years-as-emea-comms-chief/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "TV5MONDE Launches FAST Channels via Satellite, Reaching An Additional 120M Households",
+     "url": "https://tvnewscheck.com/programming/article/tv5monde-launches-fast-channels-via-satellite-reaching-an-additional-120m-households/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "George Carlin Won. Now What?",
+     "url": "https://tvnewscheck.com/regulation/article/george-carlin-won-now-what/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
      "title": "MIW Names Amy Mazzarese 2027 Digital Mentee",
      "url": "https://tvnewscheck.com/business/article/miw-names-amy-mazzarese-2027-digital-mentee/",
      "date": "2026-12-03",
@@ -697,60 +751,6 @@
      "url": "https://tvnewscheck.com/journalism/article/puck-buys-tina-browns-fresh-hell-newsletter/",
      "date": "2026-12-02",
      "relevant": false
-    },
-    {
-     "title": "The End Of The Media Mix?",
-     "url": "https://tvnewscheck.com/business/article/the-end-of-the-media-mix/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "NBA Tripleheader Ratings Fall 25% On NFL’s First Thanksgiving Eve",
-     "url": "https://tvnewscheck.com/programming/article/nba-tripleheader-ratings-fall-25-on-nfls-first-thanksgiving-eve/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "NFL’s Thanksgiving Eve Debut Delivers Below-Average Ratings",
-     "url": "https://tvnewscheck.com/programming/article/nfls-thanksgiving-eve-debut-delivers-below-average-ratings/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "Disney+ Launches Full Hulu Integration",
-     "url": "https://tvnewscheck.com/digital/article/disney-launches-full-hulu-integration/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "Tech Industry, Speech Advocates Blast FTC Fake Ads Proposal",
-     "url": "https://tvnewscheck.com/regulation/article/tech-industry-speech-advocates-blast-ftc-fake-ads-proposal/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "L.A. TV Stations Mobilize To Cover Destructive Storm",
-     "url": "https://tvnewscheck.com/journalism/article/l-a-tv-stations-mobilize-to-cover-destructive-storm/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "As Clock Ticks, Unlikely Allies In Congress Race To Pass A Massive Film & TV Tax Incentive",
-     "url": "https://tvnewscheck.com/regulation/article/as-clock-ticks-unlikely-allies-in-congress-race-to-pass-a-massive-film-tv-tax-incentive/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "‘South Park’ Returns To HBO Max, Will Stream Co-Exclusively With Paramount+",
-     "url": "https://tvnewscheck.com/programming/article/south-park-returns-to-hbo-max-will-stream-co-exclusively-with-paramount/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "‘The Gilded Age’ Taps New Season 5 Co-Showrunner",
-     "url": "https://tvnewscheck.com/programming/article/the-gilded-age-taps-new-season-5-co-showrunner/",
-     "date": "2026-12-02",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -773,8 +773,14 @@
    "ok": true,
    "feed_url": "https://www.avnetwork.com/rss",
    "error": null,
-   "newest_item_date": "2026-12-02",
+   "newest_item_date": "2026-12-03",
    "items": [
+    {
+     "title": "Top Integrators 2026: Workforce Challenges",
+     "url": "https://www.avnetwork.com/news/top-integrators-2026-workforce-challenges",
+     "date": "2026-12-03",
+     "relevant": false
+    },
     {
      "title": "Smaller Budgets, Bigger Screens: Sony’s Ventura on the State of Commercial AV",
      "url": "https://www.avnetwork.com/news/smaller-budgets-bigger-screens-sonys-ventura-on-the-state-of-commercial-av",
@@ -1103,8 +1109,50 @@
    "ok": true,
    "feed_url": "https://www.digitalavmagazine.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-02",
+   "newest_item_date": "2026-12-03",
    "items": [
+    {
+     "title": "Panasonic amplía su gama VMZ82 con el PT-VMZ52, un proyector láser de 5.200 lúmenes para aulas y empresas",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/panasonic-pt-vmz52-proyector-compacto-5200-lumenes/",
+     "date": "2026-12-03",
+     "relevant": true
+    },
+    {
+     "title": "La UCM lleva a sus aulas los flujos de streaming y producción en la nube de LiveU",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/liveu-master-audiovisual-ucm-clase-magistral-streaming/",
+     "date": "2026-12-03",
+     "relevant": true
+    },
+    {
+     "title": "El Centro Presidencial Obama abre sus puertas con proyección láser y videowall LED de Christie",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/christie-centro-presidencial-obama-proyeccion-led/",
+     "date": "2026-12-03",
+     "relevant": true
+    },
+    {
+     "title": "El Spotify Camp Nou, protagonista de una keynote sobre el futuro de los grandes recintos en ISE 2027",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/camp-nou-keynote-sobre-grandes-recintos-ise-2027/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Pixera gestiona la proyección en las galerías inmersivas de la Biblioteca Presidencial Theodore Roosevelt",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/pixera-biblioteca-presidencial-theodore-roosevelt/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Martin Professional ilumina “The Trophy” en Indonesia con 184 proyectores",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/martin-professional-the-trophy-indonesia/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Del Roig Arena al Marriott Auditorium: 30 años de grandes hitos de LG en España",
+     "url": "https://www.digitalavmagazine.com/2026/12/03/del-roig-arena-al-marriott-auditorium-30-anos-de-grandes-hitos-de-lg-en-espana/",
+     "date": "2026-12-03",
+     "relevant": false
+    },
     {
      "title": "Sony amplía su gama Pro Bravia con una pantalla True RGB de 115 pulgadas y dos modelos Mini LED de 98”",
      "url": "https://www.digitalavmagazine.com/2026/12/02/sony-amplia-gama-pro-bravia-pantalla-true-rgb-115-pulgadas-modelos-mini-led-de-98/",
@@ -1182,48 +1230,6 @@
      "url": "https://www.digitalavmagazine.com/2026/12/01/martin-audio-battersea-park-fireworks-londres/",
      "date": "2026-12-01",
      "relevant": false
-    },
-    {
-     "title": "El musical ‘Chicago’, de gira con L-Acoustics Kara II",
-     "url": "https://www.digitalavmagazine.com/2026/12/01/l-acoustics-kara-ii-chicago-gira-china-reino-unido/",
-     "date": "2026-12-01",
-     "relevant": false
-    },
-    {
-     "title": "La Ópera Bastille de París conecta su sonido y el streaming con la red de audio sobre IP de Luminex",
-     "url": "https://www.digitalavmagazine.com/2026/12/01/luminex-opera-bastille-paris-audio-sobre-ip/",
-     "date": "2026-12-01",
-     "relevant": false
-    },
-    {
-     "title": "Meyer Sound y DiGiCo suenan en los conciertos de Patti Smith de los Premios Princesa de Asturias",
-     "url": "https://www.digitalavmagazine.com/2026/12/01/meyer-sound-digico-premios-princesa-asturias-2026/",
-     "date": "2026-12-01",
-     "relevant": false
-    },
-    {
-     "title": "Kramer simplifica la distribución de vídeo 4K60 sobre IP con el nuevo KDS-17 Lite",
-     "url": "https://www.digitalavmagazine.com/2026/12/01/kramer-simplifica-la-distribucion-de-video-4k60-sobre-ip-con-el-nuevo-kds-17-lite/",
-     "date": "2026-12-01",
-     "relevant": false
-    },
-    {
-     "title": "AVer amplía su catálogo de colaboración empresarial con el nuevo CORE500 Room Kit",
-     "url": "https://www.digitalavmagazine.com/2026/11/30/aver-amplia-su-catalogo-de-colaboracion-empresarial-con-el-nuevo-core500-room-kit/",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "Meyer Sound equipa con Dolby Atmos las dos salas de cine del Lucas Museum of Narrative Art",
-     "url": "https://www.digitalavmagazine.com/2026/11/30/meyer-sound-equipa-cines-lucas-museum-of-narrative-art/",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "Williams AV redefine la escucha asistida en la Memorial Church de la Universidad de Harvard",
-     "url": "https://www.digitalavmagazine.com/2026/11/30/williams-av-redefine-la-escucha-asistida-en-la-memorial-church-de-la-universidad-de-harvard/",
-     "date": "2026-11-30",
-     "relevant": false
     }
    ],
    "items_in_feed": 20
@@ -1232,8 +1238,32 @@
    "ok": true,
    "feed_url": "https://www.installation-international.com/feed",
    "error": null,
-   "newest_item_date": "2026-12-02",
+   "newest_item_date": "2026-12-03",
    "items": [
+    {
+     "title": "Sharp Europe backs AV sustainability body SAVe",
+     "url": "https://www.installation-international.com/technology/sustainability/sharp-europe-backs-av-sustainability-body-save",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Calrec to target pro AV market with compact consoles",
+     "url": "https://www.installation-international.com/business/ise-2027/calrec-to-target-pro-av-market-with-compact-consoles",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Electro-Voice expands portable column loudspeaker series",
+     "url": "https://www.installation-international.com/product-news/electro-voice-expands-portable-column-loudspeaker-series",
+     "date": "2026-12-03",
+     "relevant": false
+    },
+    {
+     "title": "Perpetual motion: AV and the evolution of visitor attractions",
+     "url": "https://www.installation-international.com/events/visitor-attractions/perpetual-motion-av-and-the-evolution-of-visitor-attractions",
+     "date": "2026-12-03",
+     "relevant": false
+    },
     {
      "title": "Sony adds 115in and 98in displays to 4K BRAVIA portfolio",
      "url": "https://www.installation-international.com/business/ise-2027/sony-adds-115in-and-98in-displays-to-4k-bravia-line-up",
@@ -1325,32 +1355,8 @@
      "relevant": true
     },
     {
-     "title": "Absen LED brings digital court to German Handball Cup",
-     "url": "https://www.installation-international.com/case-studies/absen-led-brings-digital-court-to-german-handball-cup",
-     "date": "2026-11-30",
-     "relevant": true
-    },
-    {
-     "title": "Are video, lighting and live production becoming one?",
-     "url": "https://www.installation-international.com/technology/live-events/are-video-lighting-and-live-production-becoming-one",
-     "date": "2026-11-30",
-     "relevant": true
-    },
-    {
      "title": "LEDX Technology targets global OEMs with Indian factory",
      "url": "https://www.installation-international.com/technology/displays-signage/ledx-technology-opens-indian-dvled-factory-to-global-partners",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "Kramer adds compact AVoIP transceiver",
-     "url": "https://www.installation-international.com/product-news/kramer-expands-1g-avoip-range-with-video-focused-transceiver",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "Electro-Voice and Dynacord launch online technical community",
-     "url": "https://www.installation-international.com/technology/audio/electro-voice-and-dynacord-launch-online-technical-community",
      "date": "2026-11-30",
      "relevant": false
     }
