@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-03",
+      "headline": "Quiet day",
+      "topline": "Quiet day: the only in-window update found is a Panasonic Media Production Suite release; LDI and AWS re:Invent continue.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "Panasonic lists Media Production Suite ver. 1.21.5 plus Image Adjust Pro 1.1.11 and Advanced Auto Framing 1.2.13.",
+          "category": "Software",
+          "date": "2026-12-03",
+          "id": "panasonic-media-production-suite-1-21-5",
+          "sources": [
+            {
+              "label": "Panasonic Connect",
+              "url": "https://pro-av.panasonic.net/en/whatsnew/"
+            }
+          ],
+          "status": "ship",
+          "status_label": "Software 1.21.5",
+          "tags": [
+            "software"
+          ],
+          "title": "Media Production Suite 1.21.5 and plug-in updates",
+          "vendor": "Panasonic Connect",
+          "watch": "Release notes on the Panasonic pages; the list entry gives titles and dates only.",
+          "what": "Panasonic's What's New list shows the Media Production Suite platform updated to ver. 1.21.5 on Dec 2, 2026, with the Image Adjust Pro plug-in at ver. 1.1.11 and the Advanced Auto Framing plug-in at ver. 1.2.13.",
+          "when": "Dec 2, 2026",
+          "why": "These are the camera-side image and framing tools for Panasonic PTZ and studio workflows, so anyone running them should check the release notes before the next show."
+        },
+        {
+          "beat": "field",
+          "brief": "LDI's own page gives the 2026 show as Dec 2-8; vendor launches to follow.",
+          "category": "Show news",
+          "id": "ldi-2026-continues-dec3",
+          "sources": [
+            {
+              "label": "LDI Show",
+              "url": "https://www.ldishow.com/"
+            }
+          ],
+          "status": "field",
+          "status_label": "Show underway",
+          "tags": [
+            "show-news"
+          ],
+          "title": "LDI 2026 runs through Dec 8",
+          "vendor": "LDI / Live Design",
+          "watch": "Vendor launch posts dated Dec 2 onward, verified against vendor pages before they run here.",
+          "what": "LDI's own page lists LDI 2026 as Dec 2-8, 2026 and does not split the show floor from education days.",
+          "why": "Rental LED tile and processor launches tend to land at LDI, so vendor posts this week may feed the next briefings."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2026-11-30",
+          "end": "2026-12-04",
+          "name": "AWS re:Invent 2026",
+          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
+          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
+        },
+        {
+          "date": "2026-12-02",
+          "end": "2026-12-08",
+          "name": "LDI 2026",
+          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
+          "place": "Las Vegas"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-11",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-07",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
+          "place": "Remote, 1–5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, no certification.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "name": "ISE 2027",
+          "note": "Integrated Systems Europe, dates from iseurope.org.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-02-11",
+          "end": "2027-02-13",
+          "kind": "class",
+          "name": "Class: Pixera Operator Training",
+          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixera/"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-02",
@@ -4841,225 +4993,6 @@
           "end": "2026-11-05",
           "name": "SATIS 2026",
           "note": "Ross Video at Booth B15; PROTON showing FLEXY. Mediakwest lists six premieres, including Riedel's 1 RU ST 2110 IP MultiViewer for MediorNet HorizoN (up to 128 PiPs, 16 heads) and Panasonic's AW-UE210 global-shutter PTZ.",
-          "place": "Docks de Paris, La Plaine Saint-Denis"
-        },
-        {
-          "date": "2026-11-06",
-          "end": "2026-11-08",
-          "name": "PBR Teams Championship",
-          "note": "Season finale for PBR's two-truck, 30-plus-camera Team Series production.",
-          "place": "T-Mobile Arena, Las Vegas"
-        },
-        {
-          "date": "2026-11-10",
-          "end": "2026-11-10",
-          "name": "Champions Classic (ESPN)",
-          "note": "First marquee ESPN college hoops game of the season. Watch for the AWS cloud super-slo-mo trial.",
-          "place": "United Center, Chicago"
-        },
-        {
-          "date": "2026-11-12",
-          "end": "2026-11-12",
-          "name": "SVG Europe Sports Audio Summit",
-          "note": "SSL and Cloudbass present the Thruxton AMPP + virtual Tempest edge-production PoC.",
-          "place": "Kings Place, London"
-        },
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers. Last West Coast summit before the 2027 move to Javits.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8; SkyCam and above-the-rim cameras.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "New European-primetime weekly window; watch for production and distribution model details.",
-          "place": "Europe"
-        },
-        {
-          "date": "2026-12-06",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
-          "place": "Las Vegas"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-03",
-      "headline": "College hoops goes REMI-first; edge PoC at Thruxton",
-      "topline": "ESPN will produce 1,400+ college basketball games this season, most as REMI from Bristol and Charlotte on Evertz DreamCatcher, adding Haivision X4 encoders for iso feeds and trialing AWS cloud super-slo-mo. Cloudbass separately proved an edge-compute model: AMPP plus SSL's virtual Tempest engine onsite, controlled over ~50 Mbps of public internet.",
-      "items": [
-        {
-          "beat": "replay",
-          "brief": "1,400+ ESPN-produced games; REMI on DreamCatcher replay, X4 encoders for multi-iso, cloud slo-mo trials.",
-          "id": "espn-college-hoops-remi-2026-27",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/02/espn-tips-off-college-hoops-season-with-expanded-remi-specialty-cameras-major-players-era-production/"
-            }
-          ],
-          "spec": "REMI Pro 7 TX / Pro 10 TX tiers; typical REMI 2 hard + 2 handheld, 1080p SDR; Level A onsite 6 cams + 3 EVS",
-          "status": "field",
-          "status_label": "Season underway",
-          "title": "ESPN 2026-27 college basketball: REMI, DreamCatcher, Haivision X4, AWS super-slo-mo trial",
-          "vendor": "ESPN / Evertz / Haivision / Vizrt / EVS / AWS",
-          "watch": "Whether the AWS super-slo-mo trial airs at the Champions Classic (Nov 10) or Players Era (Nov 17–28) in Las Vegas, which runs on GCV Peacock, NEP ND1 and Supershooter 8.",
-          "what": "ESPN will produce more than 1,400 men's games from November to April, with REMI originating from Bristol and Charlotte. Most REMI shows run 1080p SDR with Evertz DreamCatcher as primary replay. Haivision X4 encoders are being added on higher-profile REMI games to send multiple iso camera feeds back for redundancy, Viz Libero telestration is on selected shows, and ESPN is exploring AWS cloud super-slo-mo for marquee games. Level A onsite shows carry six cameras, three EVS, a SpotBox and an XFile.",
-          "why": "The largest single college schedule is now standardized on two REMI tiers with DreamCatcher replay at the hub. The X4 multi-iso move and the cloud HFR replay trial show where centralized replay goes next."
-        },
-        {
-          "beat": "cloud",
-          "brief": "AMPP video and SSL Virtual Tempest Engine on COTS servers onsite, operated from Ripley.",
-          "id": "cloudbass-ssl-vte-ampp-btcc-poc",
-          "sources": [
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/cloudbass-puts-software-defined-remote-production-to-the-test-with-solid-state-logic-system-t-virtual-tempest-engine/"
-            },
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/02/cloudbass-tests-software-defined-remote-production-with-ssl-system-t-virtual-tempest-engine/"
-            }
-          ],
-          "spec": "SSL System T VTE; S400 32-fader surface remote; SB 8.8 stagebox; Net I/O ST 2110 Bridge; ~50 Mbps upload over public internet",
-          "status": "field",
-          "status_label": "Proof of concept",
-          "title": "Software-defined edge production PoC at BTCC Thruxton",
-          "vendor": "Cloudbass / Solid State Logic / Grass Valley",
-          "watch": "SSL and Cloudbass TD Michael Beaumont present the results at the SVG Europe Sports Audio Summit, Nov 12, Kings Place, London.",
-          "what": "During British Touring Car Championship coverage at Thruxton, Cloudbass ran video (Grass Valley AMPP) and audio (SSL System T Virtual Tempest Engine) on COTS servers at the track. Operators in Cloudbass's Ripley gallery controlled them using about 50 Mbps of upload over a public internet link, carrying control plus monitoring. Full-quality signals stayed onsite. An SSL Net I/O ST 2110 Bridge tied the VTE into the truck's 2110 fabric.",
-          "why": "This is the distributed alternative to centralized REMI: processing stays at the venue, so you don't need multi-gig contribution and latency stays low. Cloudbass estimates the kit could eventually fit in a Sprinter-sized van."
-        },
-        {
-          "beat": "switching",
-          "brief": "80x40 K-Frame IP switcher with Kayenne panel and four Kaleido-IP X440 multiviewers.",
-          "id": "france-televisions-franceinfo-k-frame-2110",
-          "sources": [
-            {
-              "label": "TV Technology",
-              "url": "https://www.tvtechnology.com/production/france-televisions-deploys-grass-valley-based-st-2110-ip-franceinfo-facility"
-            },
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/news-roundup/france-televisions-moves-to-ip-production-for-franceinfo-with-grass-valley/"
-            }
-          ],
-          "spec": "K-Frame 80x40 (IP), Kayenne surface, 4x Kaleido-IP X440",
-          "status": "field",
-          "status_label": "On air since Aug 31",
-          "title": "Franceinfo moves from SDI to ST 2110",
-          "vendor": "France Télévisions / Grass Valley / Red Bee Media France",
-          "watch": "Whether France Télévisions extends 2110 to other channels, and which network core it chose (not disclosed).",
-          "what": "France Télévisions has moved Franceinfo's production from SDI to SMPTE ST 2110 on a fully IP Grass Valley K-Frame (80x40) with a Kayenne control surface and four Kaleido-IP X440 multiviewers. Red Bee Media France integrated it. It went on air Aug 31 for the channel's 10th anniversary; details were published Nov 2.",
-          "why": "This is another reference for running a native-IP K-Frame in a 24/7 news environment, which helps anyone sizing a K-Frame IP and Kaleido-IP build."
-        },
-        {
-          "beat": "replay",
-          "brief": "First UltraStudio on USB4/Thunderbolt 4: bus-powered 3G-SDI capture/playback with ref and RS-422.",
-          "id": "blackmagic-ultrastudio-express-hd",
-          "price": "US$565 (iClarified) / US$639 (Newsshooter); confirm with reseller",
-          "sources": [
-            {
-              "label": "Newsshooter",
-              "url": "https://www.newsshooter.com/2026/10/29/blackmagic-design-ultrastudio-express-hd/"
-            },
-            {
-              "label": "iClarified",
-              "url": "https://www.iclarified.com/103200/blackmagic-launches-565-ultrastudio-express-hd-with-usb4-support"
-            },
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/news-roundup/blackmagic-design-launches-the-new-ultrastudio-express-hd/"
-            }
-          ],
-          "spec": "3G-SDI in/out (dual out for fill/key), HDMI monitor out, analog YUV/composite + balanced audio in, ref in, RS-422; up to 1080p60, 10-bit",
-          "status": "ship",
-          "status_label": "Available now",
-          "title": "UltraStudio Express HD",
-          "vendor": "Blackmagic Design",
-          "watch": "Reseller stock and confirmed U.S. list price.",
-          "what": "Blackmagic launched UltraStudio Express HD, its first UltraStudio on USB4/Thunderbolt 4. It is a single-cable, bus-powered capture and playback unit with 3G-SDI I/O (dual outputs switchable to fill and key), an HDMI monitor out, analog video and audio inputs for tape archiving, reference input and RS-422 deck control. It supports SD and HD up to 1080p60 and works with the DeckLink API and Desktop Video SDK.",
-          "why": "It's a cheap laptop-based way to add fill/key playback, ingest or a deck-controlled capture station for a flypack or graphics position. Published prices differ between outlets, so check the reseller quote, especially after Blackmagic's Oct 20 price increase.",
-          "category": "Capture / Playback"
-        },
-        {
-          "beat": "cloud",
-          "brief": "Multi-year deal: diverse 10G links to Raynes Park, up to 20 extra JPEG XS feeds.",
-          "id": "bmc-racetech-ascot-jpegxs",
-          "sources": [
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/bmc-tv-and-racetech-begin-multi-year-connectivity-deal-with-ascot-racecourse/"
-            }
-          ],
-          "spec": "Diverse 10G; up to 20 JPEG XS feeds; BMC LMX 400G media network",
-          "status": "field",
-          "status_label": "Live since October",
-          "title": "Ascot Racecourse connectivity: diverse 10G, JPEG XS, 400G LMX",
-          "vendor": "BMC TV / RaceTech",
-          "watch": "Whether RaceTech moves Ascot production to centralized remote workflows using the spare capacity.",
-          "what": "BMC TV and RaceTech have started a multi-year connectivity deal at Ascot. Diverse 10G links run to RaceTech's Media Centre at Raynes Park, carrying up to 20 additional JPEG XS feeds, which are distributed to domestic and international partners over BMC TV's 400G LMX network.",
-          "why": "This is a template for venue-to-hub JPEG XS contribution at a fixed venue, with spare headroom for remote or centralized production."
-        },
-        {
-          "beat": "field",
-          "brief": "1080p HDR across college hoops; most regular-season games REMI; NEP and Live Media Group trucks.",
-          "id": "tnt-college-hoops-1080p-hdr-remi",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/02/tnt-sports-preps-for-second-college-basketball-season-with-1080p-hdr-remi-new-on-court-audio/"
-            }
-          ],
-          "spec": "6 primary cams (3 hard, 2 handheld, 1 super-slo) + 5 Marshall/Proton POVs; 95X–122X long lenses",
-          "status": "field",
-          "status_label": "Season underway",
-          "title": "TNT Sports college basketball year two: 1080p HDR and REMI",
-          "vendor": "TNT Sports / NEP / Live Media Group",
-          "watch": "How TNT handles HDR shading and SDR down-conversion in REMI shows from arenas with thin connectivity.",
-          "what": "TNT Sports will produce college basketball in 1080p HDR. Most regular-season games will be REMI, depending on truck and REMI kit availability and arena connectivity. The base complement is six cameras plus five Marshall or Proton POVs, and a new wired boom mic picks up timeout huddles. Studio shows come from Techwood in Atlanta.",
-          "why": "In contrast to ESPN's 1080p SDR REMI default, TNT is keeping HDR through REMI, which raises the bar on HDR/SDR conversion and shading at the hub."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-03",
-          "end": "2026-11-04",
-          "name": "U.S. midterm election night",
-          "note": "FNC/FBN 6 p.m.–6 a.m. ET simulcast, NBC News 13 hours, ABC News seven hours; CBS's proprietary AR/VR election center runs across 15 O&Os, and CNN debuts its Sightline tool.",
-          "place": "Network studios / Washington, D.C."
-        },
-        {
-          "date": "2026-10-31",
-          "end": "2026-11-07",
-          "name": "Melbourne Cup Carnival",
-          "note": "Gravity Media 48-camera host broadcast with JockeyCam and Orbit Fusion; Cup Day is Nov 3.",
-          "place": "Flemington, Melbourne"
-        },
-        {
-          "date": "2026-11-04",
-          "end": "2026-11-05",
-          "name": "SATIS 2026",
-          "note": "Ross Video at Booth B15; PROTON showing the FLEXY micro POV camera.",
           "place": "Docks de Paris, La Plaine Saint-Denis"
         },
         {

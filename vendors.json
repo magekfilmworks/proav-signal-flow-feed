@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-03",
   "vendors": [
     {
       "key": "adobe",
@@ -748,6 +748,29 @@
       "direct": true,
       "items": [
         {
+          "id": "panasonic-media-production-suite-1-21-5",
+          "beat": "field",
+          "category": "Software",
+          "title": "Media Production Suite 1.21.5 and plug-in updates",
+          "vendor": "Panasonic Connect",
+          "date": "2026-12-02",
+          "when": "Dec 2, 2026",
+          "brief": "Panasonic lists Media Production Suite ver. 1.21.5 plus Image Adjust Pro 1.1.11 and Advanced Auto Framing 1.2.13.",
+          "status_label": "Software 1.21.5",
+          "tags": [
+            "software"
+          ],
+          "what": "Panasonic's What's New list shows the Media Production Suite platform updated to ver. 1.21.5 on Dec 2, 2026, with the Image Adjust Pro plug-in at ver. 1.1.11 and the Advanced Auto Framing plug-in at ver. 1.2.13.",
+          "why": "These are the camera-side image and framing tools for Panasonic PTZ and studio workflows, so anyone running them should check the release notes before the next show.",
+          "watch": "Release notes on the Panasonic pages; the list entry gives titles and dates only.",
+          "sources": [
+            {
+              "label": "Panasonic Connect",
+              "url": "https://pro-av.panasonic.net/en/whatsnew/"
+            }
+          ]
+        },
+        {
           "id": "panasonic-kairos-2-1-7",
           "beat": "switching",
           "title": "KAIROS firmware ver. 2.1.7",
@@ -856,33 +879,6 @@
             "firmware"
           ],
           "category": "Switching"
-        },
-        {
-          "id": "panasonic-aw-ue200k",
-          "beat": "field",
-          "title": "AW-UE200K 4K PTZ camera with a global shutter MOS sensor",
-          "vendor": "Panasonic Connect",
-          "date": "2026-09-02",
-          "when": "Sep 2, 2026",
-          "brief": "4K PTZ with a 1.2-inch global shutter 5K sensor and 22x zoom; AW-UE210 adds ST 2110 and Dante.",
-          "status_label": "Feb 2027",
-          "spec": "1.2-inch 5K global shutter · 4K out · 22x optical · 80° wide · HD 120/180 fps",
-          "what": "Panasonic announced the AW-UE200 series (AW-UE200W and AW-UE200K) as what it calls the world's first PTZ cameras with a global shutter MOS sensor: a 1.2-inch 5K sensor with 5K oversampling for 4K output, a 22x optical zoom (f=22.5–500 mm, 35 mm equivalent) with an 80° horizontal angle at wide, and pan/tilt speeds up to 400 deg/s. HD high-speed shooting is 120 fps and 180 fps, with 180 fps needing a future update. The AW-UE210 models add SMPTE ST 2110 with uncompressed 4K output and Dante audio, with redundant connections; JPEG XS low-latency transmission needs a future firmware update. The AW-UE200 series is scheduled for February 2027 and the roll-capable AW-UER200 series for Q2 CY2027. Price is not stated.",
-          "sources": [
-            {
-              "label": "Panasonic Connect",
-              "url": "https://pro-av.panasonic.net/en/products/aw-ue200-210/"
-            },
-            {
-              "label": "Panasonic press release",
-              "url": "https://news.panasonic.com/global/press/en260902-4"
-            }
-          ],
-          "tags": [
-            "ptz",
-            "cameras"
-          ],
-          "category": "PTZ"
         }
       ],
       "curated": [
