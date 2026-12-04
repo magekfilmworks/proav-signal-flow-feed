@@ -1,6 +1,134 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-04",
+      "headline": "Quiet day: ISE 2027 is next",
+      "topline": "Quiet day: no verifiable screen-processing, switching or replay launches dated Dec 3-4 could be confirmed from vendor or trade pages. LDI 2026 runs through Dec 8, and ISE 2027 (Feb 2-5, Barcelona) is the next major show.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "ISE's own page gives Feb 2-5, 2027 at Fira Barcelona Gran Via.",
+          "category": "Show news",
+          "id": "ise-2027-feb-2-5-barcelona",
+          "sources": [
+            {
+              "label": "ISE",
+              "url": "https://www.iseurope.org/"
+            }
+          ],
+          "status": "field",
+          "status_label": "Feb 2-5, 2027",
+          "tags": [
+            "show-news"
+          ],
+          "title": "ISE 2027 is Feb 2-5 in Barcelona",
+          "vendor": "ISE",
+          "watch": "Vendor pre-show announcements in January, checked against each vendor's own page.",
+          "what": "ISE's own site lists Integrated Systems Europe 2027 for Feb 2-5, 2027 at Fira Barcelona Gran Via, Barcelona.",
+          "why": "It is the first big European show after LDI, so screen-processing, switching and AV-over-IP launches from the four screen-processing vendors you track are likely to be timed for it."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2026-11-30",
+          "end": "2026-12-04",
+          "name": "AWS re:Invent 2026",
+          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
+          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
+        },
+        {
+          "date": "2026-12-02",
+          "end": "2026-12-08",
+          "name": "LDI 2026",
+          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
+          "place": "Las Vegas"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-11",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-07",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
+          "place": "Remote, 1–5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, no certification.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "name": "ISE 2027",
+          "note": "Integrated Systems Europe, dates from iseurope.org.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-02-11",
+          "end": "2027-02-13",
+          "kind": "class",
+          "name": "Class: Pixera Operator Training",
+          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixera/"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-03",
@@ -4803,204 +4931,6 @@
           "name": "USA Sports college hoops tip-off",
           "note": "First game of the all-REMI season with Pac-12 Enterprises and Ross Production Services.",
           "place": "San Diego (Colorado at San Diego State)"
-        },
-        {
-          "date": "2026-11-10",
-          "end": "2026-11-10",
-          "name": "Champions Classic (ESPN)",
-          "note": "First marquee ESPN college hoops game of the season. Watch for the AWS cloud super-slo-mo trial.",
-          "place": "United Center, Chicago"
-        },
-        {
-          "date": "2026-11-12",
-          "end": "2026-11-12",
-          "name": "SVG Europe Sports Audio Summit",
-          "note": "SSL and Cloudbass present the Thruxton AMPP + virtual Tempest edge-production PoC.",
-          "place": "Kings Place, London"
-        },
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers. Last West Coast summit before the 2027 move to Javits.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8; SkyCam and above-the-rim cameras.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "New European-primetime weekly window; watch for production and distribution model details.",
-          "place": "Europe"
-        },
-        {
-          "date": "2026-12-06",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
-          "place": "Las Vegas"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-04",
-      "headline": "Gravity rolls IP truck; FOX LATAM's LED hub",
-      "topline": "Gravity Media put its fully IP Nova 110 OB truck on air in Belgium with five EVS servers and two production control rooms. FOX LATAM also detailed a Mexico City hub built around a 97 sq m, 1.8 mm LED wall that can produce 10 events at once.",
-      "items": [
-        {
-          "beat": "switching",
-          "brief": "Fully IP OB truck debuts in Belgium with two PCRs and five EVS servers.",
-          "id": "gravity-nova-110-ip-ob-belgium",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/03/gravity-media-debuts-ip-based-nova-110-ob-truck-in-belgium/"
-            }
-          ],
-          "spec": "Up to 16 CCUs, 2 production control rooms, 5 EVS, diPloy IP, T110 support truck",
-          "status": "field",
-          "status_label": "In service",
-          "title": "Nova 110 IP OB truck",
-          "vendor": "Gravity Media, EVS",
-          "watch": "Gravity hasn't published the switcher, router or ST 2110 and NMOS details.",
-          "what": "Gravity Media's Nova 110 made its debut at the UEFA Europa League match Union Saint-Gilloise vs Real Sociedad in Leuven. It's a fully IP truck that runs on Gravity's diPloy platform. It supports up to 16 camera CCUs, has two production control rooms and five EVS replay systems, and works alongside the T110 equipment truck over fiber and power distribution.",
-          "why": "A second PCR in a mid-size, 16-camera truck lets one IP core serve two productions or a world feed and a unilateral feed. diPloy is the same managed network Gravity used for the IMF/World Bank build in Bangkok."
-        },
-        {
-          "beat": "led",
-          "brief": "Mexico City studios anchored by a 1.8 mm LED wall of about 26.6M pixels; capacity for 10 simultaneous events.",
-          "id": "fox-latam-mexico-city-hub",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/03/fox-latam-builds-mexico-city-facility-into-roaring-production-hub-for-latin-america-and-fox-deportes/"
-            }
-          ],
-          "spec": "97 sq m 1.8 mm LED wall, 4x Sony HDC-3500 per studio, EVS Neuron routing",
-          "status": "field",
-          "status_label": "Third studio Jan",
-          "title": "FOX LATAM Mexico City production hub",
-          "vendor": "FOX LATAM, Sony, EVS",
-          "watch": "Watch for the LED and processor vendor and the third studio's spec when it opens in January.",
-          "what": "FOX LATAM runs two studios in Mexico City, and a third is due in January. The newest covers about 200 sq m and is modeled on FOX Sports' LA studios. It's built around a 97 sq m, 1.8 mm-pitch LED wall of nearly 26.6 million pixels, which SVG calls the largest in Latin America. Each studio has four Sony HDC-3500 cameras, and an EVS Neuron handles routing. The site can produce 10 events at once and produced all 104 World Cup matches for Central America across 16 production cells.",
-          "why": "At roughly 26.6M pixels, the wall's canvas is several times the size of a single 4K raster, so it sits in multi-processor, multi-output processing territory. The build is also a reference for running one hub's cells across a regional rights portfolio."
-        },
-        {
-          "beat": "field",
-          "brief": "Corporate summit run like a sports host broadcast: 75 recording channels, ST 2110, 160 Bolero beltpacks.",
-          "id": "gravity-imf-world-bank-bangkok",
-          "sources": [
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/chasing-opportunities-gravity-media-on-similarities-and-technicalities-between-sports-broadcasting-and-the-2026-imf-and-world-bank-annual-meetings/"
-            }
-          ],
-          "spec": "45 rooms (21 to MCR), 75 recording channels, EVS + X_File, 10 edit stations, 45 intercom panels",
-          "status": "field",
-          "status_label": "Oct 12–18 recap",
-          "title": "IMF/World Bank Annual Meetings host production",
-          "vendor": "Gravity Media, Vibanti, EVS, Riedel",
-          "watch": "See whether this centralized-MCR model spreads to other multi-room summits and conferences.",
-          "what": "Gravity Media ran the Oct 12–18 IMF and World Bank Annual Meetings at Bangkok's Queen Sirikit National Convention Centre. The design used red/blue diPloy networks on dark fiber with ST 2110 and orchestration, a central MCR with streaming outputs, and dedicated VLANs for Zoom, Webex and Teams. The build covered 75 centralized EVS/X_File recording channels, 10 edit stations, 160 Riedel Bolero beltpacks on 45 antennas, and more than 50 interpretation systems.",
-          "why": "It's a concrete template for large corporate and government events: a centralized 2110 recording core, red/blue redundancy and UC-platform VLANs instead of room-by-room AV islands."
-        },
-        {
-          "beat": "led",
-          "brief": "AED adds ROE's 92%-transparent VAR outdoor panel and curved Topaz 1.9 to its European rental stock.",
-          "id": "aed-roe-var-topaz",
-          "sources": [
-            {
-              "label": "Digital AV Magazine",
-              "url": "https://digitalavmagazine.com/en/2026/11/04/aed-group-roe-visual-paneles-led-alquiler"
-            }
-          ],
-          "spec": "VAR: 92% transparency, power through frame (no center PSU column); Topaz 1.9: concave/convex curve",
-          "status": "field",
-          "status_label": "In rental stock",
-          "title": "Vanish Air Rental and Topaz 1.9 rental buy",
-          "vendor": "ROE Visual, AED Group",
-          "watch": "Check processor pairing and VAR pixel pitch and brightness before you spec it. The article gives neither.",
-          "what": "AED Group bought ROE Visual Vanish Air Rental (VAR) and Topaz 1.9 panels. VAR is an outdoor transparent panel. Its thin frame carries power, which removes the central power-supply column, and ROE rates its transparency at 92%. Topaz 1.9 curves both concave and convex. AED plans to feature it at its WHEREAS event at Barcelona Fair in February 2027.",
-          "why": "A major rental house stocking VAR makes it easier to spec transparent touring and festival LED in continental Europe without a custom buy."
-        },
-        {
-          "beat": "cloud",
-          "brief": "Sinclair engineering plans around next summer's C-band repack; 3.98–4.14 GHz is going to auction.",
-          "id": "upper-c-band-repack-backhaul",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/03/sinclair-broadcast-groups-paul-spinelli-on-the-impact-of-upcoming-c-band-repack/"
-            },
-            {
-              "label": "Radio World",
-              "url": "https://www.radioworld.com/news-and-business/headlines/fcc-adopts-plan-for-c-band-auction-in-july-2027"
-            }
-          ],
-          "spec": "160 MHz (3.98–4.14 GHz) to auction; statutory close July 2027",
-          "status": "later",
-          "status_label": "Auction by Jul 2027",
-          "title": "Upper C-band repack and backhaul planning",
-          "vendor": "Sinclair, FCC",
-          "watch": "Watch for the FCC auction procedures notice and earth station transition deadlines.",
-          "what": "In an SVG interview, Sinclair's Paul Spinelli covers how next summer's C-band repack affects the company's transmission and backhaul strategy, including for Tennis Channel. The FCC's July 22 order set up an auction of 160 MHz of upper C-band (3.98–4.14 GHz), due to close by July 2027. Winning bidders can light up service in December 2030 in the top 75 markets.",
-          "why": "Anyone who still relies on C-band for sports contribution or as a fiber backup should budget now for Ku-band, terrestrial IP, LEO or hybrid paths, and track which costs are reimbursable."
-        },
-        {
-          "beat": "field",
-          "brief": "Two SMARThead+ robotic heads with Sony HDC-P50 covered the NYC Marathon start line.",
-          "id": "smarthead-nyc-marathon",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/03/gravity-media-smarthead-robotic-cameras-make-u-s-debut-at-nyc-marathon-via-cp-communications/"
-            }
-          ],
-          "spec": "SMARThead+ with Sony HDC-P50 and CJ45X lens",
-          "status": "field",
-          "status_label": "U.S. debut",
-          "title": "SMARThead+ U.S. debut at NYC Marathon",
-          "vendor": "Gravity Media, CP Communications, Sony",
-          "watch": "Watch for U.S. availability through CP Communications for other events.",
-          "what": "Gravity Media and CP Communications deployed two SMARThead+ remote heads, each with a Sony HDC-P50 and a CJ45X lens, at the 2026 TCS New York City Marathon start. Gravity runs more than 40 of the heads at Wimbledon.",
-          "why": "It adds a U.S. rental source for compact broadcast-lens robotics where an operator position isn't practical."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-10-31",
-          "end": "2026-11-07",
-          "name": "Melbourne Cup Carnival",
-          "note": "Gravity Media 48-camera host broadcast with JockeyCam and Orbit Fusion; Cup Day is Nov 3.",
-          "place": "Flemington, Melbourne"
-        },
-        {
-          "date": "2026-11-04",
-          "end": "2026-11-05",
-          "name": "SATIS 2026",
-          "note": "Ross Video at Booth B15; PROTON showing FLEXY. Mediakwest lists six premieres, including Riedel's 1 RU ST 2110 IP MultiViewer for MediorNet HorizoN (up to 128 PiPs, 16 heads) and Panasonic's AW-UE210 global-shutter PTZ.",
-          "place": "Docks de Paris, La Plaine Saint-Denis"
-        },
-        {
-          "date": "2026-11-06",
-          "end": "2026-11-08",
-          "name": "PBR Teams Championship",
-          "note": "Season finale for PBR's two-truck, 30-plus-camera Team Series production.",
-          "place": "T-Mobile Arena, Las Vegas"
         },
         {
           "date": "2026-11-10",
