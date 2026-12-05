@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:07:02Z",
+ "generated_at": "2026-12-05T15:54:35Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -7,6 +7,12 @@
    "error": null,
    "newest_item_date": "2026-12-04",
    "items": [
+    {
+     "title": "SVG Summit 2026 Preview: Cloud & Content Workshop Touts ESPN, FOX, NBC, Netflix, PGA, and More",
+     "url": "https://www.sportsvideo.org/2026/12/04/svg-summit-2026-preview-cloud-content-workshop-to-feature-espn-fox-nbc-netflix-pga-skydance-and-more/",
+     "date": "2026-12-04",
+     "relevant": true
+    },
     {
      "title": "Vizrt Hastens Virtual Environment Creation, AR Capabilities With Gaussian Splatting Integration",
      "url": "https://www.sportsvideo.org/2026/12/04/vizrt-hastens-virtual-environment-creation-ar-capabilities-with-gaussian-splatting-integration/",
@@ -240,12 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/02/beyond-the-conference-network-big-12-builds-its-sports-media-future-with-production-partnerships/",
      "date": "2026-12-02",
      "relevant": false
-    },
-    {
-     "title": "SVG Students To Watch: Corey Townsend, Texas Christian University",
-     "url": "https://www.sportsvideo.org/2026/12/02/svg-students-to-watch-corey-townsend-texas-christian-university/",
-     "date": "2026-12-02",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -268,6 +268,24 @@
      "url": "https://www.tvtechnology.com/business/lawos-jamie-dunn-on-why-software-not-just-st-2110-is-the-real-broadcast-endgame",
      "date": "2026-12-04",
      "relevant": true
+    },
+    {
+     "title": "Orbital Studios Grows Chicago Presence",
+     "url": "https://www.tvtechnology.com/production/virtual-production/orbital-studios-grows-chicago-presence",
+     "date": "2026-12-04",
+     "relevant": false
+    },
+    {
+     "title": "U.K. Post Studio Makes Color Team’s Expertise Available Remotely in U.S.",
+     "url": "https://www.tvtechnology.com/production/postproduction/u-k-post-studio-makes-color-teams-expertise-available-remotely-in-u-s",
+     "date": "2026-12-04",
+     "relevant": false
+    },
+    {
+     "title": "NAB Warns U.S. Fans Next World Cup Could Be Paywalled",
+     "url": "https://www.tvtechnology.com/production/sports-production/nab-warns-u-s-fans-next-world-cup-could-be-paywalled",
+     "date": "2026-12-04",
+     "relevant": false
     },
     {
      "title": "Blue Lucy Partners With QMPLY to Simplify Automated Compliance",
@@ -484,24 +502,6 @@
      "url": "https://www.tvtechnology.com/business/people/media-tech-journalist-gary-arlen-has-died",
      "date": "2026-11-30",
      "relevant": false
-    },
-    {
-     "title": "AIMS Sets Winter 2027 IPMX Product Testing and Certification Event",
-     "url": "https://www.tvtechnology.com/standards/aims-announces-winter-2027-ipmx-product-testing-and-certification-event",
-     "date": "2026-11-25",
-     "relevant": true
-    },
-    {
-     "title": "The Thanksgiving 1986 DX Opening That Flooded North American Dials",
-     "url": "https://www.tvtechnology.com/platform/broadcast/the-thanksgiving-1986-dx-opening-that-flooded-north-american-dials",
-     "date": "2026-11-25",
-     "relevant": false
-    },
-    {
-     "title": "DoubleVerify to Support LG Ad Solutions’ Home Screen Inventory",
-     "url": "https://www.tvtechnology.com/platform/streaming/doubleverify-to-support-lg-ad-solutions-home-screen-inventory",
-     "date": "2026-11-25",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -510,11 +510,35 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-04",
+   "newest_item_date": "2026-12-05",
    "items": [
     {
+     "title": "DaLaun Dillard Joins KPRC Houston News",
+     "url": "https://mikemcguff.blogspot.com/2026/12/dalaun-dillard-joins-kprc-2-houston.html",
+     "date": "2026-12-05",
+     "relevant": false
+    },
+    {
+     "title": "ABC To Produce TV Series Based On Sandra Bullock Film",
+     "url": "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/",
+     "date": "2026-12-04",
+     "relevant": false
+    },
+    {
+     "title": "Emmys Make Rules Modifications, Including Around AI",
+     "url": "https://tvnewscheck.com/ai/article/emmys-make-rules-modifications-including-around-ai/",
+     "date": "2026-12-04",
+     "relevant": false
+    },
+    {
+     "title": "NAB: Do Not Be Surprised If Next World Cup Is Behind A Paywall",
+     "url": "https://www.tvtechnology.com/production/sports-production/nab-warns-u-s-fans-next-world-cup-could-be-paywalled",
+     "date": "2026-12-04",
+     "relevant": false
+    },
+    {
      "title": "Jimmy Kimmel Makes Bipartisan Jokes About Jensen Huang’s Congressional Testimony",
-     "url": "https://tvnewscheck.com/uncategorized/article/jimmy-kimmel-makes-bipartisan-jokes-about-jensen-huangs-congressional-testimony/",
+     "url": "https://tvnewscheck.com/programming/article/jimmy-kimmel-makes-bipartisan-jokes-about-jensen-huangs-congressional-testimony/",
      "date": "2026-12-04",
      "relevant": false
     },
@@ -555,7 +579,7 @@
      "relevant": false
     },
     {
-     "title": "Byron Allen’s Local Now Rebrands For Buzzfeed TV",
+     "title": "Byron Allen’s Local Now Rebrands As Buzzfeed TV",
      "url": "https://tvnewscheck.com/programming/article/byron-allens-local-now-rebrands-for-buzzfeed-tv/",
      "date": "2026-12-04",
      "relevant": false
@@ -651,12 +675,6 @@
      "relevant": false
     },
     {
-     "title": "Diversified Formalizes Partnership With Disguise",
-     "url": "https://tvnewscheck.com/tech/article/diversified-formalizes-partnership-with-disguise/",
-     "date": "2026-12-03",
-     "relevant": true
-    },
-    {
      "title": "Troy Aikman To Leave ESPN After NFL Season",
      "url": "https://tvnewscheck.com/people/article/troy-aikman-to-leave-espn-after-nfl-season/",
      "date": "2026-12-03",
@@ -731,24 +749,6 @@
     {
      "title": "Murrow Entries For 2027 Are Officially Open",
      "url": "https://tvnewscheck.com/journalism/article/murrow-entries-for-2027-are-officially-open/",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "Golf Channel Announces 2026 Optum Golf Channel Games",
-     "url": "https://tvnewscheck.com/programming/article/golf-channel-announces-2026-optum-golf-channel-games/",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "NESN Releases 2026-27 Boston Fleet Broadcast Schedule",
-     "url": "https://tvnewscheck.com/programming/article/nesn-releases-2026-27-boston-fleet-broadcast-schedule/",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "Jewish Nonprofit Calls For Internal Investigation Into NBC’s Anti-Israel Ad",
-     "url": "https://tvnewscheck.com/business/article/jewish-nonprofit-calls-for-internal-investigation-into-nbcs-anti-israel-ad/",
      "date": "2026-12-03",
      "relevant": false
     }
@@ -971,30 +971,6 @@
      "title": "On Audio: Extron",
      "url": "https://www.avnetwork.com/news/on-audio-extron",
      "date": "2026-11-25",
-     "relevant": false
-    },
-    {
-     "title": "On Audio & AI: Hall Research",
-     "url": "https://www.avnetwork.com/news/on-audio-hall-research",
-     "date": "2026-11-24",
-     "relevant": false
-    },
-    {
-     "title": "On Audio: Sennheiser",
-     "url": "https://www.avnetwork.com/news/on-audio-sennheiser",
-     "date": "2026-11-24",
-     "relevant": false
-    },
-    {
-     "title": "Audio, Audio Everywhere",
-     "url": "https://www.avnetwork.com/news/audio-audio-everywhere",
-     "date": "2026-11-24",
-     "relevant": false
-    },
-    {
-     "title": "Brightline Lighting Introduces the MOD2. Here's What to Know",
-     "url": "https://www.avnetwork.com/news/brightline-lighting-introduces-the-mod2-heres-what-to-know",
-     "date": "2026-11-24",
      "relevant": false
     }
    ],
@@ -1269,8 +1245,20 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-04",
+   "newest_item_date": "2026-12-05",
    "items": [
+    {
+     "title": "Specio: using AI to organize your library of photos",
+     "url": "https://www.provideocoalition.com/specio-using-ai-to-organize-your-library-of-photos/",
+     "date": "2026-12-05",
+     "relevant": false
+    },
+    {
+     "title": "Neural4D previews N4D 3.0, plans readable 3D lettering",
+     "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
+     "date": "2026-12-04",
+     "relevant": false
+    },
     {
      "title": "Hollyland Introduces Solidcom SE 2 Intercom With 1.9 GHz DECT",
      "url": "https://www.provideocoalition.com/hollyland-solidcom-se-2-intercom/",
@@ -1318,18 +1306,6 @@
      "url": "https://www.provideocoalition.com/davinci-resolve-21-2-1-update/",
      "date": "2026-12-02",
      "relevant": false
-    },
-    {
-     "title": "FUJIFILM X-T6 gets white pixels to focus in light as low as -8EV",
-     "url": "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "Sony Adds BURANO Firmware 4.0 to Roadmap for May 2027 or Later",
-     "url": "https://www.provideocoalition.com/sony-burano-firmware-4-0-roadmap/",
-     "date": "2026-12-01",
-     "relevant": true
     }
    ],
    "items_in_feed": 10

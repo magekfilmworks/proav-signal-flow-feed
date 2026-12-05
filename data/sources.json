@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:07:02Z",
+ "generated_at": "2026-12-05T15:54:35Z",
  "sources": {
   "panasonic_whatsnew": {
    "url": "https://pro-av.panasonic.net/en/whatsnew/",
@@ -313,43 +313,43 @@
   },
   "evolve_millumin": {
    "url": "https://evolveacademy.live/product/millumin/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 1996,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Millumin Operator Fundamentals Workshop – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nAll Courses\nIn Person\nMedia Server\nMillumin Operator Fundamentals Workshop\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\nCertification:\nNo\n$ 500.00\nMillumin\nChoose an option Jan 13 2027 Las Vegas Clear\nMillumin Operator Fundamentals Workshop quantity\nAdd To cart\n1 Day Course\nIn this one-day instructor led workshop, attendees will learn the setup and operation of the Millumin playback software.\nTopics will include:\n-Project setup and optimization\n-Dashboard programming\n-Project optimization\n-Interactions\n-Widescreen workflows\n-Multi-canvas setup and workflows\n-Advanced canvas re-routing\n-Timeline programming\n-Keyframe and content adjustments\nApple computers and Millumin educational licenses will be provided for use during the class. Attendees are encouraged to provide and use their own Apple computers if available.\nLunch will be provided\nThis is not a Millumin certified course\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nPixelhue level 2-Advanced Certification\nBarco UDM Certified Projection\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_pixera": {
    "url": "https://evolveacademy.live/product/pixera/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2569,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Pixera Operator Training – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nAll Courses\nIn Person\nManufacture Certified\nMedia Server\nPixera Operator Training\nIntroduction to Pixera\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\n3 Days\nCertification:\nYes\n$ 1,250.00\nTrainings\nChoose an option February 11-13 Vegas June 19-21 Vegas December 7-9 Orlando Clear\nPixera Operator Training quantity\nAdd To cart\nPixera Software\nIn this instructor-led course, attendees will familiarize themselves with the Pixera Media Server software and hardware platform, learning the concepts of Pixera and getting to know the basic functions of the tools.\nDay One will cover Server Setup, Pixera Fundamentals, Basic Show Setup with Displays, Basic Output managements, Basic Sequencing and Programming of the Timeline.\nDay Two and Three will consist of Advanced Training, focusing on designing more complex sequencing, interfacing with third party devices, and various workflows for controlling a show.\nUpon successful completion attendees will be able to test and become a “Pixera Certified Operator”\nParticipants must provide:\nEach attendee is required to provide a Windows laptop capable of running the Pixera software. A discrete GPU is recommended, but not required. Full system requirements are available at the following link:\nhttps://help.pixera.one/project-management/pixera-system-requirements?from_search=135901225\nApple computers running Parallels can be used but are not supported by Pixera.\nAn external mouse is highly recommended\nRecommended Prerequisites: N/A\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nPixelhue level 2-Advanced Certification\nBarco UDM Certified Projection\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_livepremier_l1": {
    "url": "https://evolveacademy.live/product/live-premier-level-1/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2065,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Live Premier Level 1 – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nImage Processing\nIn Person\nManufacture Certified\nLive Premier Level 1\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\n2 Days\nCertification:\nYes\n$ 1,200.00\nTrainings\nChoose an option January 21-22 Orlando April 20-21 Orlando Clear\nLive Premier Level 1 quantity\nAdd To cart\nLearn basic concepts and operating principles behind the Aquilon 4K/8K video presentation and management systems of the LivePremier Series. Complete review of the Live Premier platform to operate the Aquilon presentation systems in a variety of environments: live events, fixed installations, etc. Including how to deploy and use the main features of the LivePremier series products to run a variety of video displays.\nParticipants must provide:\nFamiliarities with video signals (formats, connectors, HDCP and EDID)\nBasic understanding of image processing\nFamiliarity with video presentation switchers\nBasic computer and network experience\nRecommended Prerequisites: LivePremier from A to Z online training\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nPixelhue level 2-Advanced Certification\nBarco UDM Certified Projection\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_encore3": {
    "url": "https://evolveacademy.live/product/encore3-certified-specialist/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2931,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Encore3 Certified Specialist – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nAll Courses\nImage Processing\nIn Person\nManufacture Certified\nEncore3 Certified Specialist\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\n3 Days\nCertification:\nYes\nOut of stock\nThis product is currently out of stock and unavailable.\nEncore3 Specialist\nThis course is designed for those familiar with the Event Master E2 as well as those new to Barco Image Processing.\nTopics covered include:\nEncore3 hardware components\nSystem configuration\nProgramming Presets in Event Master Ver. 10\nCueing external devices\nLinking Encore3 processors\nProcessing for LED Walls\nTarget Audience\nFreelance Events professionals\nFixed install Deployment engineers\nTechnical customer support engineering staff\nPrerequisites\nStudents should be familiar with basic video formats and connectors such as HDMI, DisplayPort and SDI. Experience with multi-destination screen switching is a plus. Certification will be given based on successful completion of both a practical and online exam. There are no course pre-requisites.\nStudents must bring a Windows OS based laptop to run the Event Master Version 10 software.\nObjective\nStudents will engage in hands-on activities in order to enhance their understanding of the lesson materials. They will gain the required At the end of the session the attendee will be able to:\n* Successfully install an Encore3 system\n* Successfully operate an Encore3 system\n* Be able to do basic troubleshooting\nParticipants must provide their own laptop computer with the following minimum specifications:\nIntel Core i5 or greater with at least 4GB of System RAM\nBuilt-in Display with native resolution 1920×1080 or higher\nWindows 7, Windows 10, or Mac w/OS X (High Sierra or greater).\nBuilt-in RJ-45 Ethernet port (USB to RJ-45 Dongle must be supplied by attendee if not built-in).1\nA full-sized wired or wireless mouse is suggested.\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nPixelhue level 2-Advanced Certification\nBarco UDM Certified Projection\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_pixelhue_l2": {
    "url": "https://evolveacademy.live/product/pixelhue-level-2-advanced-certification/",
@@ -363,26 +363,32 @@
   },
   "evolve_pixelhue_remote": {
    "url": "https://evolveacademy.live/product/pixelhue-remote-training/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2704,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Pixelhue Remote Training – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nRemote\nPixelhue Remote Training\nDive into remote Pixelhue training and learn how to master video processing workflows with confidence, speed, and flexibility—guided by Evolve’s expert Solutionists.\nType:\nRemote\nSkill Level:\nBeginner\nDuration:\n4 Hours\nCertification:\nYes\n$ 300.00\nSessions\nChoose an option November 9 1-5est December 7 1-5est January 11 1-5est February 8 1-5est March 8 1-5est April 12 1-5est May 10 1-5est June 7 1-5est June 21 1 1-5est Clear\nPixelhue Remote Training quantity\nAdd To cart\nControl Every Pixel—From Anywhere\n“This class will work in cunjunction with all Pixelhue Advanced classes starting in September”\nPixelhue Remote Training is a convenient, instructor-led course designed to introduce users to the Pixelhue hardware platform from the comfort of their own workspace. This remote training uses the Pixelhue hardware simulator to guide attendees through essential concepts and workflows without the need for physical hardware.\nThis course provides a solid foundation in the setup and operation of Pixelhue systems, including virtualized demonstrations of the Q8, and P20 presentation switchers.\nKey Topics Include:\nIntroduction to Pixelhue hardware (simulated environment)\nNavigating and utilizing the Pixelflow software\nConfiguring projection screens, including widescreen blends\nDesigning LED wall layouts, with custom EDIDs and unique resolutions\nCreating and managing Screen and Layer Presets\nThis training does include a certification exam that will need to be passed in order to take the Advanced course in-person.\nRequired: A good laptop with USB mouse and strong internet connection. Windows 10/11 machines and Apple OS are both supported by Pixelflow.\nA secondary monitor is a HUGE plus to being efficient in this class.\nYou Might Like\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_view_all": {
    "url": "https://evolveacademy.live/view-all/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 1785,
+   "chars_total": 0,
    "truncated": false,
-   "text": "View All – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nFUTURE PROOF\nTHE FUTURE YOU.\nCalendar View\nAll\nIn Person\nManufacture Certified\neLearning\nPanasonic Camera EIC\nPanasonic Kairos Training\nNovastar VMP and Brompton Tessera\nPixelhue Remote Training\nMillumin Operator Fundamentals Workshop\nResolume Fundamentals\nPixera Operator Training\nPixelhue level 2-Advanced Certification\nDisguise Designer Essentials\nWatchout 7\nCustom Training\nE2 Operator\nPanasonic Projector Operations for Live Events\nPanasonic MPS & PTZ\nLive Premier Level 1\nNetgear AV Level 2 Certification\nEncore3 Certified Specialist\nLive Premier Level 2\nUnilumin URM/Brompton\nBarco UDM Certified Projection\nComprehensive Projection Workshop\nIntro to Scalers and Switchers\nPTZ Camera & Control\nCamera Shading for Corporate\nEvent Master Level 1B\nIntroduction to Projection\nBasics of Power\nNetworking Basics\nLive Core\nIntroduction to Video\nSignal Flow & Troubleshooting\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   }
  },
  "blackmagic_release_probes": {
+  "20261205-01": {
+   "url": "https://www.blackmagicdesign.com/media/release/20261205-01",
+   "http_status": 404,
+   "error": "HTTP 404",
+   "text": ""
+  },
   "20261204-01": {
    "url": "https://www.blackmagicdesign.com/media/release/20261204-01",
    "http_status": 200,
@@ -412,22 +418,22 @@
    "http_status": 404,
    "error": "HTTP 404",
    "text": ""
-  },
-  "20261201-01": {
-   "url": "https://www.blackmagicdesign.com/media/release/20261201-01",
-   "http_status": 404,
-   "error": "HTTP 404",
-   "text": ""
   }
  },
  "summary": {
-  "ok": 34,
-  "failed": 4,
+  "ok": 28,
+  "failed": 10,
   "failed_ids": [
    "barco_portal",
    "barco_live_events",
    "barco_software",
-   "evolve_pixelhue_l2"
+   "evolve_millumin",
+   "evolve_pixera",
+   "evolve_livepremier_l1",
+   "evolve_encore3",
+   "evolve_pixelhue_l2",
+   "evolve_pixelhue_remote",
+   "evolve_view_all"
   ]
  },
  "health": {
@@ -618,28 +624,28 @@
    "reading": "fetched; newest dated item 2026-02-23"
   },
   "evolve_millumin": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_pixera": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_livepremier_l1": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_encore3": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_pixelhue_l2": {
    "fetched": false,
@@ -648,16 +654,16 @@
    "reading": "FETCH FAILED"
   },
   "evolve_pixelhue_remote": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_view_all": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "trade:sportsvideo.org": {
    "fetched": true,
@@ -676,8 +682,8 @@
   },
   "trade:tvnewscheck.com": {
    "fetched": true,
-   "newest_date_seen": "2026-12-04",
-   "reading": "feed ok; newest item 2026-12-04"
+   "newest_date_seen": "2026-12-05",
+   "reading": "feed ok; newest item 2026-12-05"
   },
   "trade:newscaststudio.com": {
    "fetched": false,
@@ -711,8 +717,8 @@
   },
   "trade:provideocoalition.com": {
    "fetched": true,
-   "newest_date_seen": "2026-12-04",
-   "reading": "feed ok; newest item 2026-12-04"
+   "newest_date_seen": "2026-12-05",
+   "reading": "feed ok; newest item 2026-12-05"
   },
   "trade:lightingandsoundamerica.com": {
    "fetched": false,
