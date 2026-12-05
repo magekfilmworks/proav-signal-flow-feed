@@ -1,6 +1,127 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-05",
+      "headline": "Quiet day: LDI wraps Monday",
+      "topline": "Quiet Saturday: nothing dated inside the window could be confirmed from a readable vendor or trade page, so today carries one context item. LDI 2026 runs through Dec 8.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "LDI's own page gives the week as Dec 2-8, 2026 in Las Vegas; AWS re:Invent has now ended.",
+          "category": "Show news",
+          "id": "ldi-2026-through-dec8",
+          "sources": [
+            {
+              "label": "LDI",
+              "url": "https://www.ldishow.com/"
+            }
+          ],
+          "status": "field",
+          "status_label": "Show on now",
+          "tags": [
+            "show-news"
+          ],
+          "title": "LDI 2026 runs through Dec 8",
+          "vendor": "LDI",
+          "watch": "Trade write-ups from LDI and ISE 2027 (Feb 2-5, Barcelona) previews for dated processing and switching releases.",
+          "what": "LDI's show page lists Dec 2-8, 2026 as the overall show week. It does not separate floor days from education days.",
+          "why": "Launches for LED rental tiles, processors and media servers tend to surface during the show week, so Monday-Tuesday trade coverage is where to look for verifiable specs."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2026-12-02",
+          "end": "2026-12-08",
+          "name": "LDI 2026",
+          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
+          "place": "Las Vegas"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-11",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-07",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
+          "place": "Remote, 1–5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, no certification.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "name": "ISE 2027",
+          "note": "Integrated Systems Europe, dates from iseurope.org.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-02-11",
+          "end": "2027-02-13",
+          "kind": "class",
+          "name": "Class: Pixera Operator Training",
+          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixera/"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-04",
@@ -4780,205 +4901,6 @@
           "end": "2026-12-08",
           "name": "LDI 2026",
           "note": "Analog Way booth 4430; Yes Tech booth 2622. Last LED/processing show of the year.",
-          "place": "Las Vegas"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-05",
-      "headline": "USA Sports goes all-REMI; Datapath folds into VITEC",
-      "topline": "USA Sports will produce every one of its 100-plus college basketball games this season as REMI, and Datapath's wall-processing line moves under the VITEC brand in 2027.",
-      "items": [
-        {
-          "beat": "switching",
-          "brief": "Every USA Sports college hoops game slated for REMI, with Ross XPression graphics on all remotes.",
-          "id": "usa-sports-cbb-all-remi",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/04/usa-sports-tips-off-college-basketball-season-with-all-remi-productions-augmented-data-expanded-clutch-time-coverage/"
-            }
-          ],
-          "spec": "6 hard cameras, 3 EVS replay standard; Pac-12 + A10 packages",
-          "status": "field",
-          "status_label": "Starts Nov 7",
-          "title": "USA Sports 2026-27 college basketball: all-REMI",
-          "vendor": "USA Sports, Pac-12 Enterprises, Ross Production Services, EVS, Ross Video",
-          "watch": "Transmission path and switcher at the hubs are unpublished; see if the Nov 7 opener shows any of it.",
-          "what": "USA Sports will produce more than 100 Pac-12 and Atlantic 10 men's and women's games via REMI, using centralized resources from Pac-12 Enterprises and Ross Production Services. Studio shows come from Englewood Cliffs, NJ. The standard complement is six hard cameras and three EVS replay systems, and Ross XPression handles graphics on every remote. Selected games add super-slo-mo, RF and above-the-rim cameras, and mobile units go onsite for some.",
-          "why": "It's the third major college hoops rightsholder this week (after ESPN and TNT) to make REMI the default. Six cameras and three replay channels is becoming the baseline spec for a centralized regional sports show."
-        },
-        {
-          "beat": "led",
-          "brief": "Datapath corporate brand retires; its video wall controllers and capture products become VITEC products in 2027.",
-          "id": "datapath-vitec-rebrand",
-          "sources": [
-            {
-              "label": "AV Network",
-              "url": "https://www.avnetwork.com/business/mergers-acquisitions/one-new-brand-datapaths-product-portfolio-merges-under-the-vitec-brand"
-            }
-          ],
-          "status": "later",
-          "status_label": "Into 2027",
-          "title": "Datapath brand retired, portfolio moves to VITEC",
-          "vendor": "VITEC, Datapath",
-          "watch": "Whether warranty terms, part numbers or the roadmap change once the brands combine.",
-          "what": "VITEC says the Datapath corporate brand will be retired and its products will carry the VITEC brand, with the transition running into 2027. Individual product names stay the same, support continues through VITEC, and existing Datapath offices stay open. A combined VITEC website comes later.",
-          "why": "If you spec or own Datapath wall controllers or capture cards, expect new branding on quotes, docs and support portals, but the product names stay. Check that support contacts and firmware download locations don't break during the move."
-        },
-        {
-          "beat": "led",
-          "brief": "Eight-channel 4K HDMI input and output cards double per-card density in Quantum Ultra II.",
-          "id": "extron-quantum-ultra-ii-8ch-hdmi",
-          "sources": [
-            {
-              "label": "AV Network",
-              "url": "https://www.avnetwork.com/products/control-automation/extrons-new-eight-channel-4k-hdmi-cards-doubles-capacity-of-quantum-ultra-ii-video-wall-systems"
-            }
-          ],
-          "spec": "8 ch/card, 4096x2160@60 per channel, custom up to 8K wide 4:4:4, 8K/60 as quad-path, up to 20 canvases",
-          "status": "announced",
-          "status_label": "Announced",
-          "title": "Quantum IN8HDMI 4K PLUS / OUT8HDMI 4K PLUS cards",
-          "vendor": "Extron",
-          "watch": "Pricing, ship date, and whether the 8-channel cards are confirmed HDCP 2.3.",
-          "what": "Extron added eight-channel HDMI input and output cards to the Quantum Ultra II video wall processor, up from four-channel 4K PLUS cards. Each channel handles up to 4096x2160 at 60 Hz, or custom resolutions up to 8K wide at 4:4:4. Extron hasn't given availability or price.",
-          "why": "For fixed-install control rooms and signage walls, larger canvases now fit in one chassis, which means fewer frames, less inter-chassis cabling and lower cost per I/O."
-        },
-        {
-          "beat": "field",
-          "brief": "Real-time Unreal Engine 5 avatar on an AOTO 1.5mm wall with Brompton processing, with AI running in Spain.",
-          "id": "ai-host-aoto-brompton-imex",
-          "sources": [
-            {
-              "label": "AV Network",
-              "url": "https://www.avnetwork.com/products/no-clowning-around-inside-the-av-system-behind-ai-host"
-            }
-          ],
-          "spec": "AOTO RM1.5E, 1.5mm, 1,500 nits, 7,680 Hz, 6x12 ft",
-          "status": "field",
-          "status_label": "Deployed",
-          "title": "AI HOST interactive LED character at IMEX America",
-          "vendor": "NewMedia Creative Technology Studio, AOTO, Brompton Technology, Epic Games",
-          "watch": "Brompton processor model and end-to-end latency weren't disclosed.",
-          "what": "NewMedia ran a live conversational AI character on a 6x12 ft wall of AOTO RM1.5E Mini-LED panels (1.5mm, 1,500 nits, 7,680 Hz refresh) at its IMEX America booth in Las Vegas. Brompton handled processing and a custom laptop rendered UE5 facial animation. The AI processing ran off-site in a data center in Spain.",
-          "why": "It shows the kind of trade-show activation clients will start asking for: real-time render driving fine-pitch LED, with an intercontinental compute path in the loop. Latency and network resilience become part of the show spec."
-        },
-        {
-          "beat": "cloud",
-          "brief": "Temporary private networks at nine international games; ten stadiums upgraded with C-band and mmWave DRAN.",
-          "id": "verizon-nfl-private-networks-2026",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/04/verizon-details-network-upgrades-and-connected-tech-across-the-2026-nfl-season/"
-            }
-          ],
-          "spec": "Superdome: 509 mmWave + 155 C-band radios; NRG: 45 hybrid DRAN nodes, dual 100 Gbps",
-          "status": "field",
-          "status_label": "2026 season",
-          "title": "NFL 2026 venue networks and international private 5G",
-          "vendor": "Verizon, NFL",
-          "watch": "Whether these private networks open up to broadcast uses like wireless cameras or slicing for contribution; the article doesn't mention either.",
-          "what": "Verizon is deploying temporary private networks at eight overseas venues for nine international NFL games, extending the coach-comms network it has run in all 30 U.S. stadiums since 2023. Officials' connected watches run on it. Ten stadiums got 5G C-band and mmWave DRAN upgrades since last season, and Kickoff Weekend traffic hit 120.7 TB across 15 games.",
-          "why": "Carrier-built private networks are becoming standard at big venues. That affects RF coordination and how much cellular capacity bonded-cellular contribution can count on in the bowl."
-        },
-        {
-          "beat": "field",
-          "brief": "Informa's Tech Events president succeeds David Labuskes as AVIXA CEO on Jan 1, 2027.",
-          "id": "avixa-ceo-pardi",
-          "sources": [
-            {
-              "label": "AV Network",
-              "url": "https://www.avnetwork.com/business/new-hires/just-in-marco-pardi-to-become-new-chief-executive-officer-of-avixa"
-            }
-          ],
-          "status": "field",
-          "status_label": "Jan 1, 2027",
-          "title": "Marco Pardi named AVIXA CEO",
-          "vendor": "AVIXA",
-          "watch": "Any changes to InfoComm 2027 format or ISE priorities announced under Pardi.",
-          "what": "AVIXA named Marco Pardi, previously president of Informa's Tech Events portfolio, as CEO from January 1, 2027. David Labuskes retires December 31, 2026 after 14 years.",
-          "why": "AVIXA runs InfoComm and co-owns ISE, so a CEO from the events business could reshape those shows and their broadcast-AV programming, including Broadcast AV: Glass to Glass."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-10-31",
-          "end": "2026-11-07",
-          "name": "Melbourne Cup Carnival",
-          "note": "Gravity Media 48-camera host broadcast with JockeyCam and Orbit Fusion; Cup Day is Nov 3.",
-          "place": "Flemington, Melbourne"
-        },
-        {
-          "date": "2026-11-04",
-          "end": "2026-11-05",
-          "name": "SATIS 2026",
-          "note": "Ross Video at Booth B15; PROTON showing FLEXY. Mediakwest lists six premieres, including Riedel's 1 RU ST 2110 IP MultiViewer for MediorNet HorizoN (up to 128 PiPs, 16 heads) and Panasonic's AW-UE210 global-shutter PTZ.",
-          "place": "Docks de Paris, La Plaine Saint-Denis"
-        },
-        {
-          "date": "2026-11-06",
-          "end": "2026-11-08",
-          "name": "PBR Teams Championship",
-          "note": "Season finale for PBR's two-truck, 30-plus-camera Team Series production.",
-          "place": "T-Mobile Arena, Las Vegas"
-        },
-        {
-          "date": "2026-11-07",
-          "end": "2026-11-07",
-          "name": "USA Sports college hoops tip-off",
-          "note": "First game of the all-REMI season with Pac-12 Enterprises and Ross Production Services.",
-          "place": "San Diego (Colorado at San Diego State)"
-        },
-        {
-          "date": "2026-11-10",
-          "end": "2026-11-10",
-          "name": "Champions Classic (ESPN)",
-          "note": "First marquee ESPN college hoops game of the season. Watch for the AWS cloud super-slo-mo trial.",
-          "place": "United Center, Chicago"
-        },
-        {
-          "date": "2026-11-12",
-          "end": "2026-11-12",
-          "name": "SVG Europe Sports Audio Summit",
-          "note": "SSL and Cloudbass present the Thruxton AMPP + virtual Tempest edge-production PoC.",
-          "place": "Kings Place, London"
-        },
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers. Last West Coast summit before the 2027 move to Javits.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8; SkyCam and above-the-rim cameras.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "New European-primetime weekly window; watch for production and distribution model details.",
-          "place": "Europe"
-        },
-        {
-          "date": "2026-12-06",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "Analog Way booth 4430; Yes Tech booth 2622 with MG series, Mega (5,000 nits) and MAir transparent (47%). Last LED/processing show of the year.",
           "place": "Las Vegas"
         }
       ]
