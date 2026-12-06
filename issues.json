@@ -1,6 +1,129 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-06",
+      "headline": "Quiet Sunday: Aquilon class starts Monday",
+      "topline": "Quiet Sunday: nothing dated inside the window could be confirmed from a readable vendor or trade page. LDI 2026 runs through Dec 8, and Analog Way's Aquilon Level 3 session in Buford starts tomorrow.",
+      "items": [
+        {
+          "beat": "led",
+          "brief": "Five-day Aquilon certification in Buford, GA runs Dec 7-11; the listing shows it full.",
+          "category": "Show news",
+          "id": "analogway-aquilon-l3-buford-dec7",
+          "sources": [
+            {
+              "label": "Analog Way Academy",
+              "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+            }
+          ],
+          "status": "field",
+          "status_label": "Starts Dec 7",
+          "tags": [
+            "Analog Way",
+            "Aquilon",
+            "training"
+          ],
+          "title": "Aquilon Certified Operator Training, Level 3 starts Dec 7",
+          "vendor": "Analog Way",
+          "watch": "Whether more Buford sessions are added after Feb 1, 2027.",
+          "what": "Analog Way Academy's in-person Aquilon Level 3 certification session in Buford, GA begins Dec 7, 2026. The listing shows the session as full. The next Buford Level 3 session on the listing is Feb 1, 2027.",
+          "why": "Aquilon is the operator-certification route for large-format screen processing on shows; a full session means seats for the next Buford date are worth watching."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2026-12-02",
+          "end": "2026-12-08",
+          "name": "LDI 2026",
+          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
+          "place": "Las Vegas"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-11",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2026-12-07",
+          "end": "2026-12-07",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
+          "place": "Remote, 1–5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, no certification.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "name": "ISE 2027",
+          "note": "Integrated Systems Europe, dates from iseurope.org.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-02-11",
+          "end": "2027-02-13",
+          "kind": "class",
+          "name": "Class: Pixera Operator Training",
+          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixera/"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-05",
@@ -4679,229 +4802,6 @@
           "name": "Canon Cinema EOS firmware (Japan)",
           "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
           "place": "Japan"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-06",
-      "headline": "NEP ships IP flypacks; The CW triples hoops",
-      "topline": "NEP Americas made its IP-based flypack kits, run under Total Facility Control and tied to its Dallas and South Florida hubs, available worldwide. Separately, The CW is scaling college basketball from 40 to 130 games, with most of it produced REMI.",
-      "items": [
-        {
-          "beat": "switching",
-          "brief": "IP flypacks under NEP Total Facility Control, linkable to NEP hubs, now offered worldwide.",
-          "id": "nep-americas-ip-flypack-kits",
-          "sources": [
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/production/remote-production/nep-americas-adds-ip-based-flypack-kits-to-production-lineup"
-            }
-          ],
-          "spec": "1080p, HDR, 4K; TFC control; NEP Platform; ties to Dallas Datacenter and South Florida Production Hub",
-          "status": "ship",
-          "status_label": "Available now",
-          "title": "IP-based flypack production kits",
-          "vendor": "NEP Americas; Riedel (SimplyLive)",
-          "watch": "Kit names, the hardware switcher and router options, and whether they are ST 2110 or another IP transport.",
-          "what": "NEP Americas added IP-based flypack kits that can run alone, combine with each other, or attach to any NEP facility. They are controlled through NEP Total Facility Control, including the IT and network layer. At one summer 2026 international event, the kits used NEP Platform to run Riedel's SimplyLive for switching, replay and multiviewing.",
-          "why": "This gives you truck-class IP production in a smaller footprint, with a ready path to NEP's hub control rooms. It also suggests software switching and replay are now acceptable on top-tier events. NEP has not published switcher hardware, router or ST 2110 specifics, so ask before you spec one."
-        },
-        {
-          "beat": "field",
-          "brief": "130 men's and women's games (up from 40) across ACC, Pac-12 and Mountain West.",
-          "id": "cw-college-basketball-130-games-remi",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/05/the-cw-goes-big-on-college-basketball-expanding-remi-workflows-specialty-cameras-across-three-conferences-130-games/"
-            }
-          ],
-          "spec": "5 manned cameras base; Pac-12 San Ramon center has 6 control rooms; Raycom RHD1/RHD3",
-          "status": "field",
-          "status_label": "Starts Nov 8",
-          "title": "The CW 2026-27 college basketball: 130 games, REMI-heavy",
-          "vendor": "The CW Sports; Raycom Sports; Pac-12 Enterprises; Dome Productions; Freedom Broadcast Group",
-          "watch": "The Nov 8 Tahoe Tipoff Classic and Nov 13 ACC opener. No switcher, replay or transmission vendors have been named yet.",
-          "what": "The CW is going from 40 to 130 games and more than 100 live windows. Most Pac-12 events, including all conference games, will run REMI from the six control rooms at the Pac-12 production center in San Ramon. Freedom Broadcast Group will produce every Mountain West game REMI. Raycom will use its RHD1 and RHD3 units for most ACC games, plus school control rooms for some. Standard coverage is five manned cameras, with above-the-rim, referee POV, wireless student-section and possibly indoor-drone cameras added at some games.",
-          "why": "This is the third national college-hoops package this week (after ESPN and USA Sports) built on REMI hubs, so REMI is now the default even for mid-tier windows. Pac-12 Enterprises is serving both USA Sports and The CW from San Ramon, which raises the question of how much hub capacity is left."
-        },
-        {
-          "beat": "cloud",
-          "brief": "OBS is testing cloud, virtualised and AI workflows at Dakar 2026, aimed at LA28.",
-          "id": "obs-virtualised-ob-mxl-dakar-la28",
-          "sources": [
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/new-tech-cycle-obs-embraces-cloud-ai-and-virtualised-infrastructure-in-the-race-towards-la28-and-beyond/"
-            },
-            {
-              "label": "SVG Europe (Dakar workflows)",
-              "url": "https://www.svgeurope.org/blog/headlines/dakar-2026-olympic-broadcasting-services-tests-new-workflows-and-technologies-for-the-youth-olympic-games-production/"
-            }
-          ],
-          "spec": "3 virtualised OB vans across 3 venues at Milano Cortina 2026",
-          "status": "later",
-          "status_label": "Toward LA28",
-          "title": "OBS tech cycle: virtualised OB vans, MXL, IP mics toward LA28",
-          "vendor": "Olympic Broadcasting Services",
-          "watch": "Dakar post-event reports and any vendors named for OBS's virtualised or MXL work.",
-          "what": "OBS is using the Dakar 2026 Youth Olympic Games (Oct 31 to Nov 13) to judge whether cloud, remote, virtualised and AI workflows should be used. Its audio manager names the next phase as \"virtualised production environments, AI-powered tools, cloud-based workflows, MXL technologies, and IP microphones.\" The virtual OB van, developed since Beijing 2022, ran at three venues at Milano Cortina.",
-          "why": "OBS naming MXL publicly is a sign that the shared-memory exchange for software media functions is on the roadmap of the largest host broadcaster. That should push vendors to support MXL in their software switchers and processors."
-        },
-        {
-          "beat": "field",
-          "brief": "Nannup, WA race feeds produced from Gravity's Melbourne Production Centre via RF, bonded cellular and DSNG.",
-          "id": "gravity-uci-gravel-worlds-melbourne-remi",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/05/gravity-media-runs-remote-production-of-uci-gravel-world-championships-from-melbourne/"
-            },
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/production/sports-production/gravity-medias-ob-rethink-delivers-for-gravel-cycling-championship"
-            }
-          ],
-          "spec": "RF + cellular-bonded links; multiple DSNG vans; CELBO for start/finish; EVS; GPS via moto links",
-          "status": "field",
-          "status_label": "Event complete",
-          "title": "UCI Gravel World Championships produced 3,000+ km away",
-          "vendor": "Gravity Media; Beyond Productions; EVS; Boost Graphics",
-          "watch": "Whether Gravity publishes link latency or redundancy details for its CELBO kit.",
-          "what": "Gravity Media produced the domestic (SBS) and world feeds from Melbourne, with a virtual hosting studio there, while the crews were in Nannup more than 3,000 km away. Course cameras on motorbikes, ATVs, drones and helicopters came back over RF, with mobile and bonded-cellular support. Several DSNG vans multiplexed the feeds, and comms ran over IP with satellite internet zones.",
-          "why": "This is a useful reference design for long-course events with weak connectivity: a hybrid of RF, bonded cellular and DSNG feeding a distant hub instead of a full on-site OB."
-        },
-        {
-          "beat": "field",
-          "brief": "Firmware adds Multi Matrix color matching, and a free app will control up to 200 cameras over XC Protocol.",
-          "id": "canon-cinema-eos-fw-camera-control-center",
-          "price": "App free",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/05/canon-releases-firmware-update-for-cinema-eos-cameras-launches-camera-control-center/"
-            }
-          ],
-          "spec": "EOS C400, C80, C50, R5 C; XC Protocol; up to 200 cameras; Windows first, macOS later",
-          "status": "announced",
-          "status_label": "App later 2026",
-          "title": "Cinema EOS firmware + Camera Control Center",
-          "vendor": "Canon",
-          "watch": "The release date for the Windows app and the exact firmware versions.",
-          "what": "New firmware for the EOS C400, C80, C50 and R5 C adds Multi Matrix control of color-axis phase and gain, both remotely and in camera, to match feeds to studio cameras. It also adds autofocus in S&F at 72, 75, 90 and 96 fps, and external audio over SDI and HDMI. Camera Control Center is a free app that controls up to 200 PTZ, Pro Video and Cinema cameras over XC Protocol, with color matching for the CR-N700, CR-N400 and CR-N350 and a PTZ angle-of-view simulator.",
-          "why": "Multi Matrix makes Cinema EOS bodies easier to intercut with system cameras in a shaded show. One free controller for a mixed Canon PTZ and cinema fleet saves you building a separate control setup. Canon has not given firmware version numbers."
-        },
-        {
-          "beat": "cloud",
-          "brief": "AIMS chair says 48 products certified at the first IPMX test event and 14 at the second.",
-          "id": "aims-ipmx-certification-count",
-          "sources": [
-            {
-              "label": "AVNetwork",
-              "url": "https://www.avnetwork.com/products/connectivity-infrastructure/a-common-language-for-av-aims-and-a-decade-of-building-an-open-ip-future"
-            }
-          ],
-          "status": "field",
-          "status_label": "62 certified",
-          "title": "IPMX certification tally: 62 products",
-          "vendor": "AIMS Alliance",
-          "watch": "The date of the next IPMX testing event and a public list of certified products.",
-          "what": "In an AVNetwork piece, AIMS chairman Steve Reynolds (CEO of Imagine Communications) says IPMX became fully certifiable in 2026. He counts 48 products certified at the first formal testing event and 14 more at the second, plus a new IPMX training program.",
-          "why": "Independent certification gives you something firmer than vendor claims for building IPMX into an RFP for venue AV-over-IP that has to connect to ST 2110 broadcast systems."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-10-31",
-          "end": "2026-11-13",
-          "name": "Dakar 2026 Youth Olympic Games",
-          "note": "OBS test bed for cloud, virtualised and AI workflows; Alibaba private cloud.",
-          "place": "Dakar, Senegal"
-        },
-        {
-          "date": "2026-10-31",
-          "end": "2026-11-07",
-          "name": "Melbourne Cup Carnival",
-          "note": "Gravity Media 48-camera host broadcast with JockeyCam and Orbit Fusion.",
-          "place": "Flemington, Melbourne"
-        },
-        {
-          "date": "2026-11-06",
-          "end": "2026-11-08",
-          "name": "PBR Teams Championship",
-          "note": "Season finale for PBR's two-truck, 30-plus-camera Team Series production.",
-          "place": "T-Mobile Arena, Las Vegas"
-        },
-        {
-          "date": "2026-11-07",
-          "end": "2026-11-07",
-          "name": "USA Sports college hoops tip-off",
-          "note": "First game of the all-REMI season with Pac-12 Enterprises and Ross Production Services.",
-          "place": "San Diego (Colorado at San Diego State)"
-        },
-        {
-          "date": "2026-11-08",
-          "end": "2026-11-08",
-          "name": "The CW: Tahoe Tipoff Classic",
-          "note": "First game of The CW's 130-game season; Pac-12 Enterprises with Dome Productions.",
-          "place": "Tahoe Blue Event Center, Stateline NV"
-        },
-        {
-          "date": "2026-11-10",
-          "end": "2026-11-10",
-          "name": "Champions Classic (ESPN)",
-          "note": "First marquee ESPN college hoops game. Watch for the AWS cloud super-slo-mo trial.",
-          "place": "United Center, Chicago"
-        },
-        {
-          "date": "2026-11-12",
-          "end": "2026-11-12",
-          "name": "SVG Europe Sports Audio Summit",
-          "note": "SSL and Cloudbass present the Thruxton AMPP + virtual Tempest edge-production PoC.",
-          "place": "Kings Place, London"
-        },
-        {
-          "date": "2026-11-13",
-          "end": "2026-11-13",
-          "name": "The CW ACC opener",
-          "note": "Raycom RHD1/RHD3 and school control-room REMI begin.",
-          "place": "Duke vs. SIU-Edwardsville"
-        },
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "New European-primetime weekly window; watch for production model details.",
-          "place": "Europe"
-        },
-        {
-          "date": "2026-12-06",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "Analog Way booth 4430; Yes Tech booth 2622. Last LED/processing show of the year.",
-          "place": "Las Vegas"
         }
       ]
     }
