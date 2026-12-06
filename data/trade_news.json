@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:56:06Z",
+ "generated_at": "2026-12-06T17:58:23Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -959,121 +959,11 @@
    "items_in_feed": 50
   },
   "avnation.tv": {
-   "ok": true,
-   "feed_url": "https://www.avnation.tv/feed/",
-   "error": null,
-   "newest_item_date": "2026-12-04",
-   "items": [
-    {
-     "title": "Vizrt accelerates virtual environment creation and augmented reality capabilities with Gaussian Splatting integration",
-     "url": "https://www.avnation.tv/2026/12/04/vizrt-accelerates-virtual-environment-creation-and-augmented-reality-capabilities-with-gaussian-splatting-integration/",
-     "date": "2026-12-04",
-     "relevant": true
-    },
-    {
-     "title": "Muse FOH Engineer Marc Carolan Relies on Fourier Audio transform.engine to Keep a Complex Show on the Road",
-     "url": "https://www.avnation.tv/2026/12/04/muse-foh-engineer-marc-carolan-relies-on-fourier-audio-transform-engine-to-keep-a-complex-show-on-the-road/",
-     "date": "2026-12-04",
-     "relevant": false
-    },
-    {
-     "title": "Digitally Reimagined Evel Knievel Museum Brings Legendary Stunts to Life with Versatile Epson Laser Projection Portfolio",
-     "url": "https://www.avnation.tv/2026/12/03/digitally-reimagined-evel-knievel-museum-brings-legendary-stunts-to-life-with-versatile-epson-laser-projection-portfolio/",
-     "date": "2026-12-03",
-     "relevant": true
-    },
-    {
-     "title": "IPMX Adoption: Lessons From Finlandia Hall | AVNation",
-     "url": "https://www.avnation.tv/2026/12/03/finlandia-hall-ipmx-adoption-avweek/",
-     "date": "2026-12-03",
-     "relevant": true
-    },
-    {
-     "title": "Rise AV Expands to North America with Launch of 2027 Mentoring Program for Women in AV",
-     "url": "https://www.avnation.tv/2026/12/03/rise-av-expands-to-north-america-with-launch-of-2027-mentoring-program-for-women-in-av/",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "Crestron and FC Barcelona Bring Spotify Camp Nou Transformation to Keynote Session at ISE 2027",
-     "url": "https://www.avnation.tv/2026/12/03/crestron-and-fc-barcelona-bring-spotify-camp-nou-transformation-to-keynote-session-at-ise-2027/",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "Panasonic Announces AU-SHX1, Bringing Compact Cinema Capabilities to Broadcast and Live Production",
-     "url": "https://www.avnation.tv/2026/12/02/panasonic-announces-au-shx1-bringing-compact-cinema-capabilities-to-broadcast-and-live-production/",
-     "date": "2026-12-02",
-     "relevant": true
-    },
-    {
-     "title": "Sony Electronics Unveils Three Premium Ultra Large BRAVIA® Professional Displays with Enhanced Picture Quality: FW-115XZ40P, FW-98BZ40P, and FW-98BZ35P",
-     "url": "https://www.avnation.tv/2026/12/02/sony-electronics-unveils-three-premium-ultra-large-bravia-professional-displays-with-enhanced-picture-quality-fw-115xz40p-fw-98bz40p-and-fw-98bz35p/",
-     "date": "2026-12-02",
-     "relevant": true
-    },
-    {
-     "title": "Christie technology helps bring stories to life at the Obama Presidential Center",
-     "url": "https://www.avnation.tv/2026/12/02/christie-technology-helps-bring-stories-to-life-at-the-obama-presidential-center/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "DiGiCo Quantum326 Pulse Captures the Beat of the Jazz at Lincoln Center Orchestra",
-     "url": "https://www.avnation.tv/2026/12/02/digico-quantum326-pulse-captures-the-beat-of-the-jazz-at-lincoln-center-orchestra/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "Microsoft 365 Outage: Is UC Redundancy Worth the Cost?",
-     "url": "https://www.avnation.tv/2026/12/02/microsoft-365-outage-uc-redundancy-worth-the-cost/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "LG Electronics USA Introduces ‘LG Shield’ B2B Security Framework for Commercial Displays",
-     "url": "https://www.avnation.tv/2026/12/02/lg-electronics-usa-introduces-lg-shield-b2b-security-framework-for-commercial-displays/",
-     "date": "2026-12-02",
-     "relevant": false
-    },
-    {
-     "title": "LEDX Group Expands LED Display Portfolio with Five Outdoor Series for Commercial and Sports Applications",
-     "url": "https://www.avnation.tv/2026/12/01/ledx-group-expands-led-display-portfolio-with-five-outdoor-series-for-commercial-and-sports-applications/",
-     "date": "2026-12-01",
-     "relevant": true
-    },
-    {
-     "title": "AIMS Announces Winter 2027 IPMX Product Testing and Certification Event",
-     "url": "https://www.avnation.tv/2026/12/01/aims-announces-winter-2027-ipmx-product-testing-and-certification-event/",
-     "date": "2026-12-01",
-     "relevant": true
-    },
-    {
-     "title": "CEDIA Announces Robust Education Conference Program for ISE 2027",
-     "url": "https://www.avnation.tv/2026/12/01/cedia-announces-robust-education-conference-program-for-ise-2027/",
-     "date": "2026-12-01",
-     "relevant": false
-    },
-    {
-     "title": "Martin Audio Wavefront Precision Powers London’s Biggest Fireworks Show at Battersea Park",
-     "url": "https://www.avnation.tv/2026/11/30/martin-audio-wavefront-precision-powers-londons-biggest-fireworks-show-at-battersea-park/",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "Kramer Expands the KDS-17 Family with KDS-17 Lite, a Purpose-Built 4K60 AVoIP Transceiver for Video-First Endpoints",
-     "url": "https://www.avnation.tv/2026/11/30/kramer-expands-the-kds-17-family-with-kds-17-lite-a-purpose-built-4k60-avoip-transceiver-for-video-first-endpoints/",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "The AV System Nobody Is Watching Is the One Most Likely to Fail",
-     "url": "https://www.avnation.tv/2026/11/27/unmonitored-av-systems-failure-risk/",
-     "date": "2026-11-27",
-     "relevant": false
-    }
-   ],
-   "items_in_feed": 600
+   "ok": false,
+   "feed_url": null,
+   "error": "HTTP 429",
+   "newest_item_date": null,
+   "items": []
   },
   "digitalavmagazine.com": {
    "ok": true,
@@ -1340,6 +1230,12 @@
    "newest_item_date": "2026-12-06",
    "items": [
     {
+     "title": "Lensrentals’ 2026 Rankings Show Compact Camera Rentals Up About 25%",
+     "url": "https://www.provideocoalition.com/lensrentals-2026-rental-rankings-compact-camera-surge/",
+     "date": "2026-12-06",
+     "relevant": false
+    },
+    {
      "title": "SEQ00 Adds After Effects Panel to Free Production-Tracking Platform",
      "url": "https://www.provideocoalition.com/seq00-after-effects-panel/",
      "date": "2026-12-06",
@@ -1392,12 +1288,6 @@
      "url": "https://www.provideocoalition.com/fujifilm-x-t6-announced-8k-video/",
      "date": "2026-12-02",
      "relevant": false
-    },
-    {
-     "title": "Art of the Frame Podcast: The Alan Smithee Round Table – Post Production Upgrades and AI Growing Pains",
-     "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains/",
-     "date": "2026-12-02",
-     "relevant": false
     }
    ],
    "items_in_feed": 10
@@ -1411,11 +1301,12 @@
   }
  },
  "summary": {
-  "ok": 8,
+  "ok": 7,
   "failed": [
    "svgeurope.org",
    "newscaststudio.com",
    "ravepubs.com",
+   "avnation.tv",
    "lightingandsoundamerica.com"
   ]
  }

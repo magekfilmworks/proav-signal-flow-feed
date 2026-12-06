@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:56:06Z",
+ "generated_at": "2026-12-06T17:58:23Z",
  "sources": {
   "panasonic_whatsnew": {
    "url": "https://pro-av.panasonic.net/en/whatsnew/",
@@ -373,13 +373,13 @@
   },
   "evolve_view_all": {
    "url": "https://evolveacademy.live/view-all/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 1785,
+   "chars_total": 0,
    "truncated": false,
-   "text": "View All – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nFUTURE PROOF\nTHE FUTURE YOU.\nCalendar View\nAll\nIn Person\nManufacture Certified\neLearning\nPixelhue Remote Training\nNovastar VMP and Brompton Tessera\nPanasonic Camera EIC\nPanasonic Kairos Training\nMillumin Operator Fundamentals Workshop\nResolume Fundamentals\nPixera Operator Training\nPixelhue level 2-Advanced Certification\nDisguise Designer Essentials\nWatchout 7\nCustom Training\nE2 Operator\nPanasonic Projector Operations for Live Events\nPanasonic MPS & PTZ\nLive Premier Level 1\nNetgear AV Level 2 Certification\nEncore3 Certified Specialist\nLive Premier Level 2\nUnilumin URM/Brompton\nBarco UDM Certified Projection\nComprehensive Projection Workshop\nIntro to Scalers and Switchers\nPTZ Camera & Control\nCamera Shading for Corporate\nEvent Master Level 1B\nIntroduction to Projection\nBasics of Power\nNetworking Basics\nLive Core\nIntroduction to Video\nSignal Flow & Troubleshooting\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   }
  },
  "blackmagic_release_probes": {
@@ -421,8 +421,8 @@
   }
  },
  "summary": {
-  "ok": 29,
-  "failed": 9,
+  "ok": 28,
+  "failed": 10,
   "failed_ids": [
    "barco_portal",
    "barco_live_events",
@@ -432,7 +432,8 @@
    "evolve_livepremier_l1",
    "evolve_encore3",
    "evolve_pixelhue_l2",
-   "evolve_pixelhue_remote"
+   "evolve_pixelhue_remote",
+   "evolve_view_all"
   ]
  },
  "health": {
@@ -659,10 +660,10 @@
    "reading": "FETCH FAILED"
   },
   "evolve_view_all": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "trade:sportsvideo.org": {
    "fetched": true,
@@ -700,9 +701,9 @@
    "reading": "feed ok; newest item 2026-12-04"
   },
   "trade:avnation.tv": {
-   "fetched": true,
-   "newest_date_seen": "2026-12-04",
-   "reading": "feed ok; newest item 2026-12-04"
+   "fetched": false,
+   "newest_date_seen": null,
+   "reading": "FEED FAILED: HTTP 429"
   },
   "trade:digitalavmagazine.com": {
    "fetched": true,
