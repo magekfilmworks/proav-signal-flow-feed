@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:09:26Z",
+ "generated_at": "2026-12-07T22:59:18Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -18,6 +18,12 @@
      "url": "https://www.sportsvideo.org/2026/12/07/kmh-integration-expands-streaming-lab-for-st-2110-ndi-and-sdi-workflows/",
      "date": "2026-12-07",
      "relevant": true
+    },
+    {
+     "title": "SVG Digital Engagement Forum 2026: Caretta Research’s Rebecca Jackson to Explore the Business of Live Sports Distribution and Engagement",
+     "url": "https://www.sportsvideo.org/2026/12/07/svg-digital-engagement-forum-2026-caretta-researchs-rebecca-jackson-to-explore-the-business-of-live-sports-distribution-and-engagement/",
+     "date": "2026-12-07",
+     "relevant": false
     },
     {
      "title": "Adder Appoints Nick Singh as Chief Technology Officer",
@@ -40,6 +46,12 @@
     {
      "title": "Gears of War: E-Day Composer Used DPA 4099 Microphones to Capture Instrument Detail",
      "url": "https://www.sportsvideo.org/2026/12/07/gears-of-war-e-day-composer-used-dpa-4099-microphones-to-capture-instrument-detail/",
+     "date": "2026-12-07",
+     "relevant": false
+    },
+    {
+     "title": "SVG Summit 2026 Preview: AI Innovation Lab Workshop Places Artificial Intelligence Under the Microscope, Contemplates Next Steps",
+     "url": "https://www.sportsvideo.org/2026/12/07/svg-summit-2026-preview-ai-innovation-lab-workshop-places-artificial-intelligence-under-the-microscope-contemplates-next-steps/",
      "date": "2026-12-07",
      "relevant": false
     },
@@ -234,18 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/03/img-launches-digital-trends-report-2027/",
      "date": "2026-12-03",
      "relevant": false
-    },
-    {
-     "title": "Joyce Bente Appointed President and CEO of ARRI Americas",
-     "url": "https://www.sportsvideo.org/2026/12/03/joyce-bente-appointed-president-and-ceo-of-arri-americas/",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "Riedel Names Pino Barile President Americas",
-     "url": "https://www.sportsvideo.org/2026/12/03/riedel-names-pino-barile-president-americas/",
-     "date": "2026-12-03",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -263,6 +263,18 @@
    "error": null,
    "newest_item_date": "2026-12-07",
    "items": [
+    {
+     "title": "OWC Ships ThunderBay Dual Storage and Docking System",
+     "url": "https://www.tvtechnology.com/infrastructure/storage/owc-ships-thunderbay-dual-storage-and-docking-system",
+     "date": "2026-12-07",
+     "relevant": false
+    },
+    {
+     "title": "QuickLink Introduces StudioPro Rooms",
+     "url": "https://www.tvtechnology.com/production/remote-production/quicklink-introduces-studiopro-rooms",
+     "date": "2026-12-07",
+     "relevant": false
+    },
     {
      "title": "Nielsen Restructures, Creates 4 Focused Business Units",
      "url": "https://www.tvtechnology.com/business/people/nielsen-restructures-creates-4-focused-business-units",
@@ -490,18 +502,6 @@
      "url": "https://www.tvtechnology.com/regulatory-legal/online-petition-calls-for-congress-to-limit-fcc-authority-in-disney-abc-license-reviews",
      "date": "2026-11-30",
      "relevant": false
-    },
-    {
-     "title": "Nielsen Closes Deal to Buy DoubleVerify",
-     "url": "https://www.tvtechnology.com/business/mergers-acquisitions/nielsen-closes-deal-to-buy-doubleverify",
-     "date": "2026-11-30",
-     "relevant": false
-    },
-    {
-     "title": "New Viz Engine 5.6 Integrates Gaussian Splatting",
-     "url": "https://www.tvtechnology.com/production/virtual-production/new-viz-engine-5-6-integrates-gaussian-splatting",
-     "date": "2026-11-30",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -513,8 +513,20 @@
    "newest_item_date": "2026-12-07",
    "items": [
     {
+     "title": "Dow Drops 340, Nasdaq Sinks 361, S&P 500 Falls 75",
+     "url": "https://tvnewscheck.com/business/article/dow-drops-340-nasdaq-sinks-361-sp-500-falls-75/",
+     "date": "2026-12-07",
+     "relevant": false
+    },
+    {
+     "title": "From Newscast-Centric To Story-Centric News Production",
+     "url": "https://tvnewscheck.com/tech/article/from-newscast-centric-to-story-centric-news-production/",
+     "date": "2026-12-07",
+     "relevant": false
+    },
+    {
      "title": "Troy Aikman’s ESPN Exit Threatens Cowboys’ Grip On Top NFL TV Jobs",
-     "url": "https://tvnewscheck.com/uncategorized/article/troy-aikmans-espn-exit-threatens-cowboys-grip-on-top-nfl-tv-jobs/",
+     "url": "https://tvnewscheck.com/journalism/article/troy-aikmans-espn-exit-threatens-cowboys-grip-on-top-nfl-tv-jobs/",
      "date": "2026-12-07",
      "relevant": false
     },
@@ -738,18 +750,6 @@
      "title": "Lori Flowers To Lead Mentoring and Inspiring Women In Radio As New Board President",
      "url": "https://tvnewscheck.com/people/article/lori-flowers-to-lead-mentoring-and-inspiring-women-in-radio-as-new-board-president/",
      "date": "2026-12-07",
-     "relevant": false
-    },
-    {
-     "title": "Paul Milliken Puts Pep In Morning TV’s Step On WAGA’s ‘Good Day Atlanta’",
-     "url": "https://www.ajc.com/arts-entertainment/2026/12/paul-milliken-tv-good-day-atlanta/",
-     "date": "2026-12-06",
-     "relevant": false
-    },
-    {
-     "title": "CBS Local Stations Lose Veteran Anchors & Reporters As Skydance Buyouts Take Effect",
-     "url": "https://tvnewscheck.com/journalism/article/cbs-local-stations-lose-veteran-anchors-reporters-as-skydance-buyouts-take-effect/",
-     "date": "2026-12-06",
      "relevant": false
     }
    ],
@@ -1266,6 +1266,12 @@
      "relevant": true
     },
     {
+     "title": "Review: Rolling Weeks Proton Calendar extension achieves the impossible  (almost)",
+     "url": "https://www.provideocoalition.com/review-rolling-weeks-proton-calendar-extension-achieves-the-impossible-almost/",
+     "date": "2026-12-07",
+     "relevant": false
+    },
+    {
      "title": "Canopy – a new drive cataloging software from Hedge",
      "url": "https://www.provideocoalition.com/canopy-a-new-drive-cataloging-software-from-hedge/",
      "date": "2026-12-07",
@@ -1311,12 +1317,6 @@
      "title": "SEQ00 Adds After Effects Panel to Free Production-Tracking Platform",
      "url": "https://www.provideocoalition.com/seq00-after-effects-panel/",
      "date": "2026-12-06",
-     "relevant": false
-    },
-    {
-     "title": "Specio: using AI to organize your library of photos",
-     "url": "https://www.provideocoalition.com/specio-using-ai-to-organize-your-library-of-photos/",
-     "date": "2026-12-05",
      "relevant": false
     }
    ],
