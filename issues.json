@@ -1,6 +1,155 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-08",
+      "headline": "Quiet day: LDI closes today",
+      "topline": "Quiet day: no dated screen-processing, switching or IP releases surfaced in the last 48 hours; LDI 2026 wraps today and OWC's ThunderBay Dual is the one new storage item.",
+      "items": [
+        {
+          "beat": "replay",
+          "brief": "OWC announced a two-bay Thunderbolt 5 RAID storage and docking unit on Dec 3.",
+          "category": "Storage",
+          "id": "owc-thunderbay-dual-dec2026",
+          "sources": [
+            {
+              "label": "OWC News",
+              "url": "https://www.owc.com/news"
+            },
+            {
+              "label": "TV Technology",
+              "url": "https://www.tvtechnology.com/infrastructure/storage/owc-ships-thunderbay-dual-storage-and-docking-system"
+            }
+          ],
+          "status": "announced",
+          "status_label": "Announced Dec 3",
+          "tags": [
+            "OWC",
+            "owcnews",
+            "storage"
+          ],
+          "title": "OWC ThunderBay Dual two-bay Thunderbolt 5 RAID and dock",
+          "vendor": "OWC",
+          "watch": "Confirm price, drive options and shipping date on the OWC product page.",
+          "what": "OWC's news page lists the Dec 3, 2026 release 'OWC ThunderBay Dual – Two-Bay Thunderbolt 5 RAID Storage and Docking Solution'. TV Technology's Dec 7 headline says it 'ships'. Neither page could be opened this run, so specs, capacities and price are not stated here.",
+          "why": "A small RAID-plus-dock box is relevant to edit, replay and ingest stations that already run Thunderbolt 5; check OWC's product page for specs before planning around it."
+        },
+        {
+          "beat": "field",
+          "brief": "LDI's own page gives the show week as Dec 2-8, 2026; today is the last day.",
+          "category": "Show news",
+          "id": "ldi-2026-closes-dec8",
+          "sources": [
+            {
+              "label": "LDI",
+              "url": "https://www.ldishow.com"
+            }
+          ],
+          "status": "field",
+          "status_label": "Last day",
+          "tags": [
+            "show-news"
+          ],
+          "title": "LDI 2026 closes today",
+          "vendor": "LDI",
+          "watch": "ISE 2027 (Feb 2-5, Barcelona) is the next show on the list.",
+          "what": "LDI 2026 runs Dec 2-8, 2026 per ldishow.com. The page gives only the overall week.",
+          "why": "Expect LED, lighting-control and video-integration announcements from the show to reach trade press over the next few days."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2026-12-02",
+          "end": "2026-12-08",
+          "name": "LDI 2026",
+          "note": "Final day of LDI's Dec 2-8 week per ldishow.com; drops off tomorrow.",
+          "place": "Las Vegas"
+        },
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Date carried from the previous entry; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, no certification.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "Level 3 session, $2,400 per the previous check; re-confirm on the session page.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "name": "ISE 2027",
+          "note": "Dates from iseurope.org.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-02-11",
+          "end": "2027-02-13",
+          "kind": "class",
+          "name": "Class: Pixera Operator Training",
+          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19-21.",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixera/"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "weekly",
       "date": "2026-12-07",
@@ -1664,7 +1813,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
@@ -1752,7 +1901,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
@@ -1840,7 +1989,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
@@ -1928,7 +2077,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
@@ -2105,7 +2254,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
@@ -3124,7 +3273,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve OneCurveLock: 20° concave to 20° convex",
@@ -4041,7 +4190,7 @@
           "sources": [
             {
               "label": "Lighting&Sound America",
-              "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
+              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
             }
           ],
           "spec": "Graphite Curve OneCurveLock: 20° concave to 20° convex",
@@ -4648,156 +4797,6 @@
           "name": "Dakar 2026 Youth Olympic Games",
           "note": "OBS test bed for cloud, virtualised and AI workflows; Alibaba private cloud.",
           "place": "Dakar, Senegal"
-        },
-        {
-          "date": "2026-11-10",
-          "end": "2026-11-10",
-          "name": "Champions Classic (ESPN)",
-          "note": "First marquee ESPN college hoops game. Watch for the AWS cloud super-slo-mo trial.",
-          "place": "United Center, Chicago"
-        },
-        {
-          "date": "2026-11-12",
-          "end": "2026-11-12",
-          "name": "SVG Europe Sports Audio Summit",
-          "note": "SSL and Cloudbass present the Thruxton AMPP + virtual Tempest edge-production PoC.",
-          "place": "Kings Place, London"
-        },
-        {
-          "date": "2026-11-13",
-          "end": "2026-11-13",
-          "name": "The CW ACC opener",
-          "note": "Raycom RHD1/RHD3 and school control-room REMI begin.",
-          "place": "Duke vs. SIU-Edwardsville"
-        },
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "New European-primetime weekly window; watch for production model details.",
-          "place": "Europe"
-        },
-        {
-          "date": "2026-12-06",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "Analog Way booth 4430; Yes Tech booth 2622. Last LED/processing show of the year.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-17",
-          "end": "2026-12-17",
-          "name": "Canon Cinema EOS firmware (Japan)",
-          "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
-          "place": "Japan"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-08",
-      "headline": "Quiet day",
-      "topline": "Quiet weekend with no new product or firmware releases in screen processing, switching or replay. The useful reads are Limitless Broadcast's fully remote Henley build on private 5G and a manual Sage ENDEC security update for U.S. stations.",
-      "items": [
-        {
-          "beat": "field",
-          "brief": "400+ races over six days produced from Woking; onboard cameras carried over private 5G.",
-          "id": "limitless-henley-remote-private-5g",
-          "sources": [
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/henley-royal-regatta-goes-fully-remote-with-limitless-broadcast/"
-            }
-          ],
-          "spec": "Private 5G (Neutral Wireless); remote PTZs racked from Weymouth; AI super slo-mo on every camera",
-          "status": "field",
-          "status_label": "Deployment",
-          "title": "Henley Royal Regatta goes fully remote",
-          "vendor": "Limitless Broadcast, Neutral Wireless, Cross Shore",
-          "watch": "The article doesn't name the switcher, replay or encoding. Look for a vendor case study with the transport details.",
-          "what": "For the first year of a five-year deal running to 2030, Limitless produced Henley fully remote. One on-site vehicle handled the camera feeds and sent them to base, and the live racing coverage was produced from Limitless's facility in Woking. The site has no internet, so Neutral Wireless installed a private 5G network to carry onboard camera feeds from the umpires' launches and boats, plus a new live timing system.",
-          "why": "It's a template for a long linear site with no connectivity: private 5G covers the RF and backhaul, a single vehicle aggregates the feeds, and the PTZs are racked from a third location. AI slo-mo on every camera replaces dedicated high-frame-rate channels."
-        },
-        {
-          "beat": "field",
-          "brief": "Mandatory, free security update removes weak eMudhra root certificates; must be installed by hand.",
-          "id": "sage-endec-3644-rev96-2",
-          "sources": [
-            {
-              "label": "TV Technology",
-              "url": "https://www.tvtechnology.com/regulatory-legal/fcc/sage-issues-mandatory-security-update-for-endecs"
-            }
-          ],
-          "spec": "Model 3644, U.S. units on Rev96 or Rev96-1",
-          "status": "ship",
-          "status_label": "Firmware 96-2",
-          "title": "Digital ENDEC 3644 firmware Rev 96-2",
-          "vendor": "Sage Alerting Systems",
-          "watch": "Sage gave no deadline. Confirm that every 3644 in your plant reports Rev 96-2.",
-          "what": "Sage released Rev 96-2 for the U.S. Digital ENDEC 3644. It removes several eMudhra root certificates whose weak private keys could, in the right circumstances, be used to spoof the domains of the TLS-secured alert audio servers. It also fixes SMTP attachment problems with some mail servers and allows '&' and '+' in web GUI passwords. The ENDEC does not update itself.",
-          "why": "FCC rules require prompt installation of EAS security updates. Any station or facility you support that runs a 3644 needs someone to install this by hand."
-        },
-        {
-          "beat": "field",
-          "brief": "New 12-nation rugby tournament opened Nov 6, hosted by several broadcasters; finals weekend at Twickenham.",
-          "id": "nations-championship-2026-host-model",
-          "sources": [
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/nations-championship-2026-all-roads-lead-to-london-for-new-super-bowl-of-rugby/"
-            }
-          ],
-          "status": "field",
-          "status_label": "Running now",
-          "title": "Nations Championship 2026: decentralised host production",
-          "vendor": "ITV Sport, TF1, Six Nations Rugby",
-          "watch": "The article gives no camera counts, OB units or REMI details yet. Expect a Finals Weekend production feature from SVG Europe.",
-          "what": "The Northern Series opened Nov 6 with Ireland v Argentina in Dublin, followed by four matches on Nov 7. Hosting is split: ITV Sport for England, Scotland and Wales home matches, TF1 for France, and Six Nations Rugby for Ireland and Italy. ITV Sport anchors Finals Weekend at Twickenham at the end of November, where more than 250,000 fans are expected.",
-          "why": "With three host producers, world feeds have to match across companies. Consistent graphics, formats and delivery to Southern Hemisphere rights holders are the integration risks to watch."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-10-31",
-          "end": "2026-11-13",
-          "name": "Dakar 2026 Youth Olympic Games",
-          "note": "OBS test bed for cloud, virtualised and AI workflows; Alibaba private cloud.",
-          "place": "Dakar, Senegal"
-        },
-        {
-          "date": "2026-11-06",
-          "end": "2026-11-08",
-          "name": "PBR Teams Championship",
-          "note": "Season finale for PBR's two-truck, 30-plus-camera Team Series production.",
-          "place": "T-Mobile Arena, Las Vegas"
-        },
-        {
-          "date": "2026-11-08",
-          "end": "2026-11-08",
-          "name": "The CW: Tahoe Tipoff Classic",
-          "note": "First game of The CW's 130-game season; Pac-12 Enterprises with Dome Productions.",
-          "place": "Tahoe Blue Event Center, Stateline NV"
         },
         {
           "date": "2026-11-10",
