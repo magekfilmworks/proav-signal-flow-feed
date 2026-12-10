@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:39:00Z",
+ "generated_at": "2026-12-10T00:11:27Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -270,6 +270,12 @@
      "relevant": true
     },
     {
+     "title": "Conservative Advocates Urge FCC to Clear Way for 3.0 Transition",
+     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/conservative-advocates-urge-fcc-to-clear-way-for-3-0-transition",
+     "date": "2026-12-09",
+     "relevant": false
+    },
+    {
      "title": "Cox Media Group Names Tom Cox President and CEO",
      "url": "https://www.tvtechnology.com/business/people/cox-media-group-names-tom-cox-president-and-ceo",
      "date": "2026-12-09",
@@ -496,12 +502,6 @@
      "url": "https://www.tvtechnology.com/business/people/c-span-adds-five-new-board-members",
      "date": "2026-12-03",
      "relevant": false
-    },
-    {
-     "title": "ATSC Elects Three New Board Members for 2027",
-     "url": "https://www.tvtechnology.com/business/people/atsc-elects-three-new-board-members-for-2027",
-     "date": "2026-12-03",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -517,6 +517,24 @@
      "url": "https://tvnewscheck.com/tech/article/telos-alliance-audioshake-add-ai-source-separation-to-mxl/",
      "date": "2026-12-09",
      "relevant": true
+    },
+    {
+     "title": "Conservative Groups Urge FCC To Speed ATSC 3.0 Shift",
+     "url": "https://tvnewscheck.com/regulation/article/conservative-groups-urge-fcc-to-speed-atsc-3-0-shift/",
+     "date": "2026-12-09",
+     "relevant": false
+    },
+    {
+     "title": "Sinclair, NHTSA Plan Holiday Impaired Driving Event Before Army-Navy Game",
+     "url": "https://tvnewscheck.com/promotion/article/sinclair-nhtsa-plan-holiday-impaired-driving-event-before-army-navy-game/",
+     "date": "2026-12-09",
+     "relevant": false
+    },
+    {
+     "title": "Telemundo Enterprises Chairman Luis Fernández To Retire By Summer 2027",
+     "url": "https://tvnewscheck.com/business/article/telemundo-enterprises-chairman-luis-fernandez-to-retire-by-summer-2027/",
+     "date": "2026-12-09",
+     "relevant": false
     },
     {
      "title": "Dow Dips 4, Nasdaq Gains 37, S&P 500 Adds 1",
@@ -731,24 +749,6 @@
     {
      "title": "McClatchy Threatens Idaho & Washington Reporters With Disciplinary Action If They Don’t Use AI",
      "url": "https://tvnewscheck.com/ai/article/mcclatchy-threatens-idaho-washington-reporters-with-disciplinary-action-if-they-dont-use-ai/",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial Goes To Jury; Faces Life Behind Bars If Found Guilty",
-     "url": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "Streaming Users Are Really Settling Into Their Subscription Choices",
-     "url": "https://tvnewscheck.com/digital/article/streaming-users-are-really-settling-into-their-subscription-choices/",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "Golden Globes Legal Battle Escalates The Day After Nominations",
-     "url": "https://tvnewscheck.com/business/article/golden-globes-legal-battle-escalates-the-day-after-nominations/",
      "date": "2026-12-09",
      "relevant": false
     }
