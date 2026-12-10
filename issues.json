@@ -1,6 +1,121 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "issues": [
+  {
+   "kind": "daily",
+   "date": "2026-12-10",
+   "headline": "Quiet day: next up is training",
+   "topline": "Nothing new and verifiable from Panasonic, SMPTE, AWS, Blackmagic or the screen-processing vendors in the last 48 hours; the next dated event on the list is a remote PixelHue class on Jan 11.",
+   "items": [
+    {
+     "beat": "field",
+     "brief": "Next remote beginner PixelHue session, 1-5 pm ET, with certification.",
+     "category": "Training",
+     "id": "pixelhue-remote-training-jan11-2027",
+     "sources": [
+      {
+       "label": "Evolve Academy",
+       "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+      }
+     ],
+     "status": "later",
+     "status_label": "Jan 11, 2027",
+     "tags": [
+      "training",
+      "pixelhue"
+     ],
+     "title": "PixelHue Remote Training, Jan 11",
+     "vendor": "PixelHue / Evolve Academy",
+     "watch": "Re-check the course page for new dates and the Level 2 Advanced session.",
+     "what": "Evolve Academy lists a 4-hour remote PixelHue beginner course with certification at $300; the date is carried from the earlier check and the year is inferred.",
+     "why": "A low-cost way to get a crew certified on PixelHue presentation switchers before spring shows."
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-11",
+     "end": "2027-01-11",
+     "kind": "class",
+     "name": "Class: PixelHue Remote Training",
+     "note": "4-hour beginner course with certification, $300. Date carried from the previous entry; year inferred.",
+     "place": "Remote, 1-5 pm ET · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+    },
+    {
+     "date": "2027-01-13",
+     "end": "2027-01-13",
+     "kind": "class",
+     "name": "Class: Millumin Operator Fundamentals Workshop",
+     "note": "1-day in-person workshop, $500, no certification.",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/millumin/"
+    },
+    {
+     "date": "2027-01-21",
+     "end": "2027-01-22",
+     "kind": "class",
+     "name": "Class: Analog Way LivePremier Level 1",
+     "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+     "place": "Orlando · Evolve Academy",
+     "url": "https://evolveacademy.live/product/live-premier-level-1/"
+    },
+    {
+     "date": "2027-01-25",
+     "end": "2027-01-26",
+     "kind": "class",
+     "name": "Class: Millumin Certified Training in New York (advanced)",
+     "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+     "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+     "url": "https://millumin.com/nyc/"
+    },
+    {
+     "date": "2027-02-01",
+     "end": "2027-02-05",
+     "kind": "class",
+     "name": "Class: Aquilon Certified Operator Training, Level 3",
+     "note": "Level 3 session, $2,400 per the previous check; re-confirm on the session page.",
+     "place": "Buford, GA · Analog Way Academy",
+     "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+    },
+    {
+     "date": "2027-02-02",
+     "end": "2027-02-05",
+     "name": "ISE 2027",
+     "note": "Dates from iseurope.org.",
+     "place": "Fira Barcelona Gran Via, Barcelona"
+    },
+    {
+     "date": "2027-02-11",
+     "end": "2027-02-13",
+     "kind": "class",
+     "name": "Class: Pixera Operator Training",
+     "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19-21.",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixera/"
+    },
+    {
+     "date": "2027-04-04",
+     "end": "2027-04-07",
+     "name": "NAB Show 2027",
+     "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+     "place": "Las Vegas Convention Center, Las Vegas"
+    },
+    {
+     "date": "2027-06-12",
+     "end": "2027-06-18",
+     "name": "InfoComm 2027 (exhibits Jun 16-18)",
+     "note": "Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+     "place": "Orange County Convention Center, Orlando"
+    },
+    {
+     "date": "2027-09-10",
+     "end": "2027-09-13",
+     "name": "IBC2027",
+     "note": "Dates from show.ibc.org; no city or venue stated.",
+     "place": "Venue not yet stated"
+    }
+   ]
+  },
   {
    "kind": "daily",
    "date": "2026-12-09",
@@ -4522,187 +4637,6 @@
      "name": "NHL Global Series Germany",
      "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
      "place": "PSD Bank Dome, Düsseldorf"
-    }
-   ]
-  },
-  {
-   "kind": "daily",
-   "date": "2026-11-10",
-   "headline": "GV outfits Ryan Field; CFP doubles to 24",
-   "topline": "A quiet product day. The biggest planning signal is the College Football Playoff going to 24 teams in 2027-28, which takes on-campus playoff productions from 4 to 16, all with ESPN.",
-   "items": [
-    {
-     "beat": "field",
-     "brief": "23-game bracket from 2027-28; 16 on-campus games; ESPN takes all 12 added games.",
-     "id": "cfp-24-team-expansion-2027",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/09/college-football-playoff-will-expand-to-24-teams-in-2027-espn-secures-rights-to-12-additional-games/"
-      }
-     ],
-     "spec": "8 First Round, 8 Second Round, 4 QF, 2 SF, title game",
-     "status": "later",
-     "status_label": "2027-28 season",
-     "title": "College Football Playoff expands to 24 teams",
-     "vendor": "ESPN / CFP",
-     "watch": "Network assignments and any sublicensing, which decide who has to field the trucks.",
-     "what": "The CFP goes from 12 to 24 teams starting in 2027-28. First and Second Round games are played at the higher seed's stadium, so on-campus games rise from 4 to 16. ESPN holds exclusive worldwide rights to the 12 added games through 2031-32, can sublicense some (TNT Sports already has a sublicense), and at least three games per early round go to ABC.",
-     "why": "Sixteen on-campus playoff shows in two December weekends means a lot of trucks, crews and replay gear booked at the same time, during bowl season and with little notice. Venue and campus control rooms will be under pressure to host or feed those productions."
-    },
-    {
-     "beat": "switching",
-     "brief": "New 35,000-seat stadium runs K-Frame VXPE, Kayenne 3 M/E and five LDX cameras.",
-     "id": "northwestern-ryan-field-k-frame-vxpe",
-     "sources": [
-      {
-       "label": "Grass Valley",
-       "url": "https://www.grassvalley.com/press-release/northwestern-university-ushers-in-a-new-era-of-live-production-at-ryan-field/"
-      }
-     ],
-     "spec": "K-Frame VXPE 40 in / 20 out, 12G UHD, internal MV; Kayenne 3 M/E; 3× LDX 150, 2× LDX 135 (1 wireless); 4× XCU Xpress UXF; 5× Creative Grading + CCS-ONE",
-     "status": "field",
-     "status_label": "In service",
-     "title": "Ryan Field control room: K-Frame VXPE + LDX 100",
-     "vendor": "Grass Valley",
-     "watch": "Whether the second control room goes ahead, and on which transport.",
-     "what": "Grass Valley detailed the Northwestern broadcast control room at the rebuilt Ryan Field, which opened Oct 2, 2026. Consultant was Anthony James Partners. One control room is built and a second is under consideration. The release does not name a router, replay system or ST 2110 transport.",
-     "why": "It's a reference build for a mid-size university venue: a compact K-Frame with UXF base stations that can run IP or 12G SDI, so the room can move to IP later without replacing the camera chain."
-    },
-    {
-     "beat": "led",
-     "brief": "Two Aquilon C+ (main/backup) drive a 12,060×3,015 Unilumin wall in Seoul.",
-     "id": "analog-way-aquilon-cplus-coex-kpop-square",
-     "sources": [
-      {
-       "label": "Analog Way",
-       "url": "https://www.analogway.com/news-center/kinoton-refreshes-seouls-digital-landmark"
-      }
-     ],
-     "spec": "81.4 × 20.1 m, 6.67 mm pitch, 12,000 nits, 15,360 Hz, 2,156 cabinets; Aquilon C+ up to 24× 4K60 in / 20× 4K60 out each",
-     "status": "field",
-     "status_label": "Installed",
-     "title": "COEX K-POP Square 12K LED on Aquilon C+",
-     "vendor": "Analog Way / Unilumin / Kinoton",
-     "watch": "Analog Way at LDI (Dec 6–8, booth 4430): whether new processing or CorePlay updates follow.",
-     "what": "Kinoton replaced the 10 mm display at COEX K-POP Square for CJ CGV with a Unilumin Usurface III 6 Pro wall of about 1,616 m², processed by two Aquilon C+ units in a main/backup pair. The team preconfigured it with the Web RCS Emulator and had about three weeks to deliver.",
-     "why": "It shows a single Aquilon C+ driving a 12K-wide canvas with a full hot spare, and offline configuration in the emulator cutting the on-site time."
-    },
-    {
-     "beat": "cloud",
-     "brief": "New detail: 507 hours of 1080p SDR, 64 camera systems, a third of staff working from Madrid.",
-     "id": "obs-dakar-2026-production-numbers",
-     "sources": [
-      {
-       "label": "SVG Europe",
-       "url": "https://www.svgeurope.org/blog/headlines/dakar-2026-olympic-broadcasting-services-tests-new-workflows-and-technologies-for-the-youth-olympic-games-production/"
-      }
-     ],
-     "spec": "22 of 25 sports live; ~100 mics; 539 host staff (≈67% Dakar / 33% Madrid); AI highlights for 16 sports",
-     "status": "field",
-     "status_label": "Ends Nov 13",
-     "title": "Dakar 2026: OBS production by the numbers",
-     "vendor": "Olympic Broadcasting Services",
-     "watch": "OBS post-Games findings on virtual audio and AI highlights.",
-     "what": "New since our Nov 6 OBS item: SVG Europe's detail shows a tiered model (multi-camera OB, 3-camera basic, single-camera, highlights-only) with remote directing, highlights, logging and commentary in Madrid. OBS is also testing virtual audio consoles and AI-assisted commentary/IS balancing, and running a proof of concept for a continuous Olympic channel. No vendors are named.",
-     "why": "It's a working staffing ratio and tiering model for distributed multi-venue events, at youth-Games scale and ahead of LA28."
-    },
-    {
-     "beat": "field",
-     "brief": "Permanent MR camera system feeds both the in-venue control room and the RESN truck.",
-     "id": "cavaliers-tfg-virtual-camera-rocket-arena",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/09/cleveland-cavaliers-boost-in-venue-energy-with-the-famous-groups-virtual-camera-tech/"
-      }
-     ],
-     "status": "field",
-     "status_label": "In season",
-     "title": "Rocket Arena mixed-reality Virtual Camera",
-     "vendor": "The Famous Group",
-     "watch": "Whether the effects are used beyond pregame segments; next home game Nov 14.",
-     "what": "The Cavaliers installed TFG's Virtual Camera system permanently in Rocket Arena. It debuted Oct 24. Back-of-house servers in the central cabling room render MR effects anchored to the centerhung, and the output goes to the in-venue control room and the broadcast truck at the same time. Camera models and render engine are not disclosed.",
-     "why": "One MR output shared by the arena show and the regional broadcast (Rock Entertainment Sports Network) is a pattern worth copying for venue-plus-RSN builds."
-    }
-   ],
-   "watch": [
-    {
-     "date": "2026-10-31",
-     "end": "2026-11-13",
-     "name": "Dakar 2026 Youth Olympic Games",
-     "note": "OBS test bed for cloud, virtualised and AI workflows; Alibaba private cloud.",
-     "place": "Dakar, Senegal"
-    },
-    {
-     "date": "2026-11-10",
-     "end": "2026-11-10",
-     "name": "Champions Classic (ESPN)",
-     "note": "First marquee ESPN college hoops game. Watch for the AWS cloud super-slo-mo trial.",
-     "place": "United Center, Chicago"
-    },
-    {
-     "date": "2026-11-12",
-     "end": "2026-11-12",
-     "name": "SVG Europe Sports Audio Summit",
-     "note": "SSL and Cloudbass present the Thruxton AMPP + virtual Tempest edge-production PoC.",
-     "place": "Kings Place, London"
-    },
-    {
-     "date": "2026-11-13",
-     "end": "2026-11-13",
-     "name": "The CW ACC opener",
-     "note": "Raycom RHD1/RHD3 and school control-room REMI begin.",
-     "place": "Duke vs. SIU-Edwardsville"
-    },
-    {
-     "date": "2026-11-16",
-     "end": "2026-11-19",
-     "name": "SMPTE Media Technology Summit",
-     "note": "David Ross keynote. Expect ST 2110, MXL and cloud production papers.",
-     "place": "Pasadena"
-    },
-    {
-     "date": "2026-11-17",
-     "end": "2026-11-17",
-     "name": "EVS Q3 trading update",
-     "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-     "place": "Online"
-    },
-    {
-     "date": "2026-11-17",
-     "end": "2026-11-28",
-     "name": "Players Era Championships (ESPN)",
-     "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8.",
-     "place": "Las Vegas"
-    },
-    {
-     "date": "2026-11-30",
-     "end": "2026-11-30",
-     "name": "NHL Monday Night Hockey (Europe) launch",
-     "note": "New European-primetime weekly window; watch for production model details.",
-     "place": "Europe"
-    },
-    {
-     "date": "2026-12-06",
-     "end": "2026-12-08",
-     "name": "LDI 2026",
-     "note": "Analog Way booth 4430; Yes Tech booth 2622. Last LED/processing show of the year.",
-     "place": "Las Vegas"
-    },
-    {
-     "date": "2026-12-17",
-     "end": "2026-12-17",
-     "name": "Canon Cinema EOS firmware (Japan)",
-     "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
-     "place": "Japan"
-    },
-    {
-     "date": "2026-12-18",
-     "end": "2026-12-19",
-     "name": "CFP First Round (last 12-team year)",
-     "note": "Four on-campus playoff builds; from 2027-28 the bracket doubles and on-campus games jump to 16.",
-     "place": "On campus"
     }
    ]
   }
