@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "vendors": [
     {
       "key": "adobe",
@@ -204,6 +204,59 @@
       "owner_note": "Owner rules (OWC): pull only owc.com pages, dated, never trade coverage. Sources: blog archive, owc.com/news (press releases) and the Storage category. Tags on items: \"owcnews\" for posts from owc.com/news (pull the newest 3 each run); \"owcstorage\" for posts from the Storage category (owc.com/blog/categories/storage); \"OWC\" for posts about a specific named OWC product. An item may carry several tags. OWC blog posts about other companies' gear (cameras, apps) are not pulled. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about.",
       "items": [
         {
+          "id": "owc-usb4-portable-dock",
+          "beat": "field",
+          "category": "Connectivity",
+          "title": "OWC USB4 Portable Dock",
+          "vendor": "OWC",
+          "date": "2026-12-08",
+          "when": "Dec 8, 2026",
+          "brief": "Portable USB4 dock with dual HDMI 2.1 outputs and 75W pass-through charging, $109.99.",
+          "status_label": "Shipping now",
+          "spec": "2 x HDMI 2.1 (two monitors to 4K 120Hz); 2 x USB-C and 2 x USB-A at 10Gb/s; 2.5GbE; 75W pass-through",
+          "tags": [
+            "OWC",
+            "owcnews",
+            "connectivity"
+          ],
+          "what": "OWC's release lists four 10Gb/s USB ports, 2.5Gb Ethernet, an integrated USB4 cable and two HDMI 2.1 ports for two displays at up to 4K at 120Hz. It passes 75W to the laptop from a USB-C charger (not included), with up to 25W shared across other devices.",
+          "why": "A travel dock for laptop-based show-site or ingest work; the release does not state dimensions or weight.",
+          "watch": "Price $109.99; generally available through owc.com.",
+          "sources": [
+            {
+              "label": "OWC News",
+              "url": "https://www.owc.com/news/other-world-computing-owc-launches-owc-usb4-portable-dock"
+            }
+          ]
+        },
+        {
+          "id": "owc-thunderbay-dual",
+          "beat": "replay",
+          "category": "Storage",
+          "title": "OWC ThunderBay Dual: two-bay Thunderbolt 5 RAID and dock",
+          "vendor": "OWC",
+          "date": "2026-12-03",
+          "when": "Dec 3, 2026",
+          "brief": "Two-bay Thunderbolt 5 hardware RAID with a built-in dock, up to 64TB, from $349.99.",
+          "status_label": "Shipping now",
+          "spec": "2 x 3.5in SATA bays up to 64TB; U.2 NVMe up to 7049MB/s with SoftRAID; 2.5GbE, HDMI 2.1, USB-A",
+          "tags": [
+            "OWC",
+            "owcnews",
+            "owcstorage",
+            "storage"
+          ],
+          "what": "OWC's release describes a two-bay Thunderbolt 5 unit with hardware RAID (RAID 1 named) and a rear-panel switch between protection and performance modes. One Thunderbolt 5 connection carries storage, 2.5Gb Ethernet, HDMI 2.1 and USB-A, with daisy-chaining supported.",
+          "why": "A mirrored volume and dock in one box suits an edit or ingest station that wants a single cable.",
+          "watch": "Starting price $349.99 (0TB), $799.99 and up for configurations to 64TB; generally available through owc.com.",
+          "sources": [
+            {
+              "label": "OWC News",
+              "url": "https://www.owc.com/news/other-world-computing-announces-owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-and-docking-solution"
+            }
+          ]
+        },
+        {
           "id": "owc-nas-vs-raid",
           "beat": "replay",
           "title": "NAS vs. RAID: which does your studio need?",
@@ -306,57 +359,6 @@
             }
           ],
           "category": "Storage"
-        },
-        {
-          "id": "owc-express-1m2-80g",
-          "beat": "replay",
-          "title": "Express 1M2 vs. Express 1M2 80G",
-          "vendor": "OWC",
-          "date": "2026-11-02",
-          "when": "Nov 2, 2026",
-          "brief": "OWC compares its 40Gb/s and 80Gb/s USB4 M.2 enclosures.",
-          "spec": "1M2: USB4 40Gb/s, up to 3,863MB/s. 1M2 80G: USB4 80Gb/s, over 6,000MB/s",
-          "status_label": "Explainer",
-          "tags": [
-            "OWC",
-            "owcstorage",
-            "storage"
-          ],
-          "what": "The Express 1M2 takes M.2 2230, 2242 and 2280 blades; the 1M2 80G takes 2242 and 2280 and is built to PCIe Gen4 spec, so a Gen5 blade tops out around 6-7GB/s in it.",
-          "why": "Helps decide whether a faster enclosure is worth it for offload and editing drives.",
-          "watch": "Price and availability are not stated in the post.",
-          "sources": [
-            {
-              "label": "OWC Blog",
-              "url": "https://www.owc.com/blog/owc-express-1m2-vs-express-1m2-80g-when-to-step-up-to-80gb-s"
-            }
-          ],
-          "category": "Storage"
-        },
-        {
-          "id": "owc-profusion-expo-2026",
-          "beat": "field",
-          "title": "OWC at ProFusion Expo 2026",
-          "vendor": "OWC",
-          "date": "2026-11-02",
-          "when": "Nov 2, 2026",
-          "brief": "OWC shows cards, readers, docks and storage at ProFusion Expo, Toronto, Nov 11-12.",
-          "status_label": "Show news",
-          "tags": [
-            "owcnews",
-            "show-news",
-            "storage"
-          ],
-          "what": "OWC exhibits at ProFusion Expo 2026, Nov 11-12, Metro Toronto Convention Centre, Booth 2522, Hall B, including Atlas CFexpress and SD cards and readers, TB5 and USB4 hubs and docks, Envoy portable SSDs, Express 1M2 and 4M2, ThunderBlade X8, ThunderBay 4 and 8, Jellyfish Nomad, SoftRAID 9 Premium and Strada.",
-          "why": "A snapshot of OWC's full production-storage lineup.",
-          "watch": "Price and availability are not stated.",
-          "sources": [
-            {
-              "label": "OWC News",
-              "url": "https://www.owc.com/news/other-world-computing-owc-to-showcase-lineup-of-memory-cards-readers-storage-and-connectivity-solutions-at-profusion-expo-2026"
-            }
-          ],
-          "category": "Show news"
         }
       ]
     },
@@ -1110,7 +1112,8 @@
       "show-news": "trade-show announcements and booth news",
       "training": "classes and certification",
       "sale": "pricing offers and promotions",
-      "high-res-switching": "High resolution switchers: Aquilon, LivePremier, ENCORE3 / E2 / Event Master, PixelHue P-series. Combine with \"training\" for classes."
+      "high-res-switching": "High resolution switchers: Aquilon, LivePremier, ENCORE3 / E2 / Event Master, PixelHue P-series. Combine with \"training\" for classes.",
+      "connectivity": "NEW: docks, hubs, cables and I/O expansion"
     },
     "category_labels": {
       "playback": "Playback",
@@ -1139,7 +1142,8 @@
       "high-res-switching": "High Resolution Switching",
       "broadcast-switching": "Broadcast Switcher",
       "capture-playback": "Capture / Playback",
-      "class": "Class"
+      "class": "Class",
+      "connectivity": "Connectivity"
     },
     "category_colors": {
       "Playback": "#38BDF8",
