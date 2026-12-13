@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T01:16:36Z",
+ "generated_at": "2026-12-13T22:11:39Z",
  "sources": {
   "panasonic_whatsnew": {
    "url": "https://pro-av.panasonic.net/en/whatsnew/",
@@ -676,8 +676,8 @@
   },
   "trade:tvnewscheck.com": {
    "fetched": true,
-   "newest_date_seen": "2026-12-11",
-   "reading": "feed ok; newest item 2026-12-11"
+   "newest_date_seen": "2026-12-13",
+   "reading": "feed ok; newest item 2026-12-13"
   },
   "trade:newscaststudio.com": {
    "fetched": false,
@@ -691,8 +691,8 @@
   },
   "trade:avnetwork.com": {
    "fetched": true,
-   "newest_date_seen": "2026-12-12",
-   "reading": "feed ok; newest item 2026-12-12"
+   "newest_date_seen": "2026-12-13",
+   "reading": "feed ok; newest item 2026-12-13"
   },
   "trade:avnation.tv": {
    "fetched": false,

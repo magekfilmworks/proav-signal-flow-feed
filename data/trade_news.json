@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T01:16:36Z",
+ "generated_at": "2026-12-13T22:11:39Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -510,8 +510,14 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-11",
+   "newest_item_date": "2026-12-13",
    "items": [
+    {
+     "title": "Lee Majors, Star Of ‘The Six Million Dollar Man’ & ‘The Fall Guy,’ Dies",
+     "url": "https://tvnewscheck.com/people/article/lee-majors-star-of-the-six-million-dollar-man-the-fall-guy-dies/",
+     "date": "2026-12-13",
+     "relevant": false
+    },
     {
      "title": "NOS Centers New Studio On Motorized LED Column That Moves Between Programs",
      "url": "https://www.newscaststudio.com/2026/12/10/nos-centers-new-studio-on-a-motorized-led-column-that-moves-between-programs/",
@@ -745,12 +751,6 @@
      "url": "https://tvnewscheck.com/business/article/nbc-sports-parent-sale-chatter-persists-despite-comcasts-denials/",
      "date": "2026-12-10",
      "relevant": false
-    },
-    {
-     "title": "James Cameron & Lightstorm Land Film & TV Pact At Skydance",
-     "url": "https://tvnewscheck.com/programming/article/james-cameron-lightstorm-land-film-tv-pact-at-skydance/",
-     "date": "2026-12-10",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -773,8 +773,14 @@
    "ok": true,
    "feed_url": "https://www.avnetwork.com/rss",
    "error": null,
-   "newest_item_date": "2026-12-12",
+   "newest_item_date": "2026-12-13",
    "items": [
+    {
+     "title": "On Audio: LynTec",
+     "url": "https://www.avnetwork.com/news/on-audio-lyntec",
+     "date": "2026-12-13",
+     "relevant": false
+    },
     {
      "title": "On Audio: Ampetronic | Listen Technologies",
      "url": "https://www.avnetwork.com/news/on-audio-ampetronic-listen-technologies",
@@ -1006,12 +1012,6 @@
     {
      "title": "Shure’s Vision for AI-Enabled Collaboration: It Starts with the Audio",
      "url": "https://www.avnetwork.com/news/shures-vision-for-ai-enabled-collaboration-it-starts-with-the-audio",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "SCN Stocking Stuffers: Aurora Multimedia DTU-8",
-     "url": "https://www.avnetwork.com/products/scn-stocking-stuffers-aurora-multimedia-dtu-8",
      "date": "2026-12-03",
      "relevant": false
     }
