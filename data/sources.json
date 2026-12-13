@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:41:52Z",
+ "generated_at": "2026-12-13T01:16:36Z",
  "sources": {
   "panasonic_whatsnew": {
    "url": "https://pro-av.panasonic.net/en/whatsnew/",
@@ -383,6 +383,12 @@
   }
  },
  "blackmagic_release_probes": {
+  "20261213-01": {
+   "url": "https://www.blackmagicdesign.com/media/release/20261213-01",
+   "http_status": 404,
+   "error": "HTTP 404",
+   "text": ""
+  },
   "20261212-01": {
    "url": "https://www.blackmagicdesign.com/media/release/20261212-01",
    "http_status": 404,
@@ -403,18 +409,6 @@
   },
   "20261210-02": {
    "url": "https://www.blackmagicdesign.com/media/release/20261210-02",
-   "http_status": 404,
-   "error": "HTTP 404",
-   "text": ""
-  },
-  "20261209-01": {
-   "url": "https://www.blackmagicdesign.com/media/release/20261209-01",
-   "http_status": 200,
-   "error": null,
-   "text": "Media | Blackmagic Design\nProducts\nResellers\nSupport\nDeveloper\nCompany\nMedia\nSplice\nForum\nMedia\nLog In\nLatest News\nNews Archive\nPress Images\nArgentina\nAustralia\nAustria\nBrazil\nCanada\nChina\nDenmark\nFinland\nFrance\nGermany\nHong Kong SAR, China\nIndia\nItaly\nJapan\nKorea\nMexico\nMalaysia\nNetherlands\nNew Zealand\nNorway\nPoland\nPortugal\nSingapore\nSouth Africa\nSpain\nSweden\nChinese Taipei\nTurkey\nUAE\nUkraine\nUnited Kingdom\nUnited States\nArgentina\nAustralia\nAustria\nBrazil\nCanada\nChina\nDenmark\nFinland\nFrance\nGermany\nHong Kong SAR, China\nIndia\nItaly\nJapan\nKorea\nMexico\nMalaysia\nNetherlands\nNew Zealand\nNorway\nPoland\nPortugal\nSingapore\nSouth Africa\nSpain\nSweden\nChinese Taipei\nTurkey\nUAE\nUkraine\nUnited Kingdom\nU"
-  },
-  "20261209-02": {
-   "url": "https://www.blackmagicdesign.com/media/release/20261209-02",
    "http_status": 404,
    "error": "HTTP 404",
    "text": ""
@@ -701,9 +695,9 @@
    "reading": "feed ok; newest item 2026-12-12"
   },
   "trade:avnation.tv": {
-   "fetched": true,
-   "newest_date_seen": "2026-12-11",
-   "reading": "feed ok; newest item 2026-12-11"
+   "fetched": false,
+   "newest_date_seen": null,
+   "reading": "FEED FAILED: HTTP 429"
   },
   "trade:digitalavmagazine.com": {
    "fetched": true,
