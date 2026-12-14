@@ -350,8 +350,9 @@
           "date": "2027-02-02",
           "end": "2027-02-05",
           "name": "ISE 2027",
-          "note": "Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
-          "place": "Fira Barcelona Gran Via, Barcelona"
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona",
+          "highlight": true
         },
         {
           "date": "2027-04-04",
@@ -364,8 +365,9 @@
           "date": "2027-06-12",
           "end": "2027-06-18",
           "name": "InfoComm 2027 (exhibits Jun 16-18)",
-          "note": "Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
-          "place": "Orange County Convention Center, Orlando"
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando",
+          "highlight": true
         },
         {
           "date": "2027-09-10",
