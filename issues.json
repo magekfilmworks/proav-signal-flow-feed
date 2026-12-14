@@ -10,6 +10,30 @@
       "topline": "A quiet vendor week: cloud production control rooms (ASG's Virtual Truck on AWS Marketplace, NEP's New York hub) and ISE 2027 previews led, with LiveU's LU900Q the one new item today.",
       "items": [
         {
+          "id": "analogway-coreplay-tetra-feed-manager-video",
+          "beat": "replay",
+          "category": "Playback",
+          "title": "CorePlay Tetra Feed Manager: Full Walkthrough | Analog Way Academy",
+          "vendor": "Analog Way",
+          "brief": "Analog Way Academy posts a 39-minute full walkthrough of the CorePlay Tetra Feed Manager.",
+          "status_label": "New video",
+          "tags": [
+            "playback",
+            "training"
+          ],
+          "what": "Analog Way Academy published a full walkthrough of the CorePlay Tetra Feed Manager on Dec 14, 2026. Per the owner, it runs about 39 minutes.",
+          "why": "Vendor walkthroughs of CorePlay Tetra's tools help a systems engineer plan setup and show prep before the unit is on site.",
+          "watch": "Video description was not read when this was added; check the video for steps and versions covered.",
+          "sources": [
+            {
+              "label": "Analog Way (YouTube)",
+              "url": "https://youtu.be/dC-p-6SLXCI"
+            }
+          ],
+          "status": "announced",
+          "spec": "Video length: about 39 minutes (per owner)"
+        },
+        {
           "beat": "cloud",
           "brief": "LiveU will show the LU900Q field unit, Ingest, Nexus, Studio and Actus X at ISE 2027, stand 4G700.",
           "category": "Cameras",

@@ -524,6 +524,54 @@
       "key": "analogway",
       "items": [
         {
+          "id": "analogway-coreplay-tetra-media-server-overview-video",
+          "beat": "replay",
+          "category": "Playback",
+          "title": "Meet CorePlay Tetra: Media Server Overview | Analog Way Academy",
+          "vendor": "Analog Way",
+          "date": "2026-12-14",
+          "when": "Dec 14, 2026",
+          "brief": "Analog Way Academy posts an overview video introducing the CorePlay Tetra media server.",
+          "status_label": "New video",
+          "tags": [
+            "playback",
+            "training"
+          ],
+          "what": "Analog Way Academy published a media server overview of CorePlay Tetra on Dec 14, 2026. Duration not stated.",
+          "why": "Vendor walkthroughs of CorePlay Tetra's tools help a systems engineer plan setup and show prep before the unit is on site.",
+          "watch": "Video description was not read when this was added; check the video for steps and versions covered.",
+          "sources": [
+            {
+              "label": "Analog Way (YouTube)",
+              "url": "https://youtu.be/hlwmqwiXd-U"
+            }
+          ]
+        },
+        {
+          "id": "analogway-coreplay-tetra-feed-manager-video",
+          "beat": "replay",
+          "category": "Playback",
+          "title": "CorePlay Tetra Feed Manager: Full Walkthrough | Analog Way Academy",
+          "vendor": "Analog Way",
+          "date": "2026-12-14",
+          "when": "Dec 14, 2026",
+          "brief": "Analog Way Academy posts a 39-minute full walkthrough of the CorePlay Tetra Feed Manager.",
+          "status_label": "New video",
+          "tags": [
+            "playback",
+            "training"
+          ],
+          "what": "Analog Way Academy published a full walkthrough of the CorePlay Tetra Feed Manager on Dec 14, 2026. Per the owner, it runs about 39 minutes.",
+          "why": "Vendor walkthroughs of CorePlay Tetra's tools help a systems engineer plan setup and show prep before the unit is on site.",
+          "watch": "Video description was not read when this was added; check the video for steps and versions covered.",
+          "sources": [
+            {
+              "label": "Analog Way (YouTube)",
+              "url": "https://youtu.be/dC-p-6SLXCI"
+            }
+          ]
+        },
+        {
           "id": "analogway-coreplay-tetra",
           "beat": "replay",
           "title": "Analog Way launches CorePlay Tetra quad-output playback engine",
