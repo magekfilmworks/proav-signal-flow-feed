@@ -531,15 +531,15 @@
           "vendor": "Analog Way",
           "date": "2026-12-14",
           "when": "Dec 14, 2026",
-          "brief": "Analog Way Academy posts an overview video introducing the CorePlay Tetra media server.",
+          "brief": "Overview of the 4-output CorePlay Tetra: who it's for, what it solves and the media it plays natively.",
           "status_label": "New video",
           "tags": [
             "playback",
             "training"
           ],
-          "what": "Analog Way Academy published a media server overview of CorePlay Tetra on Dec 14, 2026. Duration not stated.",
-          "why": "Vendor walkthroughs of CorePlay Tetra's tools help a systems engineer plan setup and show prep before the unit is on site.",
-          "watch": "Video description was not read when this was added; check the video for steps and versions covered.",
+          "what": "Analog Way Academy introduces CorePlay Tetra, its 4-output media server, for rental and staging, live events and touring, permanent venues and large productions. It plays natively with no re-encoding: H.264, H.265/HEVC, Apple ProRes, HAP, HAP-Q, HAP Alpha, AWX, AWX HQ, AWX Alpha, AWX HQ Alpha, uncompressed DPX sequences, PNG, JPEG, TIFF and TGA stills, and WAV, AAC and ALAC audio.",
+          "why": "The native codec list is the quick check on whether existing show media will play without transcoding.",
+          "watch": "Presenter's full name and video length are not stated in the description supplied.",
           "sources": [
             {
               "label": "Analog Way (YouTube)",
