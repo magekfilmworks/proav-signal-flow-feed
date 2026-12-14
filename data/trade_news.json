@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:11:39Z",
+ "generated_at": "2026-12-14T01:04:58Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -995,24 +995,6 @@
      "title": "Top Integrators 2026: Tech Trends",
      "url": "https://www.avnetwork.com/news/top-integrators-2026-tech-trends",
      "date": "2026-12-04",
-     "relevant": false
-    },
-    {
-     "title": "Evel Knievel Rides Again... with Epson Projection",
-     "url": "https://www.avnetwork.com/news/evel-knievel-rides-again-with-epson-projection",
-     "date": "2026-12-03",
-     "relevant": true
-    },
-    {
-     "title": "IDC MarketScape Names Shure a Leader in AI-Enabled Smart Conference Room Hardware",
-     "url": "https://www.avnetwork.com/news/idc-marketscape-names-shure-a-leader-in-ai-enabled-smart-conference-room-hardware",
-     "date": "2026-12-03",
-     "relevant": false
-    },
-    {
-     "title": "Shure’s Vision for AI-Enabled Collaboration: It Starts with the Audio",
-     "url": "https://www.avnetwork.com/news/shures-vision-for-ai-enabled-collaboration-it-starts-with-the-audio",
-     "date": "2026-12-03",
      "relevant": false
     }
    ],
