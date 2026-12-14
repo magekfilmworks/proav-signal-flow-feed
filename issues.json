@@ -15,23 +15,22 @@
           "category": "Playback",
           "title": "CorePlay Tetra Feed Manager: Full Walkthrough | Analog Way Academy",
           "vendor": "Analog Way",
-          "brief": "Analog Way Academy posts a 39-minute full walkthrough of the CorePlay Tetra Feed Manager.",
+          "brief": "Full Feed Manager walkthrough with CorePlay Product Manager Alex Kirby, about 39 minutes.",
           "status_label": "New video",
           "tags": [
             "playback",
             "training"
           ],
-          "what": "Analog Way Academy published a full walkthrough of the CorePlay Tetra Feed Manager on Dec 14, 2026. Per the owner, it runs about 39 minutes.",
-          "why": "Vendor walkthroughs of CorePlay Tetra's tools help a systems engineer plan setup and show prep before the unit is on site.",
-          "watch": "Video description was not read when this was added; check the video for steps and versions covered.",
+          "what": "Alex Kirby, CorePlay Product Manager, shows how to route any player to any output: create viewports, crop at the source, scale at the destination, and spread one or several players across Tetra's four outputs, then check the result live in the Player view.",
+          "why": "Shows the Feed Manager workflow for multi-output layouts before the unit is on site.",
+          "watch": "Chapter times and versions are not stated in the description.",
           "sources": [
             {
               "label": "Analog Way (YouTube)",
               "url": "https://youtu.be/dC-p-6SLXCI"
             }
           ],
-          "status": "announced",
-          "spec": "Video length: about 39 minutes (per owner)"
+          "status": "announced"
         },
         {
           "beat": "cloud",
