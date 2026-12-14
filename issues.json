@@ -251,6 +251,30 @@
           "watch": "Check NEP for which switching and replay tools sit in each room.",
           "what": "Sports Video Group, TV NewsCheck and TV Technology (all Dec 8) report that NEP Platform has been added to two expanded control rooms at NEP's New York hub, described as giving clients more choice in live production. The articles could not be opened this run, so equipment details are not stated here.",
           "why": "Hub-based control rooms are a growing option for remote production; the tool choice per room affects what crews and shows can plan around."
+        },
+        {
+          "id": "imimot-decade-of-mitti",
+          "beat": "replay",
+          "category": "Playback",
+          "title": "A decade of Mitti",
+          "vendor": "imimot",
+          "brief": "imimot marks ten years of Mitti, from 1.0 on Dec 14, 2016 to Mitti 3 on Nov 26, 2026.",
+          "status_label": "Anniversary post",
+          "tags": [
+            "mittiplayback",
+            "playback",
+            "software"
+          ],
+          "what": "imimot's anniversary post recounts Mitti 1.0 (Dec 14, 2016, already with NDI, DeckLink support, corner pinning and edge blending), 1.5 (Feb 2019: multichannel audio, built-in transcoding) and Mitti 2 (Dec 2021: HyperDeck emulation, ATEM and NDI triggering, Metal engine, Apple Silicon). It notes Mitti 3 (Nov 26, 2026) added Playback Groups, flexible output routing and browser-based playback sharing.",
+          "why": "A useful version history for anyone running Mitti as a show playback node, including which control paths (ATEM/NDI triggers, Stream Deck plugin, REST API, Web Outputs) arrived when.",
+          "watch": "No new release or pricing is stated in the post.",
+          "sources": [
+            {
+              "label": "imimot",
+              "url": "https://imimot.com/blog/a-decade-of-mitti"
+            }
+          ],
+          "status": "announced"
         }
       ],
       "watch": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "vendors": [
     {
       "key": "adobe",
@@ -372,6 +372,31 @@
       "direct": true,
       "owner_note": "Owner rule (Imimot): pull imimot's own blog posts only (imimot.com/blog), dated, never trade coverage. Mitti is imimot's video playback software, so EVERY imimot item (Mitti updates, releases, sales and general imimot news) gets \"tags\": [\"mittiplayback\"]. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about.",
       "items": [
+        {
+          "id": "imimot-decade-of-mitti",
+          "beat": "replay",
+          "category": "Playback",
+          "title": "A decade of Mitti",
+          "vendor": "imimot",
+          "date": "2026-12-14",
+          "when": "Dec 14, 2026",
+          "brief": "imimot marks ten years of Mitti, from 1.0 on Dec 14, 2016 to Mitti 3 on Nov 26, 2026.",
+          "status_label": "10-year look back",
+          "tags": [
+            "mittiplayback",
+            "playback",
+            "software"
+          ],
+          "what": "imimot's anniversary post recounts Mitti 1.0 (Dec 14, 2016, already with NDI, DeckLink support, corner pinning and edge blending), 1.5 (Feb 2019: multichannel audio, built-in transcoding) and Mitti 2 (Dec 2021: HyperDeck emulation, ATEM and NDI triggering, Metal engine, Apple Silicon). It notes Mitti 3 (Nov 26, 2026) added Playback Groups, flexible output routing and browser-based playback sharing.",
+          "why": "A useful version history for anyone running Mitti as a show playback node, including which control paths (ATEM/NDI triggers, Stream Deck plugin, REST API, Web Outputs) arrived when.",
+          "watch": "No new release or pricing is stated in the post.",
+          "sources": [
+            {
+              "label": "imimot",
+              "url": "https://imimot.com/blog/a-decade-of-mitti"
+            }
+          ]
+        },
         {
           "id": "imimot-mitti-3",
           "beat": "replay",
