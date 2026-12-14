@@ -537,7 +537,7 @@
             "playback",
             "training"
           ],
-          "what": "Who Tetra is built for and what it plays with no re-encoding: H.264, H.265/HEVC, ProRes, HAP, AWX, DPX sequences, stills and WAV/AAC/ALAC audio.",
+          "what": "Who Tetra is built for (rental and staging, live events and touring, permanent venues, large productions) and what it plays with no re-encoding: H.264, H.265/HEVC, Apple ProRes, HAP, HAP-Q, HAP Alpha, AWX, AWX HQ, AWX Alpha, AWX HQ Alpha, uncompressed DPX sequences, PNG, JPEG, TIFF and TGA stills, and WAV, AAC and ALAC audio.",
           "why": "Quick check on whether show media plays without transcoding.",
           "watch": "Presenter name and runtime not stated.",
           "sources": [
