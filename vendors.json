@@ -531,15 +531,15 @@
           "vendor": "Analog Way",
           "date": "2026-12-14",
           "when": "Dec 14, 2026",
-          "brief": "Overview of the 4-output CorePlay Tetra: who it's for, what it solves and the media it plays natively.",
+          "brief": "Overview of the 4-output CorePlay Tetra and the media it plays natively.",
           "status_label": "New video",
           "tags": [
             "playback",
             "training"
           ],
-          "what": "Analog Way Academy introduces CorePlay Tetra, its 4-output media server, for rental and staging, live events and touring, permanent venues and large productions. It plays natively with no re-encoding: H.264, H.265/HEVC, Apple ProRes, HAP, HAP-Q, HAP Alpha, AWX, AWX HQ, AWX Alpha, AWX HQ Alpha, uncompressed DPX sequences, PNG, JPEG, TIFF and TGA stills, and WAV, AAC and ALAC audio.",
-          "why": "The native codec list is the quick check on whether existing show media will play without transcoding.",
-          "watch": "Presenter's full name and video length are not stated in the description supplied.",
+          "what": "Who Tetra is built for and what it plays with no re-encoding: H.264, H.265/HEVC, ProRes, HAP, AWX, DPX sequences, stills and WAV/AAC/ALAC audio.",
+          "why": "Quick check on whether show media plays without transcoding.",
+          "watch": "Presenter name and runtime not stated.",
           "sources": [
             {
               "label": "Analog Way (YouTube)",
@@ -555,15 +555,15 @@
           "vendor": "Analog Way",
           "date": "2026-12-14",
           "when": "Dec 14, 2026",
-          "brief": "Full Feed Manager walkthrough with CorePlay Product Manager Alex Kirby, about 39 minutes.",
+          "brief": "Feed Manager walkthrough with Alex Kirby, CorePlay Product Manager, about 39 minutes.",
           "status_label": "New video",
           "tags": [
             "playback",
             "training"
           ],
-          "what": "Alex Kirby, CorePlay Product Manager, shows how to route any player to any output: create viewports, crop at the source, scale at the destination, and spread one or several players across Tetra's four outputs, then check the result live in the Player view.",
-          "why": "Shows the Feed Manager workflow for multi-output layouts before the unit is on site.",
-          "watch": "Chapter times and versions are not stated in the description.",
+          "what": "Route any player to any output: create viewports, crop at the source, scale at the destination and spread players across Tetra's four outputs.",
+          "why": "Covers multi-output layout setup before the unit is on site.",
+          "watch": "Chapter times not stated.",
           "sources": [
             {
               "label": "Analog Way (YouTube)",
