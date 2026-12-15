@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-15",
+      "headline": "Vizrt agentic AI pilot; Leyard curved LED",
+      "topline": "Vizrt opened a closed pilot of two agentic AI tools for Viz Artist and Viz Engine users, with a wider release planned for early Q1 2027.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "Closed customer pilot of two AI agents for product knowledge and Viz Artist / Viz Engine graphics work.",
+          "category": "AI",
+          "id": "vizrt-agentic-ai-pilot-dec2026",
+          "sources": [
+            {
+              "label": "TV Technology",
+              "url": "https://www.tvtechnology.com/production/vizrt-agentic-ai-pilot-aims-at-real-world-production-workflows"
+            },
+            {
+              "label": "TVNewsCheck",
+              "url": "https://tvnewscheck.com/ai/article/vizrt-brings-agentic-ai-into-live-production-workflows/"
+            }
+          ],
+          "spec": "Knowledge Base Agent: 500+ plug-ins, ~2,000 training lessons; Design Agent: editable output",
+          "status": "announced",
+          "status_label": "Closed pilot",
+          "tags": [
+            "ai",
+            "graphics"
+          ],
+          "title": "Vizrt agentic AI pilot: Knowledge Base Agent and Design Agent",
+          "vendor": "Vizrt",
+          "watch": "Wider market release is planned for early Q1 2027; pricing and licensing not stated.",
+          "what": "Vizrt started a closed pilot with selected sports, media and enterprise customers, limited to non-production workflows. The Knowledge Base Agent answers natural-language questions on products, licensing, scripting and APIs and cites its sources; the Design Agent helps with scene creation, animation and scripting in Viz Artist and Viz Engine, working inside approved Graphic Hub and local folders. The pilot began in late October 2026 and runs to the end of January 2027.",
+          "why": "Shows how far vendor AI will be allowed near graphics scenes; keeping output editable and folder-scoped is the part to check before it touches a show file."
+        },
+        {
+          "beat": "led",
+          "brief": "Curved and 90-degree corner cabinets join the Mantis indoor rental range, shipping in Europe Q1 2027.",
+          "category": "LED / Processing",
+          "id": "leyard-mantis-curve-corner-ise2027",
+          "sources": [
+            {
+              "label": "Installation",
+              "url": "https://www.installation-international.com/business/ise-2027/leyard-europe-puts-curved-rental-led-centre-stage-at-fira"
+            }
+          ],
+          "spec": "1.5 / 1.9 / 2.6 mm pitch; up to 1,500 nits; up to 7,680 Hz; 4,000:1; 1:8 scan",
+          "status": "later",
+          "status_label": "Q1 2027",
+          "tags": [
+            "led-processing",
+            "show-news"
+          ],
+          "title": "Planar Mantis Curve and Corner rental LED cabinets",
+          "vendor": "Leyard Europe",
+          "watch": "Pricing and processor compatibility not stated; look for them at ISE (Feb 2-5, 2027).",
+          "what": "Leyard Europe announced European availability of Curve and Corner models in its Planar Mantis series, with shipments from Q1 2027 and a showing at ISE 2027 (Stand 3N500). Curve cabinets form concave or convex runs and mix with flat Mantis cabinets; Corner models use bevelled edges for 90-degree corners and cubes. Cabinets are magnesium alloy with tool-less assembly.",
+          "why": "Curved and cube builds change canvas mapping and processor configuration, so check cabinet and pixel counts with your processor before quoting a rental."
+        },
+        {
+          "beat": "cloud",
+          "brief": "SES widens its US satellite-backed remote production service for venues with weak or no fiber.",
+          "category": "Streaming",
+          "id": "ses-us-remote-production-satellite-dec2026",
+          "sources": [
+            {
+              "label": "TV Technology",
+              "url": "https://www.tvtechnology.com/production/sports-production/ses-expands-remote-production-offering-for-live-sports-and-events-in-the-u-s"
+            }
+          ],
+          "status": "announced",
+          "status_label": "Expanded",
+          "tags": [
+            "streaming",
+            "cloud"
+          ],
+          "title": "SES expands US satellite remote production for sports and events",
+          "vendor": "SES",
+          "watch": "Availability date, capacity and pricing are not stated in the coverage.",
+          "what": "On Dec 14, 2026 SES said it is expanding its remote production offering in the US, using its US satellite fleet for high-throughput, low-latency return of event video where fiber is missing or unreliable.",
+          "why": "A fallback or primary path for remote-site REMI contribution when terrestrial circuits cannot be booked in time."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "weekly",
       "date": "2026-12-14",
@@ -10,27 +170,27 @@
       "topline": "A quiet vendor week: cloud production control rooms (ASG's Virtual Truck on AWS Marketplace, NEP's New York hub) and ISE 2027 previews led, with LiveU's LU900Q the one new item today.",
       "items": [
         {
-          "id": "analogway-coreplay-tetra-feed-manager-video",
           "beat": "replay",
-          "category": "Playback",
-          "title": "CorePlay Tetra Feed Manager: Full Walkthrough | Analog Way Academy",
-          "vendor": "Analog Way",
           "brief": "Feed Manager walkthrough with Alex Kirby, CorePlay Product Manager, about 39 minutes.",
-          "status_label": "New video",
-          "tags": [
-            "playback",
-            "training"
-          ],
-          "what": "Route any player to any output: create viewports, crop at the source, scale at the destination and spread players across Tetra's four outputs.",
-          "why": "Covers multi-output layout setup before the unit is on site.",
-          "watch": "Chapter times not stated.",
+          "category": "Playback",
+          "id": "analogway-coreplay-tetra-feed-manager-video",
           "sources": [
             {
               "label": "Analog Way (YouTube)",
               "url": "https://youtu.be/dC-p-6SLXCI"
             }
           ],
-          "status": "announced"
+          "status": "announced",
+          "status_label": "New video",
+          "tags": [
+            "playback",
+            "training"
+          ],
+          "title": "CorePlay Tetra Feed Manager: Full Walkthrough | Analog Way Academy",
+          "vendor": "Analog Way",
+          "watch": "Chapter times not stated.",
+          "what": "Route any player to any output: create viewports, crop at the source, scale at the destination and spread players across Tetra's four outputs.",
+          "why": "Covers multi-output layout setup before the unit is on site."
         },
         {
           "beat": "cloud",
@@ -276,28 +436,28 @@
           "why": "Hub-based control rooms are a growing option for remote production; the tool choice per room affects what crews and shows can plan around."
         },
         {
-          "id": "imimot-decade-of-mitti",
           "beat": "replay",
-          "category": "Playback",
-          "title": "A decade of Mitti",
-          "vendor": "imimot",
           "brief": "imimot marks ten years of Mitti, from 1.0 on Dec 14, 2016 to Mitti 3 on Nov 26, 2026.",
-          "status_label": "Anniversary post",
-          "tags": [
-            "mittiplayback",
-            "playback",
-            "software"
-          ],
-          "what": "imimot's anniversary post recounts Mitti 1.0 (Dec 14, 2016, already with NDI, DeckLink support, corner pinning and edge blending), 1.5 (Feb 2019: multichannel audio, built-in transcoding) and Mitti 2 (Dec 2021: HyperDeck emulation, ATEM and NDI triggering, Metal engine, Apple Silicon). It notes Mitti 3 (Nov 26, 2026) added Playback Groups, flexible output routing and browser-based playback sharing.",
-          "why": "A useful version history for anyone running Mitti as a show playback node, including which control paths (ATEM/NDI triggers, Stream Deck plugin, REST API, Web Outputs) arrived when.",
-          "watch": "No new release or pricing is stated in the post.",
+          "category": "Playback",
+          "id": "imimot-decade-of-mitti",
           "sources": [
             {
               "label": "imimot",
               "url": "https://imimot.com/blog/a-decade-of-mitti"
             }
           ],
-          "status": "announced"
+          "status": "announced",
+          "status_label": "Anniversary post",
+          "tags": [
+            "mittiplayback",
+            "playback",
+            "software"
+          ],
+          "title": "A decade of Mitti",
+          "vendor": "imimot",
+          "watch": "No new release or pricing is stated in the post.",
+          "what": "imimot's anniversary post recounts Mitti 1.0 (Dec 14, 2016, already with NDI, DeckLink support, corner pinning and edge blending), 1.5 (Feb 2019: multichannel audio, built-in transcoding) and Mitti 2 (Dec 2021: HyperDeck emulation, ATEM and NDI triggering, Metal engine, Apple Silicon). It notes Mitti 3 (Nov 26, 2026) added Playback Groups, flexible output routing and browser-based playback sharing.",
+          "why": "A useful version history for anyone running Mitti as a show playback node, including which control paths (ATEM/NDI triggers, Stream Deck plugin, REST API, Web Outputs) arrived when."
         }
       ],
       "watch": [
@@ -349,10 +509,10 @@
         {
           "date": "2027-02-02",
           "end": "2027-02-05",
+          "highlight": true,
           "name": "ISE 2027",
           "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
-          "place": "Fira Barcelona Gran Via, Barcelona",
-          "highlight": true
+          "place": "Fira Barcelona Gran Via, Barcelona"
         },
         {
           "date": "2027-04-04",
@@ -364,10 +524,10 @@
         {
           "date": "2027-06-12",
           "end": "2027-06-18",
+          "highlight": true,
           "name": "InfoComm 2027 (exhibits Jun 16-18)",
           "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
-          "place": "Orange County Convention Center, Orlando",
-          "highlight": true
+          "place": "Orange County Convention Center, Orlando"
         },
         {
           "date": "2027-09-10",
@@ -4618,110 +4778,6 @@
           "what": "Announced Nov 12. The mic encodes 7th-order ambisonics internally using Apple's encoding filters, so it needs no separate encoder. It records straight into URSA Cine Immersive files, into Fairlight Live on a computer, or to iPhone through the Blackmagic Camera app.",
           "why": "It's a low-cost spatial-audio front end for Apple Immersive live work. The available USB-to-SMPTE 2110 converter means it can go onto an ST 2110 audio network.",
           "category": "Audio"
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Show production runs on one Panasonic KAIROS (three operators) over Riedel MediorNet ST 2110.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "11 games on RTL Nitro/RTL+, produced by Sky Sport; Predators–Senators opener.",
-          "place": "Europe / Sky Sport Unterföhring"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Last LED/processing show of the year.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-17",
-          "end": "2026-12-17",
-          "name": "Canon Cinema EOS firmware (Japan)",
-          "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
-          "place": "Japan"
-        },
-        {
-          "date": "2026-12-18",
-          "end": "2026-12-19",
-          "name": "CFP First Round (last 12-team year)",
-          "note": "Four on-campus playoff builds; from 2027-28 the bracket doubles.",
-          "place": "On campus"
-        },
-        {
-          "date": "2026-12-18",
-          "end": "2026-12-20",
-          "name": "NHL Global Series Germany",
-          "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
-          "place": "PSD Bank Dome, Düsseldorf"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-15",
-      "headline": "Quiet weekend; ESPN previews Super Bowl LXI",
-      "topline": "Quiet news day before SMPTE MTS opens tomorrow. ESPN put numbers on its first Super Bowl in a decade: 21 trucks, two new 8X 4K UHD cameras, and a 4K UHD delivery from SoFi on Feb. 14, 2027.",
-      "items": [
-        {
-          "beat": "field",
-          "brief": "ESPN plans 21 trucks, two debut 8X 4K UHD cameras and 4K UHD delivery.",
-          "id": "espn-super-bowl-lxi-production-preview",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/13/espn-edge-conference-offers-super-bowl-lxi-preview/"
-            }
-          ],
-          "spec": "21 trucks (vs. 6 for typical MNF); 2 new 8X 4K UHD cameras; extra dedicated tape-release truck; 4K UHD delivery",
-          "status": "field",
-          "status_label": "Feb 14, 2027",
-          "title": "Super Bowl LXI production preview",
-          "vendor": "ESPN / ABC; Beyond Sports",
-          "watch": "Truck vendors, the switcher/replay platform and whether any alt-casts run from IP or cloud rather than the compound were not named; expect detail closer to February.",
-          "what": "At its EDGE conference ESPN outlined Super Bowl LXI at SoFi Stadium on Feb. 14, 2027: main game on ESPN/ABC in English and Spanish, plus ManningCast (ESPN2), Pat McAfee's Field Pass, a predictive-analytics stream called The Playbook, and Star Wars Funday Football on Disney+/Disney XD/Disney Channel, animated by Beyond Sports about 60 seconds behind live. The compound runs 21 trucks against six for a normal Monday Night Football, with two new 8X 4K UHD cameras and an additional truck just for tape release.",
-          "why": "A 21-truck compound feeding at least five parallel shows from one game is the current high-water mark for alt-cast scale; the extra release truck shows replay capacity, not cameras, is where they expect to run short."
-        },
-        {
-          "beat": "cloud",
-          "brief": "Director, replays and commentary in London; venue fits in three racks plus one for distribution.",
-          "id": "e1-miami-gp-remote-asi-over-ip",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/13/e1-series-brings-its-remote-first-broadcast-model-to-miami-for-season-finale/"
-            }
-          ],
-          "spec": "ASI over IP on public internet with SMPTE 2022-7 protection; 3 on-site racks + 1 distribution rack; ~45% fewer on-site staff; 5 RaceBird onboard cameras + chase boat; 2 drones",
-          "status": "field",
-          "status_label": "Nov 11–14, Miami",
-          "title": "E1 Miami GP: remote-first finale over public internet",
-          "vendor": "Aurora Media, Timeline Television, Al Kamel Systems, BadAss XR Studio, Cross Shore Media",
-          "watch": "E1 targets 12 teams for season four in 2027; see whether the rack count holds as the grid grows.",
-          "what": "The UIM E1 Series season-three finale on Biscayne Bay was produced with director, producer, commentators and replays at Timeline's Ealing Broadcast Centre in London. Contribution ran as ASI over IP across the public internet with SMPTE 2022-7 seamless protection. Al Kamel Systems handled graphics and telemetry, which BadAss XR Studio used for AR overlays, virtual ad boards and course marks.",
-          "why": "It's a working template for temporary waterfront or pop-up venues: a four-rack site kit, 2022-7 over two internet paths, and the gallery an ocean away, at about 45% less on-site crew."
         }
       ],
       "watch": [
