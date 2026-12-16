@@ -1,6 +1,170 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-16",
+      "headline": "Quiet day: Resolve 21.2.2, Haivision futsal",
+      "topline": "Quiet day for screen processing and switching; the notable items are Resolve 21.2.2 with Blackmagic RAW 6.1 and a Haivision cellular contribution deployment in Brazil.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "Resolve 21.2.2 adds Blackmagic RAW 6.1; Studio adds Nikon camera control.",
+          "category": "Editing",
+          "id": "blackmagic-resolve-21-2-2",
+          "sources": [
+            {
+              "label": "Blackmagic Design",
+              "url": "https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary"
+            },
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/davinci-resolve-21-2-2-update/"
+            }
+          ],
+          "spec": "BRAW 6.1: Sony FX6 clips from Video Assist 12G HDR, Panasonic SHX1 clips, Apple Media Extensions",
+          "status_label": "Update 21.2.2",
+          "tags": [
+            "editing",
+            "software",
+            "cameras"
+          ],
+          "title": "DaVinci Resolve 21.2.2 and Blackmagic RAW 6.1",
+          "vendor": "Blackmagic Design",
+          "watch": "Blackmagic release pages for 21.2.2 were not fetchable; the date comes from Pro Video Coalition's Dec 15 article.",
+          "what": "Blackmagic's release notes list DaVinci Resolve 21.2.2 and Studio 21.2.2 with Blackmagic RAW 6.1 support. Studio also gains camera control for selected Nikon cameras; both fix nested-timeline 5.1 LFE output and ARRI RAW transforms in ACES AMF exports. Blackmagic RAW 6.1 and Video Assist 3.24 (BRAW from Sony FX6) are listed alongside.",
+          "why": "BRAW 6.1 reads Panasonic AU-SHX1 clips, so event-camera footage from that body can go straight into Resolve post. Studio-only Nikon control matters for tethered stills and photo-booth style setups."
+        },
+        {
+          "beat": "cloud",
+          "brief": "LNF arenas send HEVC over bonded 4G/5G to StreamHub receivers in master control.",
+          "category": "Streaming",
+          "id": "haivision-lnf-brazil-futsal-dec2026",
+          "sources": [
+            {
+              "label": "TVTechnology",
+              "url": "https://www.tvtechnology.com/production/sports-production/brazilian-futsal-league-deploys-haivisions-live-video-contribution"
+            },
+            {
+              "label": "TV News Check",
+              "url": "https://tvnewscheck.com/tech/article/liga-nacional-de-futsal-chooses-haivision-for-live-coverage/"
+            }
+          ],
+          "spec": "HEVC; Safe Streams Transport (SST); SDI/HDMI in; SDI/NDI, SRT, RTMP out",
+          "status": "field",
+          "status_label": "In service",
+          "tags": [
+            "streaming",
+            "deployment",
+            "cloud"
+          ],
+          "title": "Brazilian futsal league moves to Haivision cellular contribution",
+          "vendor": "Haivision / Youcast",
+          "watch": "Whether the league adds more venues or moves production to the cloud; the article states no venue count.",
+          "what": "Liga Nacional de Futsal deployed Haivision cellular transmitters at its arenas, bonding multiple 4G/5G links with SST, with StreamHub receivers in central master control decoding to SDI or NDI for switching, graphics and replay. StreamHub also outputs SRT and RTMP for digital and OTT distribution; integrator was Youcast.",
+          "why": "A clean example of a low-cost REMI contribution chain for mid-tier sports: venue kit is just encoders, and everything else sits in one control room. Audience figures cited are marketing, not system measurements."
+        },
+        {
+          "beat": "field",
+          "brief": "ISE 2027 runs Feb 2-5, 2027 at Fira Barcelona Gran Via; vendors are already previewing.",
+          "category": "Show news",
+          "id": "ise-2027-context-dec2026",
+          "sources": [
+            {
+              "label": "ISE",
+              "url": "https://www.iseurope.org/"
+            }
+          ],
+          "status": "field",
+          "status_label": "Feb 2-5, 2027",
+          "tags": [
+            "show-news"
+          ],
+          "title": "ISE 2027 is the next major show",
+          "vendor": "ISE",
+          "watch": "Pre-show product previews through January.",
+          "what": "The next major show on the calendar is ISE 2027, Feb 2-5, 2027, Fira Barcelona Gran Via, Barcelona, per iseurope.org.",
+          "why": "Expect screen-processing, LED and IP announcements to cluster ahead of it in the next weeks."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-15",
@@ -4436,371 +4600,6 @@
           "name": "Inter BEE 2026",
           "note": "Brompton SQ200 2110 demos; Panasonic Kairos Core 210; Hibino booth 3202 with EVS XT-VIA/LSM-VIA; AJA booth 3204.",
           "place": "Makuhari Messe, Japan"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "11 games on RTL Nitro/RTL+, produced by Sky Sport; Predators–Senators opener.",
-          "place": "Europe / Sky Sport Unterföhring"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Last LED/processing show of the year.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-17",
-          "end": "2026-12-17",
-          "name": "Canon Cinema EOS firmware (Japan)",
-          "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
-          "place": "Japan"
-        },
-        {
-          "date": "2026-12-18",
-          "end": "2026-12-19",
-          "name": "CFP First Round (last 12-team year)",
-          "note": "Four on-campus playoff builds; from 2027-28 the bracket doubles.",
-          "place": "On campus"
-        },
-        {
-          "date": "2026-12-18",
-          "end": "2026-12-20",
-          "name": "NHL Global Series Germany",
-          "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
-          "place": "PSD Bank Dome, Düsseldorf"
-        }
-      ]
-    },
-    {
-      "kind": "weekly",
-      "date": "2026-11-16",
-      "week_start": "2026-11-09",
-      "week_end": "2026-11-15",
-      "headline": "Yamaha buys disguise, Vizrt closes Chyron",
-      "topline": "Two consolidation deals in two days: Vizrt closed its Chyron acquisition on Nov 12, and Yamaha agreed on Nov 13 to buy disguise, with closing expected in December. Both companies say existing products and support stay in place for now.",
-      "items": [
-        {
-          "beat": "led",
-          "brief": "Yamaha buys disguise's parent Butterfly Topco; close expected December 2026, price undisclosed.",
-          "id": "yamaha-acquires-disguise-wk",
-          "sources": [
-            {
-              "label": "disguise",
-              "url": "https://www.disguise.one/en/insights/news/yamaha-corporation-acquires-disguise"
-            },
-            {
-              "label": "Investing.com",
-              "url": "https://www.investing.com/news/company-news/yamaha-to-acquire-disguise-for-integrated-audiovisual-solutions-93CH-5026251"
-            },
-            {
-              "label": "AV Network",
-              "url": "https://avnetwork.com/news/breaking-yamaha-corporation-to-acquire-disguise"
-            },
-            {
-              "label": "NewscastStudio",
-              "url": "https://newscaststudio.com/2026/11/13/yamaha-to-acquire-disguise-in-expansion-of-visual-technology-business"
-            },
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/business/yamaha-acquires-virtual-production-specialist-disguise"
-            }
-          ],
-          "spec": "Covers Designer software, X Series, media servers",
-          "status": "announced",
-          "status_label": "Closes Dec 2026",
-          "title": "Yamaha to acquire disguise",
-          "vendor": "Yamaha Corporation, disguise",
-          "watch": "The combined roadmap is due in 2027. Watch for pricing or licensing changes to Designer and the X Series, and for any Yamaha/NEXO audio bundling.",
-          "what": "Yamaha announced Nov 13 that it will buy all shares of Butterfly Topco Limited, disguise's parent company, subject to customary conditions, with closing expected in December 2026. disguise becomes a new division of Yamaha. CEO Fernando Küfer, leadership, reporting lines and contracts stay as they are, and the disguise brand is kept.",
-          "why": "This is the second consolidation in two days, after Vizrt–Chyron. disguise is the default media server on many LED and xR builds, and Yamaha (pro audio) now owns it, which puts it alongside the audio stack for venue and touring sales. In the near term, support contacts and contracts don't change."
-        },
-        {
-          "beat": "switching",
-          "brief": "Deal closed Nov 12; Chyron becomes \"A Vizrt Company\"; terms undisclosed.",
-          "id": "vizrt-acquires-chyron-wk",
-          "sources": [
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/business/vizrt-acquires-chyron"
-            },
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/12/vizrt-acquires-chyron-in-major-consolidation-of-broadcast-graphics-market/"
-            },
-            {
-              "label": "SVG Europe",
-              "url": "https://www.svgeurope.org/blog/headlines/vizrt-completes-acquisition-of-chyron-expanding-presence-in-us-regional-network-and-sports-markets/"
-            }
-          ],
-          "spec": "PRIME graphics, Paint replay/telestration, virtual placement, VSAR, CAMIO, Click Effects",
-          "status": "field",
-          "status_label": "Deal closed",
-          "title": "Vizrt completes acquisition of Chyron",
-          "vendor": "Vizrt, Chyron",
-          "watch": "Whether PRIME and Paint keep separate development, and how pricing and support contracts change for existing Chyron sites.",
-          "what": "Vizrt announced on Nov 12 that it has completed the acquisition of Chyron; financial terms were not disclosed. Chyron is rebranded \"A Vizrt Company.\" CEO Mike Truex and CFO Frankie Mignano have stepped down and stay 30 days to support integration.",
-          "why": "Two of the main broadcast graphics vendors are now one company, so PRIME, Paint and CAMIO users face roadmap and support questions alongside Viz Engine and TriCaster. Vizrt says existing Chyron systems and workflows stay supported during integration."
-        },
-        {
-          "beat": "cloud",
-          "brief": "AES67/ST 2110 matrix intercom with distributed processing is now shipping in the US.",
-          "id": "pliant-crewcom-flex-shipping-wk",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/10/pliant-technologies-ships-new-crewcom-flex/"
-            }
-          ],
-          "spec": "CKP-16 main panel, CDP-16 desktop panel, CBP-24 4-ch beltpack, Flex Virtual Intercom (4/8/16/36 keys), CXD-32CF 32x32 Dante/AES67 bridge; ST 2022-7",
-          "status": "ship",
-          "status_label": "Shipping (US)",
-          "title": "CrewCom Flex frameless IP intercom",
-          "vendor": "Pliant Technologies",
-          "watch": "Pricing, NMOS/IS-04/05 control support, and interop with Riedel/Clear-Com in mixed rental inventories.",
-          "what": "CrewCom Flex runs wired, wireless and browser-based virtual users on AES67 and SMPTE ST 2110 with ST 2022-7 redundancy. There is no central frame: each panel acts as its own matrix. The CXD-32CF (EtherCon plus dual LC fiber) bridges existing CrewCom wireless systems. It can be deployed locally or cloud-native and is managed with CrewWare 2.0.",
-          "why": "Comms that ride the same 2110/AES67 fabric as video, with no frame to rack, suit IP flypacks and REMI hubs. Browser keypanels can reach remote producers without a separate VoIP gateway. Pliant has not published pricing."
-        },
-        {
-          "beat": "led",
-          "brief": "ROE will debut Graphite Curve and an indoor/outdoor rental tile at LDI, booth 2203.",
-          "id": "roe-visual-ldi-2026-lineup-wk",
-          "sources": [
-            {
-              "label": "Lighting&Sound America",
-              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
-            }
-          ],
-          "spec": "Graphite Curve OneCurveLock: 20° concave to 20° convex",
-          "status": "announced",
-          "status_label": "LDI Dec 6–8",
-          "title": "LDI 2026 lineup: Graphite Curve, new rental platform, Sirius driver IC",
-          "vendor": "ROE Visual",
-          "watch": "Pixel pitch, IP rating and processor compatibility (Brompton/HELIOS/NovaStar) for the new rental tile when it's unveiled at the show.",
-          "what": "ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve, a curved version of Graphite with OneCurveLock settings from 20° concave to 20° convex. It will also show a new rental platform pitched as a single inventory for indoor and outdoor use, new Vanish Air Rental items, and live demos of its proprietary Sirius LED driver IC. Updated ROE Solo and Omni Tube are also on the stand. Specs for the new rental product haven't been released.",
-          "why": "One flat/curved SKU and one indoor/outdoor tile both cut how much rental inventory you have to carry. An in-house driver IC could change ROE's refresh-rate and low-grey performance relative to Brompton- and Megapixel-processed rivals."
-        },
-        {
-          "beat": "switching",
-          "brief": "Show opens today: one KAIROS runs three independent programs; MediorNet bridges SDI and ST 2110.",
-          "id": "smpte-mts-2026-kairos-mediornet-wk",
-          "sources": [
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/events/the-studio-b-and-h-riedel-to-equip-smpte-media-tech-summit"
-            }
-          ],
-          "spec": "KAIROS with 3 control stations; PTZs from Panasonic, BirdDog, Bolin; 4× MicroN, 1× MicroN UHD (36-PiP multiviewer), 1× HorizoN; StageLink into ST 2110-30; Bolero; HyperDeck + SNS storage; INFiLED wall",
-          "status": "field",
-          "status_label": "Nov 16–19 (now)",
-          "title": "SMPTE MTS 2026 show production: one KAIROS, three programs",
-          "vendor": "Panasonic, Riedel, B&H, Blackmagic Design, INFiLED",
-          "watch": "Any post-show write-up on how the shared KAIROS handled three programs, and on the 2110/SDI bridging.",
-          "what": "B&H's The Studio and Riedel will equip the SMPTE Media Technology Summit in Pasadena. One Panasonic KAIROS platform carries three operators, each switching their own program from the three presentation rooms back to a central control room. Riedel MediorNet hardware bridges SDI and ST 2110, and the network runs on Netgear.",
-          "why": "It's a working reference for running several breakout rooms from one software switcher at a conference, the same multi-room problem as corporate general sessions."
-        },
-        {
-          "beat": "switching",
-          "brief": "Ryan Field (opened Oct 2) runs K-Frame VXPE, Kayenne 3 M/E and five LDX cameras.",
-          "id": "northwestern-ryan-field-k-frame-vxpe-wk",
-          "sources": [
-            {
-              "label": "Grass Valley",
-              "url": "https://www.grassvalley.com/press-release/northwestern-university-ushers-in-a-new-era-of-live-production-at-ryan-field/"
-            }
-          ],
-          "spec": "K-Frame VXPE 40 in / 20 out, 12G UHD, internal MV; Kayenne 3 M/E; 3× LDX 150, 2× LDX 135 (1 wireless); 4× XCU Xpress UXF; 5× Creative Grading + CCS-ONE",
-          "status": "field",
-          "status_label": "In service",
-          "title": "Ryan Field control room: K-Frame VXPE + LDX 100",
-          "vendor": "Grass Valley",
-          "watch": "Whether the second control room goes ahead, and on which transport.",
-          "what": "Grass Valley detailed the Northwestern broadcast control room at the rebuilt Ryan Field, which opened Oct 2, 2026. Consultant was Anthony James Partners. One control room is built and a second is under consideration. The release does not name a router, replay system or ST 2110 transport.",
-          "why": "It's a reference build for a mid-size university venue: a compact K-Frame with UXF base stations that can run IP or 12G SDI, so the room can move to IP later without replacing the camera chain."
-        },
-        {
-          "beat": "led",
-          "brief": "Two Aquilon C+ (main/backup) drive a 12,060×3,015 Unilumin wall in Seoul.",
-          "id": "analog-way-aquilon-cplus-coex-kpop-square-wk",
-          "sources": [
-            {
-              "label": "Analog Way",
-              "url": "https://www.analogway.com/news-center/kinoton-refreshes-seouls-digital-landmark"
-            }
-          ],
-          "spec": "81.4 × 20.1 m, 6.67 mm pitch, 12,000 nits, 15,360 Hz, 2,156 cabinets; Aquilon C+ up to 24× 4K60 in / 20× 4K60 out each",
-          "status": "field",
-          "status_label": "Installed",
-          "title": "COEX K-POP Square 12K LED on Aquilon C+",
-          "vendor": "Analog Way / Unilumin / Kinoton",
-          "watch": "Analog Way at LDI (Dec 6–8, booth 4430): whether new processing or CorePlay updates follow.",
-          "what": "Kinoton replaced the 10 mm display at COEX K-POP Square for CJ CGV with a Unilumin Usurface III 6 Pro wall of about 1,616 m², processed by two Aquilon C+ units in a main/backup pair. The team preconfigured it with the Web RCS Emulator and had about three weeks to deliver.",
-          "why": "It shows a single Aquilon C+ driving a 12K-wide canvas with a full hot spare, and offline configuration in the emulator cutting the on-site time."
-        },
-        {
-          "beat": "replay",
-          "brief": "Live awards show from The Chelsea at The Cosmopolitan on NEP SS22 A and B units.",
-          "id": "mlb-awards-2026-supershooter-22-wk",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/11/mlb-network-turns-up-the-production-for-fourth-annual-mlb-awards-in-las-vegas/"
-            }
-          ],
-          "spec": "JitaCam on truss, AGITO robotic dolly, 2 RF Steadicams, Faction Media specialty cameras; full EVS replay; CP Communications RF",
-          "status": "field",
-          "status_label": "Aired Nov 11",
-          "title": "MLB Awards 2026, Las Vegas: Supershooter 22 A/B, full EVS replay",
-          "vendor": "MLB Network, NEP, EVS",
-          "watch": "Similar ballroom awards builds as the year-end awards season starts.",
-          "what": "MLB Network produced its fourth MLB Awards live on Nov 11 at 9 p.m. ET from The Chelsea at The Cosmopolitan, simulcast on MLB.com. NEP supplied Supershooter 22 A and B units with full EVS replay. CES Power, CP Communications and Solomon Group supported the show.",
-          "why": "It's a template for a ballroom-based awards show: a truss-rigged JitaCam and a robotic dolly in place of a jib footprint, with RF Steadicams for the floor."
-        },
-        {
-          "beat": "field",
-          "brief": "ESPN plans 21 trucks, two debut 8X 4K UHD cameras and 4K UHD delivery.",
-          "id": "espn-super-bowl-lxi-production-preview-wk",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/13/espn-edge-conference-offers-super-bowl-lxi-preview/"
-            }
-          ],
-          "spec": "21 trucks (vs. 6 for typical MNF); 2 new 8X 4K UHD cameras; extra dedicated tape-release truck; 4K UHD delivery",
-          "status": "field",
-          "status_label": "Feb 14, 2027",
-          "title": "Super Bowl LXI production preview",
-          "vendor": "ESPN / ABC; Beyond Sports",
-          "watch": "Truck vendors, the switcher/replay platform and whether any alt-casts run from IP or cloud rather than the compound were not named; expect detail closer to February.",
-          "what": "At its EDGE conference ESPN outlined Super Bowl LXI at SoFi Stadium on Feb. 14, 2027: main game on ESPN/ABC in English and Spanish, plus ManningCast (ESPN2), Pat McAfee's Field Pass, a predictive-analytics stream called The Playbook, and Star Wars Funday Football on Disney+/Disney XD/Disney Channel, animated by Beyond Sports about 60 seconds behind live. The compound runs 21 trucks against six for a normal Monday Night Football, with two new 8X 4K UHD cameras and an additional truck just for tape release.",
-          "why": "A 21-truck compound feeding at least five parallel shows from one game is the current high-water mark for alt-cast scale; the extra release truck shows replay capacity, not cameras, is where they expect to run short."
-        },
-        {
-          "beat": "cloud",
-          "brief": "Director, replays and commentary in London; venue fits in three racks plus one for distribution.",
-          "id": "e1-miami-gp-remote-asi-over-ip-wk",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/13/e1-series-brings-its-remote-first-broadcast-model-to-miami-for-season-finale/"
-            }
-          ],
-          "spec": "ASI over IP on public internet with SMPTE 2022-7 protection; 3 on-site racks + 1 distribution rack; ~45% fewer on-site staff; 5 RaceBird onboard cameras + chase boat; 2 drones",
-          "status": "field",
-          "status_label": "Ran Nov 11–14",
-          "title": "E1 Miami GP: remote-first finale over public internet",
-          "vendor": "Aurora Media, Timeline Television, Al Kamel Systems, BadAss XR Studio, Cross Shore Media",
-          "watch": "E1 targets 12 teams for season four in 2027; see whether the rack count holds as the grid grows.",
-          "what": "The UIM E1 Series season-three finale on Biscayne Bay was produced with director, producer, commentators and replays at Timeline's Ealing Broadcast Centre in London. Contribution ran as ASI over IP across the public internet with SMPTE 2022-7 seamless protection. Al Kamel Systems handled graphics and telemetry, which BadAss XR Studio used for AR overlays, virtual ad boards and course marks.",
-          "why": "It's a working template for temporary waterfront or pop-up venues: a four-rack site kit, 2022-7 over two internet paths, and the gallery an ocean away, at about 45% less on-site crew."
-        },
-        {
-          "beat": "cloud",
-          "brief": "Cisco Command Center works as a sixth control room, running in-venue shows over an IP fabric.",
-          "id": "capital-one-arena-cisco-command-center-wk",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/11/capital-one-arena-receives-new-tech-enhancements-to-upgrade-the-fan-experience/"
-            }
-          ],
-          "spec": "Cisco IP Fabric for Media on Nexus switches, 4K distribution; Wi-Fi 7 for 20,000+ devices; ThousandEyes; Wipro VisionEDGE IPTV on 1,200+ screens",
-          "status": "field",
-          "status_label": "In use 2026-27",
-          "title": "Capital One Arena: Cisco IP Fabric for Media and Command Center",
-          "vendor": "Monumental Sports & Entertainment / Cisco / Wipro",
-          "watch": "Whether MSE or Cisco publishes the production-side gear list: switchers, LED processing and replay.",
-          "what": "SVG reports that Monumental's Cisco Command Center drives all in-venue shows at Capital One Arena. It works as a sixth control room alongside MSE's five-control-room ST 2110 facility. Cisco IP Fabric for Media on Nexus switches delivers 4K video around the building, and Wipro VisionEDGE runs IPTV on more than 1,200 screens.",
-          "why": "It's a working model of a single IP fabric carrying in-venue production and building-wide distribution, with network monitoring (ThousandEyes) as part of the video operation. The article doesn't name the LED boards, processors or switchers."
-        },
-        {
-          "beat": "field",
-          "brief": "23-game bracket from 2027-28; 16 on-campus games; ESPN takes all 12 added games.",
-          "id": "cfp-24-team-expansion-2027-wk",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://www.sportsvideo.org/2026/11/09/college-football-playoff-will-expand-to-24-teams-in-2027-espn-secures-rights-to-12-additional-games/"
-            }
-          ],
-          "spec": "8 First Round, 8 Second Round, 4 QF, 2 SF, title game",
-          "status": "later",
-          "status_label": "2027-28 season",
-          "title": "College Football Playoff expands to 24 teams",
-          "vendor": "ESPN / CFP",
-          "watch": "Network assignments and any sublicensing, which decide who has to field the trucks.",
-          "what": "The CFP goes from 12 to 24 teams starting in 2027-28. First and Second Round games are played at the higher seed's stadium, so on-campus games rise from 4 to 16. ESPN holds exclusive worldwide rights to the 12 added games through 2031-32, can sublicense some (TNT Sports already has a sublicense), and at least three games per early round go to ABC.",
-          "why": "Sixteen on-campus playoff shows in two December weekends means a lot of trucks, crews and replay gear booked at the same time, during bowl season and with little notice. Venue and campus control rooms will be under pressure to host or feed those productions."
-        },
-        {
-          "beat": "field",
-          "brief": "Two lower-cost QD-OLED reference lines; VP keeps 4x 12G-SDI, V is HDMI/DP only.",
-          "id": "fsi-vp-v-series-qd-oled-wk",
-          "price": "VP from $7,995; V from $5,995",
-          "sources": [
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/infrastructure/flanders-scientific-unveils-new-reference-monitors"
-            }
-          ],
-          "spec": "VP: 26.5/31.5/55/65 in, 4x 12G-SDI in + clean SDI out, HDMI 2.1, DP 1.4, 120 Hz, stereo 3D option. V: 26.5/31.5/55 in, HDMI 2.1 + DP 1.4, no SDI",
-          "status": "ship",
-          "status_label": "Ships November",
-          "title": "VP Series and V Series QD-OLED reference monitors",
-          "vendor": "Flanders Scientific",
-          "watch": "Published nit ratings and the per-size prices once units ship.",
-          "what": "FSI announced two QD-OLED reference monitor families. The four-model VP Series keeps four 12G-SDI inputs, clean SDI outputs, HDMI 2.1 and DisplayPort 1.4. The three-model V Series drops SDI. Both do HDR and SDR monitoring with FSI's LUM Coloring exposure tools. FSI says they cost up to 30% (VP) and 48% (V) less than the matching XMP models.",
-          "why": "A 55 or 65 in VP with 12G-SDI is a cheaper option for shading, engineering and HDR QC positions in trucks, flypacks and control rooms. Brightness figures and ST 2110 support aren't published, so check them before choosing it over XMP."
-        },
-        {
-          "beat": "field",
-          "brief": "7th-order ambisonic mic with 108 MEMS capsules over USB-C; ships December.",
-          "id": "blackmagic-ambisonic-microphone-wk",
-          "price": "$1,695",
-          "sources": [
-            {
-              "label": "TV Tech",
-              "url": "https://www.tvtechnology.com/production/live-production/blackmagic-design-announces-blackmagic-ambisonic-microphone"
-            },
-            {
-              "label": "PetaPixel",
-              "url": "https://petapixel.com/2026/11/12/blackmagics-1695-spatial-audio-mic-has-108-mics-and-looks-super-sci-fi"
-            }
-          ],
-          "spec": "108 MEMS capsules; 7th-order ambisonics encoded in-mic; USB-C power and data, class compliant; optional USB-to-SMPTE 2110 converter",
-          "status": "announced",
-          "status_label": "Ships December",
-          "title": "Blackmagic Ambisonic Microphone",
-          "vendor": "Blackmagic Design",
-          "watch": "Whether the 2110 converter is a separate SKU and what it costs; which DaVinci Resolve/Fairlight build supports the mic.",
-          "what": "Announced Nov 12. The mic encodes 7th-order ambisonics internally using Apple's encoding filters, so it needs no separate encoder. It records straight into URSA Cine Immersive files, into Fairlight Live on a computer, or to iPhone through the Blackmagic Camera app.",
-          "why": "It's a low-cost spatial-audio front end for Apple Immersive live work. The available USB-to-SMPTE 2110 converter means it can go onto an ST 2110 audio network.",
-          "category": "Audio"
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "David Ross keynote. Show production runs on one Panasonic KAIROS (three operators) over Riedel MediorNet ST 2110.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Revised profitability guidance after the Oct 7 revenue cut; watch for XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8.",
-          "place": "Las Vegas"
         },
         {
           "date": "2026-11-30",

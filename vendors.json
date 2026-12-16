@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "vendors": [
     {
       "key": "adobe",
@@ -74,6 +74,32 @@
         "https://www.blackmagicdesign.com/media/release/archive"
       ],
       "items": [
+        {
+          "id": "blackmagic-resolve-21-2-2",
+          "beat": "field",
+          "category": "Editing",
+          "title": "DaVinci Resolve 21.2.2 and Blackmagic RAW 6.1",
+          "vendor": "Blackmagic Design",
+          "date": "2026-12-15",
+          "when": "Dec 15, 2026",
+          "brief": "Resolve 21.2.2 adds Blackmagic RAW 6.1; Studio adds Nikon camera control.",
+          "status_label": "Update 21.2.2",
+          "spec": "BRAW 6.1: Sony FX6 clips from Video Assist 12G HDR, Panasonic SHX1 clips, Apple Media Extensions",
+          "tags": [
+            "editing",
+            "software",
+            "cameras"
+          ],
+          "what": "Blackmagic's release notes list DaVinci Resolve 21.2.2 and Studio 21.2.2 with Blackmagic RAW 6.1 support. Studio also gains camera control for selected Nikon cameras; both fix nested-timeline 5.1 LFE output and ARRI RAW transforms in ACES AMF exports. Blackmagic RAW 6.1 and Video Assist 3.24 (BRAW from Sony FX6) are listed alongside.",
+          "why": "BRAW 6.1 reads Panasonic AU-SHX1 clips, so event-camera footage from that body can go straight into Resolve post. Studio-only Nikon control matters for tethered stills and photo-booth style setups.",
+          "watch": "Blackmagic release pages for 21.2.2 were not fetchable; the date comes from Pro Video Coalition's Dec 15 article.",
+          "sources": [
+            {
+              "label": "Blackmagic Design",
+              "url": "https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary"
+            }
+          ]
+        },
         {
           "id": "blackmagic-ambisonic-microphone",
           "beat": "field",
