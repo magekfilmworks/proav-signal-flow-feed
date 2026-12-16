@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:36:48Z",
+ "generated_at": "2026-12-16T04:24:12Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -1021,7 +1021,7 @@
   "avnation.tv": {
    "ok": false,
    "feed_url": null,
-   "error": "HTTP 429",
+   "error": "URLError: <urlopen error timed out>",
    "newest_item_date": null,
    "items": []
   },
