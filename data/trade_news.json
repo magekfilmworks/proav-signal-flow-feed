@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:43:06Z",
+ "generated_at": "2026-12-17T15:52:36Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -261,8 +261,14 @@
    "ok": true,
    "feed_url": "https://www.tvtechnology.com/feeds.xml",
    "error": null,
-   "newest_item_date": "2026-12-16",
+   "newest_item_date": "2026-12-17",
    "items": [
+    {
+     "title": "California Awards Tax Credit to 11 TV Projects",
+     "url": "https://www.tvtechnology.com/regulatory-legal/california-awards-tax-credit-to-11-tv-projects",
+     "date": "2026-12-17",
+     "relevant": false
+    },
     {
      "title": "Shadath Shahid Joins Neutrik Americas as Eastern Regional Sales Manager",
      "url": "https://www.tvtechnology.com/business/people/shadath-shahid-joins-neutrik-americas-as-eastern-regional-sales-manager",
@@ -496,12 +502,6 @@
      "url": "https://www.tvtechnology.com/regulatory-legal/fcc/nab-urges-changes-to-fccs-ownership-rule-proposal",
      "date": "2026-12-09",
      "relevant": false
-    },
-    {
-     "title": "U.K. Women in Film & Television Awards Celebrates 2026 Winners",
-     "url": "https://www.tvtechnology.com/business/people/u-k-women-in-film-and-television-awards-celebrates-2026-winners",
-     "date": "2026-12-09",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -512,6 +512,18 @@
    "error": null,
    "newest_item_date": "2026-12-17",
    "items": [
+    {
+     "title": "Gray, Sinclair Swap TV Stations In Six-Market Deal",
+     "url": "https://tvnewscheck.com/business/article/gray-sinclair-swap-tv-stations-in-six-market-deal/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "From Tornado Tackling To Story Selection, AI Shifts Into New Gears For Newsrooms",
+     "url": "https://tvnewscheck.com/ai/article/from-tornado-tackling-to-story-selection-ai-shifts-into-new-gears-for-newsrooms/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
     {
      "title": "Ugly Fights, Thin Skin: Bob Iger’s ‘Emotionally Charged’ Leadership",
      "url": "https://www.wsj.com/business/media/ugly-fights-thin-skinbob-igers-emotionally-charged-leadership-1c528399?mod=media_news_article_pos1",
@@ -739,18 +751,6 @@
      "url": "https://tvnewscheck.com/programming/article/blue-ant-launches-history-warfare-fast-channel-on-prime-video-in-u-s/",
      "date": "2026-12-16",
      "relevant": false
-    },
-    {
-     "title": "WSC Sports Launches WSC Shows For News, Entertainment",
-     "url": "https://tvnewscheck.com/tech/article/wsc-sports-launches-wsc-shows-for-news-entertainment/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "EDO Names Ben Tatta President",
-     "url": "https://tvnewscheck.com/people/article/edo-names-ben-tatta-president/",
-     "date": "2026-12-16",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -824,7 +824,7 @@
      "relevant": false
     },
     {
-     "title": "Jupiter Systems Closes, Userful and Activu Offer Migration Programs",
+     "title": "Companies Create Migration Options for Stranded Jupiter Systems Customers",
      "url": "https://www.avnetwork.com/news/jupiter-systems-closes-userful-and-activu-offer-migration-programs",
      "date": "2026-12-15",
      "relevant": false
