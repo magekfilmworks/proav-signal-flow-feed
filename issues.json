@@ -1,6 +1,163 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-17",
+      "headline": "Jupiter Systems shuts down; Appear adds MCFRC",
+      "topline": "Video wall processor maker Jupiter Systems ceased operations on Nov 23, with Userful and Activu offering migration paths; otherwise a light day for screen processing and switching.",
+      "items": [
+        {
+          "beat": "led",
+          "brief": "Video wall processing maker Jupiter shut down Nov 23; rivals offer migration programs for stranded control-room users.",
+          "category": "LED / Processing",
+          "id": "jupiter-systems-closes-dec2026",
+          "sources": [
+            {
+              "label": "AV Network",
+              "url": "https://www.avnetwork.com/news/jupiter-systems-closes-userful-and-activu-offer-migration-programs"
+            }
+          ],
+          "status": "field",
+          "status_label": "Vendor exit",
+          "tags": [
+            "led-processing",
+            "deployment"
+          ],
+          "title": "Jupiter Systems ceases operations; Userful and Activu offer migration",
+          "vendor": "Jupiter Systems / Userful / Activu",
+          "watch": "Whether other video wall processing vendors announce competing migration offers, and what happens to Jupiter's installed-base spares.",
+          "what": "AV Network reports Jupiter Systems ceased operations on November 23 after a receivership that began in May, leaving customers without warranty or tech support. Userful (Infinity Platform) and Activu (hardware-agnostic visibility platform) have each announced programs to move Jupiter customers over.",
+          "why": "Any control room, command center or fixed video wall still running Jupiter processors now has no manufacturer support. Activu itself notes unsupported systems carry security risk, so plan a replacement path rather than waiting for a failure."
+        },
+        {
+          "beat": "cloud",
+          "brief": "MCFRC built into the X Platform SIx300 modules, due Q1 2027; customer trials under way.",
+          "category": "AV over IP",
+          "id": "appear-x-platform-mcfrc-q1-2027",
+          "sources": [
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/appear-x-platform-frame-rate-conversion/"
+            }
+          ],
+          "spec": "8 rates 23.98-60 Hz; 1080p/1080i/720p 10-bit 4:2:2; 32 ch embedded PCM; 2 HD ch per SIx300; up to 12 ch in a fully loaded X10 (1 RU)",
+          "status": "later",
+          "status_label": "Q1 2027",
+          "tags": [
+            "avoip",
+            "software"
+          ],
+          "title": "Appear X Platform adds motion-compensated frame-rate conversion",
+          "vendor": "Appear",
+          "watch": "General availability in Q1 2027 and pricing; check conversion latency before using it on live program paths.",
+          "what": "Per Pro Video Coalition, Appear is adding motion-compensated frame-rate conversion to its X Platform on SIx300 modules in the X10 or X20 chassis, covering 23.98, 24, 25, 29.97, 30, 50, 59.94 and 60 Hz. Price was not mentioned; customer proof-of-concept trials are under way.",
+          "why": "Mixed 50/60 Hz contribution and distribution feeds are a routine headache on international events; doing conversion inside the contribution/IP gateway removes a separate converter box from the chain."
+        },
+        {
+          "beat": "field",
+          "brief": "USB4 dual-slot card reader ingests CFexpress Type A and SD at the same time, $149.99.",
+          "category": "Capture",
+          "id": "owc-atlas-dual-reader-cfexpress-a-sd",
+          "sources": [
+            {
+              "label": "OWC",
+              "url": "https://www.owc.com/blog/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards-brings-full-speed-dual-ingest-to-sony-workflows"
+            }
+          ],
+          "spec": "USB4 40Gb/s; up to 1678MB/s (CFexpress A), 305MB/s (SD), 1980MB/s combined; bus-powered, fanless",
+          "status": "announced",
+          "status_label": "Pre-order",
+          "tags": [
+            "OWC",
+            "capture",
+            "storage"
+          ],
+          "title": "OWC Atlas Dual Reader for CFexpress Type A and SD",
+          "vendor": "OWC",
+          "watch": "End-of-December shipping and independent speed tests.",
+          "what": "OWC's blog post (Dec 15) lists simultaneous ingest from CFexpress Type A and SD cards over USB4 with a 0.8m cable, falling back to USB 10Gb/s on Thunderbolt 3 hosts. Pre-orders are open at $149.99 with shipping from the end of December.",
+          "why": "For Sony-based event and ENG shoots with mixed card types, one reader cuts offload time and DIT station clutter."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-16",
@@ -4426,193 +4583,6 @@
           "end": "2026-12-08",
           "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
           "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-17",
-          "end": "2026-12-17",
-          "name": "Canon Cinema EOS firmware (Japan)",
-          "note": "Multi Matrix and virtual-production lens metadata firmware for C400/C80/C50; international date not yet confirmed.",
-          "place": "Japan"
-        },
-        {
-          "date": "2026-12-18",
-          "end": "2026-12-19",
-          "name": "CFP First Round (last 12-team year)",
-          "note": "Four on-campus playoff builds; from 2027-28 the bracket doubles.",
-          "place": "On campus"
-        },
-        {
-          "date": "2026-12-18",
-          "end": "2026-12-20",
-          "name": "NHL Global Series Germany",
-          "note": "Senators vs. Blackhawks, Dec 18 and 20; on RTL in Germany.",
-          "place": "PSD Bank Dome, Düsseldorf"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-17",
-      "headline": "Riot drops JPEG XS for 1 Gbps HEVC",
-      "topline": "Riot produced the League of Legends Worlds final at Barclays Center mostly from its AWS-hosted Seattle hub, moving contribution from JPEG XS over dual 10 Gbps circuits to Sony NXL-ME80 HEVC at about 1 Gbps. Also today: the first nationwide EAS test since 2023 runs at 2:20 p.m. ET.",
-      "items": [
-        {
-          "beat": "cloud",
-          "brief": "91 contribution paths over ~1 Gbps HEVC to Seattle; 41 cameras; venue load-in cut to about a day.",
-          "id": "riot-worlds-2026-barclays-contribution-2",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/16/riot-games-continues-to-blaze-the-remote-production-trail-with-league-of-legends-worlds-grand-final-at-barclays-center/"
-            },
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/11/16/inside-riot-games-next-gen-remote-production-playbook-from-contribution-2-0-to-vertical-video-and-irl-streaming/"
-            }
-          ],
-          "spec": "Sony NXL-ME80: 3G-SDI/2110 in → 1080 HEVC ~25 Mbps, ~1 frame encode; 200 ms Brooklyn–Seattle round trip; Sony MLS-X1 panel in LA driving a Seattle node; AWS: 121 MediaConnect flows, 8 regions, 511 outputs, 16 MediaLive channels",
-          "status": "field",
-          "status_label": "Ran Nov 14",
-          "title": "LoL Worlds Grand Final: \"Contribution 2.0\" remote production",
-          "vendor": "Riot Games; Sony; Nevion; AWS; NEP",
-          "watch": "Riot plans 2110-to-the-edge flypacks with SDI mostly removed next year, and phone-based IRL co-streaming at Convergence Fest in Las Vegas in December.",
-          "what": "Riot produced the Worlds final at Barclays Center mostly from its AWS-hosted Remote Broadcast Center in Seattle, with the English TD cutting on a Sony MLS-X1 panel in LA. Contribution moved from JPEG XS over dual 10 Gbps last-mile circuits (which capped at about 30 paths) to 91 active-active HEVC paths on Sony NXL-ME80 edge processors. One leg runs on Riot Direct and the other over the open internet via VPN. The full rollout is 72 outbound and 24 return channels on Nevion.",
-          "why": "This is a working answer to the bandwidth cost of JPEG XS REMI: about a tenth of the circuit with one frame of encode, at the price of 200 ms round trip. Riot also built a 9x16 vertical world feed with no operators from the same data-center feeds, and it grew 1,600% in a year."
-        },
-        {
-          "beat": "field",
-          "brief": "First national EAS test since Oct 2023; ETRS Form Two due within 48 hours.",
-          "id": "eas-nationwide-test-2026-11-17",
-          "sources": [
-            {
-              "label": "Wiley",
-              "url": "https://www.wiley.law/alert-Nationwide-EAS-Test-Coming-November-17-2026"
-            },
-            {
-              "label": "TV Technology",
-              "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fema-outlines-expectations-for-national-eas-test"
-            }
-          ],
-          "spec": "IPAWS CAP, NPT event code, English and Spanish, about 1 minute; EAS only, no WEA",
-          "status": "field",
-          "status_label": "Today 2:20 ET",
-          "title": "Nationwide EAS test today, 2:20 p.m. ET",
-          "vendor": "FEMA / FCC",
-          "watch": "Form Two deadline Nov 19 at 2:20 p.m. ET; Form Three by Jan 4, 2027.",
-          "what": "FEMA, with the FCC, sends the nationwide EAS test through IPAWS as a CAP message using the NPT code, in English and Spanish. Over-the-air monitoring sources are the backup path. Backup date is Dec 3, 2026.",
-          "why": "If you support a station, cable headend or any facility with an ENDEC, Form Two is due by 2:20 p.m. ET Nov 19, and Form Three by Jan 4, 2027. FEMA's advice is to check the recorded MP3, not just the log line. This follows Sage's Rev 96-2 firmware for the 3644 (covered Nov 8)."
-        },
-        {
-          "beat": "led",
-          "brief": "8K processor shown with disguise IPVFC 2110 output into ROE Vanish Acoustics and Ruby RB1.5.",
-          "id": "brompton-sq200-inter-bee-2026",
-          "sources": [
-            {
-              "label": "Content+Technology",
-              "url": "https://content-technology.com/asia-pacific-news/brompton-technology-showcases-sq200/"
-            }
-          ],
-          "spec": "SQ200: dual 100G inputs, ST 2110 and IPMX, ST 2022-7, single 8K60 or 4x4K, canvas up to 64K wide/high, 33x33x33 3D LUT; backward-compatible with current receiver cards",
-          "status": "announced",
-          "status_label": "Demo Nov 18–20",
-          "title": "Tessera SQ200 fed ST 2110 from disguise GX3+ at Inter BEE",
-          "vendor": "Brompton Technology; disguise; ROE Visual; Sony",
-          "watch": "Whether Brompton names SQ200 shipping and firmware before LDI (Dec 4–8).",
-          "what": "Brompton's Inter BEE partners show an SQ200 taking up to 4K ST 2110 from a disguise GX3+ with IPVFC cards (Ark Ventures, booth 4201). Sony drives a Crystal LED VERONA virtual-production wall from a Tessera SX40 (booth 6122), and d+b audiotechnik runs a 5120x1600 VERONA array on two SX40s and four XD units.",
-          "why": "A media server to LED processor path over 2110, with no SDI or HDMI in between, is now being shown by several vendors together. That matters if you are speccing a 2110 core for an LED-heavy show. Brompton gives no shipping date or price."
-        },
-        {
-          "beat": "switching",
-          "brief": "Third-generation mid-range KAIROS mainframe: 40 outputs (up from 20), 100G IP board, JPEG XS option.",
-          "id": "panasonic-kairos-core-210",
-          "price": "Open pricing",
-          "sources": [
-            {
-              "label": "Panasonic (JP)",
-              "url": "https://news.panasonic.com/jp/press/jn261104-2"
-            },
-            {
-              "label": "PRONEWS",
-              "url": "https://en.pronews.com/events/20261104160216572.html"
-            }
-          ],
-          "spec": "5 slots, any SDI/HDMI/IP board in any slot; up to 64 inputs with 100G IP board (1080i, redundant); ~20% more video/GPU processing than Core 200; MIL-STD-810H drop/vibration tested",
-          "status": "later",
-          "status_label": "FY2026 Q4",
-          "title": "Kairos Core 210 (AT-KC210T) mainframe",
-          "vendor": "Panasonic Connect",
-          "watch": "U.S. pricing and whether the North American ship date matches Japan.",
-          "what": "Panasonic's Nov 4 Japan release sets the Core 210 and the AT-KC20M4G 100G IP I/O board for fiscal 2026 Q4, which is Jan–Mar 2027 on Panasonic's April–March year. The JPEG XS options follow in fiscal 2027 Q1. JPEG XS compresses 4K to as little as 1/20 and can be mixed with uncompressed signals to raise I/O. It is on the show floor at Inter BEE this week.",
-          "why": "Twice the outputs on a mid-range frame covers the case where KAIROS runs out of aux and multiviewer outputs. JPEG XS on the 100G board puts KAIROS into the same compressed-IP conversation as the Riot story."
-        },
-        {
-          "beat": "cloud",
-          "brief": "IP production probe now generates and monitors ProRes streams, IPMX signals and 16-channel audio.",
-          "id": "bridge-vb440-prores-ipmx",
-          "sources": [
-            {
-              "label": "TV Technology",
-              "url": "https://www.tvtechnology.com/production/postproduction/bridge-technologies-adds-apple-prores-support-to-vb440-probe"
-            }
-          ],
-          "status": "announced",
-          "status_label": "Software update",
-          "title": "VB440 adds ProRes and IPMX generation",
-          "vendor": "Bridge Technologies",
-          "watch": "Release version and whether IPMX analysis, not just generation, follows.",
-          "what": "The VB440 probe now generates and monitors Apple ProRes streams, and adds IPMX signal generation and 16-channel audio generation. It can also send placeholder streams to test latency and sync across a fabric before every device is installed.",
-          "why": "This tracks the ProRes-over-2110-22 work seen with Macnica and MLB (Nov 7). A probe that can also generate signals lets you prove an IPMX or 2110 fabric before the endpoints arrive. No version number or price was given."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-16",
-          "end": "2026-11-19",
-          "name": "SMPTE Media Technology Summit",
-          "note": "Show production runs on one Panasonic KAIROS (three operators) over Riedel MediorNet ST 2110.",
-          "place": "Pasadena"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "Nationwide EAS test",
-          "note": "2:20 p.m. ET via IPAWS (NPT code). ETRS Form Two due by 2:20 p.m. ET Nov 19; backup date Dec 3.",
-          "place": "U.S."
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-17",
-          "name": "EVS Q3 trading update",
-          "note": "Not posted on the EVS newsroom as of this morning. Watch for revised profitability guidance and XT-S timing.",
-          "place": "Online"
-        },
-        {
-          "date": "2026-11-17",
-          "end": "2026-11-28",
-          "name": "Players Era Championships (ESPN)",
-          "note": "37 games at two venues; GCV Peacock, NEP ND1 and Supershooter 8.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-11-18",
-          "end": "2026-11-20",
-          "name": "Inter BEE 2026",
-          "note": "Brompton SQ200 2110 demos; Panasonic Kairos Core 210; Hibino booth 3202 with EVS XT-VIA/LSM-VIA; AJA booth 3204.",
-          "place": "Makuhari Messe, Japan"
-        },
-        {
-          "date": "2026-11-30",
-          "end": "2026-11-30",
-          "name": "NHL Monday Night Hockey (Europe) launch",
-          "note": "11 games on RTL Nitro/RTL+, produced by Sky Sport; Predators–Senators opener.",
-          "place": "Europe / Sky Sport Unterföhring"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Last LED/processing show of the year.",
           "place": "Las Vegas"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "vendors": [
     {
       "key": "adobe",
@@ -230,6 +230,32 @@
       "owner_note": "Owner rules (OWC): pull only owc.com pages, dated, never trade coverage. Sources: blog archive, owc.com/news (press releases) and the Storage category. Tags on items: \"owcnews\" for posts from owc.com/news (pull the newest 3 each run); \"owcstorage\" for posts from the Storage category (owc.com/blog/categories/storage); \"OWC\" for posts about a specific named OWC product. An item may carry several tags. OWC blog posts about other companies' gear (cameras, apps) are not pulled. Keep this field unchanged. ALSO tag every item with topic tags from top-level \"tag_guide\" in this file (read it every run), based on what the post is about.",
       "items": [
         {
+          "id": "owc-atlas-dual-reader",
+          "beat": "field",
+          "category": "Capture",
+          "title": "OWC Atlas Dual Reader for CFexpress Type A & SD Cards",
+          "vendor": "OWC",
+          "date": "2026-12-15",
+          "when": "Dec 15, 2026",
+          "brief": "USB4 dual-slot reader ingests CFexpress Type A and SD cards at the same time, $149.99.",
+          "status_label": "Pre-order",
+          "spec": "USB4 40Gb/s; up to 1678MB/s (CFexpress A), 305MB/s (SD), 1980MB/s combined; bus-powered, fanless",
+          "tags": [
+            "OWC",
+            "capture",
+            "storage"
+          ],
+          "what": "OWC's post lists simultaneous CFexpress Type A and SD ingest over USB4 with a 0.8m cable included, falling back to USB 10Gb/s on Thunderbolt 3 hosts. Innergize mode handles card health checks and firmware updates.",
+          "why": "One reader for mixed-card Sony shoots cuts offload time at the DIT or ingest station.",
+          "watch": "Pre-orders open at $149.99; shipping from the end of December per OWC.",
+          "sources": [
+            {
+              "label": "OWC",
+              "url": "https://www.owc.com/blog/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards-brings-full-speed-dual-ingest-to-sony-workflows"
+            }
+          ]
+        },
+        {
           "id": "owc-usb4-portable-dock",
           "beat": "field",
           "category": "Connectivity",
@@ -351,37 +377,6 @@
             {
               "label": "OWC Blog",
               "url": "https://www.owc.com/blog/what-is-a-nas-and-when-does-your-creative-team-need-it"
-            }
-          ],
-          "category": "Storage"
-        },
-        {
-          "id": "owc-thunderbay-4-tb5",
-          "beat": "replay",
-          "title": "ThunderBay 4 adds Thunderbolt 5 and up to 128TB",
-          "vendor": "OWC",
-          "date": "2026-11-10",
-          "when": "Nov 10, 2026",
-          "brief": "Four-bay Thunderbolt 5 RAID enclosure, up to 128TB raw, from $549.99 empty.",
-          "spec": "Up to 1,268MB/s (HDD), 1,703MB/s (2.5-inch SATA SSD); RAID 5 default; SoftRAID 9",
-          "status_label": "Pre-order",
-          "tags": [
-            "OWC",
-            "owcstorage",
-            "owcnews",
-            "storage"
-          ],
-          "what": "OWC lists the ThunderBay 4 with a Thunderbolt 5 host port and a downstream Thunderbolt 5 port. Raw capacity is up to 128TB, about 96TB usable in the 128TB configuration before formatting. Pre-orders began Nov 10, with shipments expected the week of Nov 16, 2026.",
-          "why": "Fast local RAID for ingest, proxies and show-file archives on laptops and edit stations.",
-          "watch": "Price: $549.99 for the empty enclosure, $1,499.99 for preconfigured systems. OWC showed it at Inter BEE 2026.",
-          "sources": [
-            {
-              "label": "OWC News",
-              "url": "https://www.owc.com/news/other-world-computing-owc-upgrades-owc-thunderbay-4-with-thunderbolt-5-expands-capacity-by-33-with-options-up-to-128tb"
-            },
-            {
-              "label": "OWC",
-              "url": "https://www.owc.com/blog/new-owc-thunderbay-4-adds-thunderbolt-5-and-up-to-128tb-for-streamlined-post-production-photography-workflows"
             }
           ],
           "category": "Storage"
