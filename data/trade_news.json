@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:17:14Z",
+ "generated_at": "2026-12-18T15:50:23Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -12,6 +12,30 @@
      "url": "https://www.sportsvideo.org/2026/12/18/telos-alliance-audioshake-bring-ai-powered-real-time-source-separation-to-mxl-workflows/",
      "date": "2026-12-18",
      "relevant": true
+    },
+    {
+     "title": "Telos Alliance Releases Axia Pathfinder Core PRO Version 2.0 With Containerized Option",
+     "url": "https://www.sportsvideo.org/2026/12/18/telos-alliance-releases-axia-pathfinder-core-pro-version-2-0-with-containerized-option/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "MLS Productions To Deploy iPhone Goal Cams, AR Graphics for Apple TV Broadcast of MLS Cup",
+     "url": "https://www.sportsvideo.org/2026/12/18/mls-productions-to-deploy-iphone-goal-cams-ar-graphics-for-apple-tv-broadcast-of-mls-cup/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "BallerCam, GameChanger Improved Integration Makes Live Streaming Easier",
+     "url": "https://www.sportsvideo.org/2026/12/18/ballercam-gamechanger-improved-integration-makes-live-streaming-easier/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Heard Around SVG Summit: NHL Referees Go Digital as NBA-Tested Q5X PlayerMic X Becomes Available for Commercial Release",
+     "url": "https://www.sportsvideo.org/2026/12/18/heard-around-svg-summit-nhl-referees-go-digital-as-nba-tested-q5x-playermic-x-becomes-available-for-commercial-release/",
+     "date": "2026-12-18",
+     "relevant": false
     },
     {
      "title": "Ultra-Low–Latency Streaming Helps University of Florida’s WRUF-FM Bring Gator Fans Closer to the Action",
@@ -222,30 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/11/tagboard-adds-scheduling-for-graphics-playlists-on-fast-channels-and-iptv-screens/",
      "date": "2026-12-11",
      "relevant": false
-    },
-    {
-     "title": "IPC and Dale Pro Audio Partner To Expand Availability of One Connect Intercom",
-     "url": "https://www.sportsvideo.org/2026/12/11/ipc-and-dale-pro-audio-partner-to-expand-availability-of-one-connect-intercom/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Titans Name L-Acoustics Official Pro Audio Partner of New Nissan Stadium",
-     "url": "https://www.sportsvideo.org/2026/12/11/titans-name-l-acoustics-official-pro-audio-partner-of-new-nissan-stadium/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "SVG Digital Engagement Forum 2026: YouTube’s Adam Masterson to Discuss the Platform’s Evolving Live Sports Strategy",
-     "url": "https://www.sportsvideo.org/2026/12/11/svg-digital-engagement-forum-2026-youtubes-adam-masterson-to-discuss-the-platforms-evolving-live-sports-strategy/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Clash of Titans: Netflix To Produce Two Separate Feeds for Tyson Fury vs. Anthony Joshua in Wales",
-     "url": "https://www.sportsvideo.org/2026/12/11/clash-of-titans-netflix-to-produce-two-separate-feeds-for-tyson-fury-vs-anthony-joshua-in-wales/",
-     "date": "2026-12-11",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -261,8 +261,26 @@
    "ok": true,
    "feed_url": "https://www.tvtechnology.com/feeds.xml",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "4TheWall, BirdDog Join AIMS Alliance",
+     "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Netflix Makes Its World Cup Win Official",
+     "url": "https://www.tvtechnology.com/business/netflix-makes-its-world-cup-win-official",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Read What the FCC Commissioners Said About the Ownership Order",
+     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/read-what-the-fcc-commissioners-said-about-the-ownership-order",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "House Democrat Tells Netflix to ‘Cut The Crap,’ Commit to Free World Cup Access",
      "url": "https://www.tvtechnology.com/regulatory-legal/house-democrat-tells-netflix-to-cut-the-crap-commit-to-free-world-cup-access-cup",
@@ -484,24 +502,6 @@
      "url": "https://www.tvtechnology.com/production/remote-production/open-broadcast-systems-introduces-c-200-ultra-hevc-encoder",
      "date": "2026-12-10",
      "relevant": false
-    },
-    {
-     "title": "Fubo Launches on PlayStation 4 and 5",
-     "url": "https://www.tvtechnology.com/platform/streaming/fubo-launches-on-playstation-4-and-5",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Parks: Monthly Pay TV Spend Drops 17% Since 2022",
-     "url": "https://www.tvtechnology.com/platform/streaming/parks-monthly-pay-tv-spend-drops-17-percent-since-2022",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Stagetec Releases Version 1.1 Firmware for AXIO Stagebox",
-     "url": "https://www.tvtechnology.com/infrastructure/ip-networking/stagetec-releases-version-1-1-firmware-for-axio-stagebox",
-     "date": "2026-12-09",
-     "relevant": true
     }
    ],
    "items_in_feed": 50
@@ -512,6 +512,42 @@
    "error": null,
    "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "WMAQ Chicago To Carry Bears-Packers Christmas Game On Netflix",
+     "url": "https://tvnewscheck.com/programming/article/wmaq-chicago-to-carry-bears-packers-christmas-game-on-netflix/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Quinn Pacini Named WLNS Lansing VP-GM",
+     "url": "https://tvnewscheck.com/business/article/quinn-pacini-named-wlns-lansing-vp-gm/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Lauren Crawford Joins WSOC Charlotte after leaving KTVT Dallas",
+     "url": "https://mikemcguff.blogspot.com/2026/12/lauren-crawford-joins-wsoc-9-charlotte.html",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Radial Entertainment Launches 10 Channels On Philo",
+     "url": "https://tvnewscheck.com/programming/article/radial-entertainment-launches-10-channels-on-philo/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Gloria Morelia Leaves KRGV  News Rio Grande Valley",
+     "url": "https://mikemcguff.blogspot.com/2026/12/gloria-morelia-leaves-krgv-channel-5.html",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "VideoAmp To Measure Reach, Incremental Reach For Roblox Ads",
+     "url": "https://tvnewscheck.com/business/article/videoamp-to-measure-reach-incremental-reach-for-roblox-ads/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "Michigan Passes Bill Binding Politicians To Disclose Payments To Influencers",
      "url": "https://tvnewscheck.com/regulation/article/michigan-passes-bill-binding-politicians-to-disclose-payments-to-influencers/",
@@ -713,42 +749,6 @@
     {
      "title": "Married WCCO Anchors Leaving After 20 Years Together On Desk",
      "url": "https://www.thewrap.com/creative-content/tv-shows/married-news-anchors-amelia-santaniello-frank-vascellaro-to-depart-wcoo/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Five Things To Know About The States’ Lawsuit Against The AI Giants",
-     "url": "https://tvnewscheck.com/ai/article/five-things-to-know-about-the-states-lawsuit-against-the-ai-giants/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "LG Debuts 116-Inch Quad Color Micro RGB AI TV Ahead Of CES",
-     "url": "https://www.tvtechnology.com/platform/lg-bows-116-inch-quad-color-micro-rgb-ai-tv-ahead-of-ces",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Shadath Shahid Joins Neutrik Americas As Eastern Regional Sales Manager",
-     "url": "https://www.tvtechnology.com/business/people/shadath-shahid-joins-neutrik-americas-as-eastern-regional-sales-manager",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Ana Cabrera Joins KUSA Denver News",
-     "url": "https://tvnewscheck.com/journalism/article/ana-cabrera-joins-kusa-denver-news/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "FreeWheel Renews Monumental Sports Network Ad Deal",
-     "url": "https://tvnewscheck.com/business/article/freewheel-renews-monumental-sports-network-ad-deal/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "One Engine Room, Multiple Vehicles: How CBS News Is Rethinking Its Operational Future",
-     "url": "https://tvnewscheck.com/journalism/article/one-engine-room-multiple-vehicles-how-cbs-news-is-rethinking-its-operational-future/",
      "date": "2026-12-17",
      "relevant": false
     }
@@ -1021,7 +1021,7 @@
   "avnation.tv": {
    "ok": false,
    "feed_url": null,
-   "error": "HTTP 429",
+   "error": "URLError: <urlopen error timed out>",
    "newest_item_date": null,
    "items": []
   },
@@ -1287,8 +1287,14 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions",
+     "url": "https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "Blackmagic Camera 3.6 for iOS Adds Ambisonic Mic Support and Spatial-Audio Recording",
      "url": "https://www.provideocoalition.com/blackmagic-camera-3-6-ios-update/",
@@ -1342,12 +1348,6 @@
      "url": "https://www.provideocoalition.com/week-in-review-blackmagic-raw-6-1-kodak-microfilm/",
      "date": "2026-12-15",
      "relevant": true
-    },
-    {
-     "title": "Tool Tip Tuesday for Adobe Premiere: Color Mode Keyboard Discoveries (and a Few Remaps)",
-     "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-color-mode-keyboard-discoveries-and-a-few-remaps/",
-     "date": "2026-12-15",
-     "relevant": false
     }
    ],
    "items_in_feed": 10
