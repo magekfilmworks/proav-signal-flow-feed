@@ -1,12 +1,150 @@
 {
- "generated_at": "2026-12-17T15:52:36Z",
+ "generated_at": "2026-12-18T13:17:14Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
    "feed_url": "https://www.sportsvideo.org/feed/",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "Telos Alliance, AudioShake Bring AI-Powered Real-Time Source Separation to MXL Workflows",
+     "url": "https://www.sportsvideo.org/2026/12/18/telos-alliance-audioshake-bring-ai-powered-real-time-source-separation-to-mxl-workflows/",
+     "date": "2026-12-18",
+     "relevant": true
+    },
+    {
+     "title": "Ultra-Low–Latency Streaming Helps University of Florida’s WRUF-FM Bring Gator Fans Closer to the Action",
+     "url": "https://www.sportsvideo.org/2026/12/18/ultra-low-latency-streaming-helps-university-of-floridas-wruf-fm-bring-gator-fans-closer-to-the-action/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Brazil’s Liga Nacional de Futsal Adopts Haivision Cellular Video Transmission",
+     "url": "https://www.sportsvideo.org/2026/12/17/brazils-liga-nacional-de-futsal-adopts-haivision-cellular-video-transmission/",
+     "date": "2026-12-17",
+     "relevant": true
+    },
+    {
+     "title": "Vizrt Opens Closed Pilot of Agentic AI Tools for Live Production",
+     "url": "https://www.sportsvideo.org/2026/12/17/vizrt-opens-closed-pilot-of-agentic-ai-tools-for-live-production/",
+     "date": "2026-12-17",
+     "relevant": true
+    },
+    {
+     "title": "Hawk-Eye Innovations Names Ross Video Veteran Shawn Snider Head of Broadcast Solutions",
+     "url": "https://www.sportsvideo.org/2026/12/17/hawk-eye-innovations-names-ross-video-veteran-shawn-snider-head-of-broadcast-solutions-2/",
+     "date": "2026-12-17",
+     "relevant": true
+    },
+    {
+     "title": "Netflix Lands Exclusive U.S. Media Rights to 2030 and 2034 FIFA World Cups",
+     "url": "https://www.sportsvideo.org/2026/12/17/netflix-lands-exclusive-u-s-media-rights-to-2030-and-2034-fifa-world-cups/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "At 2026 SVG Summit, Sports-Production Industry Takes Stock of a Historic Year, Looks Ahead to 2027",
+     "url": "https://www.sportsvideo.org/2026/12/17/at-2026-svg-summit-sports-production-industry-takes-stock-of-a-historic-year-looks-ahead-to-2027/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Jordan Bazant Named Big 12 Commissioner",
+     "url": "https://www.sportsvideo.org/2026/12/17/jordan-bazant-named-big-12-commissioner/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Gravity Media Expands Support of Rolex Sydney Hobart Yacht Race",
+     "url": "https://www.sportsvideo.org/2026/12/17/gravity-media-expands-support-of-rolex-sydney-hobart-yacht-race/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "IMG, CONMEBOL Extend Digital Partnership Through 2030",
+     "url": "https://www.sportsvideo.org/2026/12/17/img-conmebol-extend-digital-partnership-through-2030/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "X Games Names Will Staeger Executive Producer of MoonPay X Games League",
+     "url": "https://www.sportsvideo.org/2026/12/17/x-games-names-will-staeger-executive-producer-of-moonpay-x-games-league/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Sphere Entertainment, Universal Announce Plans for Sphere Venue at Universal Orlando",
+     "url": "https://www.sportsvideo.org/2026/12/17/sphere-entertainment-universal-announce-plans-for-sphere-venue-at-universal-orlando/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Op-Ed: A Clip Found Is Not a Person Identified: Why SMPTE’s New Report Matters for Sports Video",
+     "url": "https://www.sportsvideo.org/2026/12/17/op-ed-a-clip-found-is-not-a-person-identified-why-smptes-new-report-matters-for-sports-video/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Broadcast Solutions Group Restructures Leadership Effective Jan. 1, 2027",
+     "url": "https://www.sportsvideo.org/2026/12/17/broadcast-solutions-group-restructures-leadership-effective-jan-1-2027/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Yahoo Sports Network to Stream International Swimming League All-Star Match Dec. 19",
+     "url": "https://www.sportsvideo.org/2026/12/17/yahoo-sports-network-to-stream-international-swimming-league-all-star-match-dec-19/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "ION Airs Inaugural Scripps Sports Women’s Basketball Showcase",
+     "url": "https://www.sportsvideo.org/2026/12/17/ion-airs-inaugural-scripps-sports-womens-basketball-showcase/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "The CW and MotoGP Announce Multi-Year Deal for Three U.S. Grand Prix Broadcasts",
+     "url": "https://www.sportsvideo.org/2026/12/17/the-cw-and-motogp-announce-multi-year-deal-for-three-u-s-grand-prix-broadcasts/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Dalet Renews ISO/IEC 27001:2022 Certification",
+     "url": "https://www.sportsvideo.org/2026/12/17/dalet-renews-iso-iec-270012022-certification/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "PSSI Global Services Names Michael Schneider Project Manager",
+     "url": "https://www.sportsvideo.org/2026/12/17/pssi-global-services-names-michael-schneider-project-manager/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Encompass Delivers Live Coverage of Pope Leo XIV’s Argentina Visit to Broadcasters Worldwide",
+     "url": "https://www.sportsvideo.org/2026/12/17/encompass-delivers-live-coverage-of-pope-leo-xivs-argentina-visit-to-broadcasters-worldwide/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Appear Adds Motion-Compensated Frame Rate Conversion to X Platform",
+     "url": "https://www.sportsvideo.org/2026/12/17/appear-adds-motion-compensated-frame-rate-conversion-to-x-platform/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Barker Road Methodist Church Uses Sennheiser Spectera to Connect Multi-Site Worship",
+     "url": "https://www.sportsvideo.org/2026/12/17/barker-road-methodist-church-uses-sennheiser-spectera-to-connect-multi-site-worship/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "MTVG Returns as LOVB Production Partner for 2026-27 Season",
+     "url": "https://www.sportsvideo.org/2026/12/17/mtvg-returns-as-lovb-production-partner-for-2026-27-season/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
     {
      "title": "SVG Students To Watch: Noah Klosterman, University of Iowa",
      "url": "https://www.sportsvideo.org/2026/12/17/svg-students-to-watch-noah-klosterman-university-of-iowa/",
@@ -108,144 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/11/clash-of-titans-netflix-to-produce-two-separate-feeds-for-tyson-fury-vs-anthony-joshua-in-wales/",
      "date": "2026-12-11",
      "relevant": false
-    },
-    {
-     "title": "EZDRM Named to 2026 Streaming Media Top 100",
-     "url": "https://www.sportsvideo.org/2026/12/11/ezdrm-named-to-2026-streaming-media-top-100/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "SVG GameDay, Ep. 43: 3 Point Productions’ Matt Heuer — An Ace in the Storm",
-     "url": "https://www.sportsvideo.org/2026/12/11/svg-gameday-ep-43-3-point-productions-matt-heuer-an-ace-in-the-storm/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Open Broadcast Systems Launches C-200 Ultra HEVC Contribution Encoder",
-     "url": "https://www.sportsvideo.org/2026/12/11/open-broadcast-systems-launches-c-200-ultra-hevc-contribution-encoder/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Fubo Launches on PlayStation 5 and PlayStation 4 in the U.S.",
-     "url": "https://www.sportsvideo.org/2026/12/11/fubo-launches-on-playstation-5-and-playstation-4-in-the-u-s/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "TikTok Returns as FIFA Preferred Platform for 2027 Women’s World Cup",
-     "url": "https://www.sportsvideo.org/2026/12/11/tiktok-returns-as-fifa-preferred-platform-for-2027-womens-world-cup/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Yahoo Sports Network to Stream One Major League Rugby Match Each Saturday",
-     "url": "https://www.sportsvideo.org/2026/12/11/yahoo-sports-network-to-stream-one-major-league-rugby-match-each-saturday/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Beyond Flexibility: NEP on What Software-Defined Production Needs to Deliver",
-     "url": "https://www.svgeurope.org/blog/headlines/beyond-flexibility-nep-on-what-software-defined-production-needs-to-deliver/#new_tab",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "SVG Summit 2026 Preview: Audio Production and Distribution Workshop Tackles AI, Next-Gen Audio, and Virtualized Workflows",
-     "url": "https://www.sportsvideo.org/2026/12/11/svg-summit-2026-preview-audio-production-and-distribution-workshop-tackles-ai-next-gen-audio-and-virtualized-workflows/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "At the National Finals Rodeo, Cowboy+ Unifies Citywide Production With Centralized, Cloud, REMI Workflows",
-     "url": "https://www.sportsvideo.org/2026/12/10/at-the-national-finals-rodeo-cowboy-unifies-citywide-production-with-centralized-cloud-remi-workflows/",
-     "date": "2026-12-10",
-     "relevant": true
-    },
-    {
-     "title": "Telos Alliance Integrates AudioShake Dialogue RT Source Separation Into MXL Library",
-     "url": "https://www.sportsvideo.org/2026/12/10/telos-alliance-integrates-audioshake-dialogue-rt-source-separation-into-mxl-library/",
-     "date": "2026-12-10",
-     "relevant": true
-    },
-    {
-     "title": "SBS Uses AJA BRIDGE LIVE for SRT Backup at Asian Games Aichi-Nagoya",
-     "url": "https://www.sportsvideo.org/2026/12/10/sbs-uses-aja-bridge-live-for-srt-backup-at-asian-games-aichi-nagoya/",
-     "date": "2026-12-10",
-     "relevant": true
-    },
-    {
-     "title": "2026 Sports Broadcasting Hall of Fame: Jim Eady, the Engineer Who Brings the Circus to Town",
-     "url": "https://www.sportsvideo.org/2026/12/10/jim-eady-the-engineer-who-brings-the-circus-to-town/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Could Sports-Related Hand Signals Make a Difference in Space Communications?",
-     "url": "https://www.sportsvideo.org/2026/12/10/could-tv-hand-signals-make-a-difference-in-space-communications/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Op-Ed: One Game, Too Many Workflows: The New Playbook for Sports Production",
-     "url": "https://www.sportsvideo.org/2026/12/10/op-ed-one-game-too-many-workflows-the-new-playbook-for-sports-production/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "SVG New Sponsor Spotlight: LBISat’s Bobby Stevens on C-Band Disruption, Ku-Band Migration, and LEO’s Growing Role in Live Sports",
-     "url": "https://www.sportsvideo.org/2026/12/10/svg-new-sponsor-spotlight-lbisats-bobby-stevens-on-c-band-disruption-ku-band-migration-and-leos-growing-role-in-live-sports/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "American Conference Builds Network-Level Production Model for Its College-Football Coverage",
-     "url": "https://www.sportsvideo.org/2026/12/10/american-conference-builds-network-level-production-model-for-its-college-football-coverage/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "From Digital Abundance to Digital Judgement: IMG’s Lewis Wiltshire on Trust, Builders and YouTube’s Dominance",
-     "url": "https://www.svgeurope.org/blog/headlines/from-digital-abundance-to-digital-judgement-imgs-lewis-wiltshire-on-trust-builders-and-youtubes-dominance/#new_tab",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Op-Ed: For Broadcasters, the Big Game’s Nail-Biting Moment Isn’t What You Think…",
-     "url": "https://www.sportsvideo.org/2026/12/10/for-broadcasters-the-big-games-nail-biting-moment-isnt-what-you-think/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Op-Ed: The Joe Montana Audio Processing Ideology",
-     "url": "https://www.sportsvideo.org/2026/12/10/the-joe-montana-audio-processing-ideology/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "ESPN to Carry 35 LOVB Matches as League Releases 2027 Schedule",
-     "url": "https://www.sportsvideo.org/2026/12/10/espn-to-carry-35-lovb-matches-as-league-releases-2027-schedule/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "LOVB Announces 2027 Broadcast Lineup With USA Sports, ESPN and Yahoo Sports",
-     "url": "https://www.sportsvideo.org/2026/12/10/lovb-announces-2027-broadcast-lineup-with-usa-sports-espn-and-yahoo-sports/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "Yahoo Sports Network Adds 34 LOVB Matches",
-     "url": "https://www.sportsvideo.org/2026/12/10/yahoo-sports-network-adds-34-lovb-matches/",
-     "date": "2026-12-10",
-     "relevant": false
-    },
-    {
-     "title": "ACC Premieres “All Eyes,” a Scripted Vertical Series for Social Media",
-     "url": "https://www.sportsvideo.org/2026/12/10/acc-premieres-all-eyes-a-scripted-vertical-series-for-social-media/",
-     "date": "2026-12-10",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -263,6 +263,30 @@
    "error": null,
    "newest_item_date": "2026-12-17",
    "items": [
+    {
+     "title": "House Democrat Tells Netflix to ‘Cut The Crap,’ Commit to Free World Cup Access",
+     "url": "https://www.tvtechnology.com/regulatory-legal/house-democrat-tells-netflix-to-cut-the-crap-commit-to-free-world-cup-access-cup",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Gray Media, Sinclair to Swap Stations in 6 Markets",
+     "url": "https://www.tvtechnology.com/business/gray-media-sinclair-to-swap-stations-in-6-markets",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Christmas Tops All Other Days for Heaviest SVOD Viewing, Says Digital i",
+     "url": "https://www.tvtechnology.com/platform/streaming/christmas-tops-all-other-days-for-heaviest-svod-viewing-says-digital-i",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "FCC Revises Local TV and Radio Ownership Rules",
+     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-revises-local-tv-and-radio-ownership-rules",
+     "date": "2026-12-17",
+     "relevant": false
+    },
     {
      "title": "California Awards Tax Credit to 11 TV Projects",
      "url": "https://www.tvtechnology.com/regulatory-legal/california-awards-tax-credit-to-11-tv-projects",
@@ -478,30 +502,6 @@
      "url": "https://www.tvtechnology.com/infrastructure/ip-networking/stagetec-releases-version-1-1-firmware-for-axio-stagebox",
      "date": "2026-12-09",
      "relevant": true
-    },
-    {
-     "title": "Conservative Advocates Urge FCC to Clear Way for 3.0 Transition",
-     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/conservative-advocates-urge-fcc-to-clear-way-for-3-0-transition",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "Cox Media Group Names Tom Cox President and CEO",
-     "url": "https://www.tvtechnology.com/business/people/cox-media-group-names-tom-cox-president-and-ceo",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "C-SPAN Receives $4.8 Million Lilly Endowment Grant",
-     "url": "https://www.tvtechnology.com/business/c-span-receives-usd4-8-million-lilly-endowment-grant",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "NAB Urges Changes to FCC’s Broadcast Ownership Rule Proposal",
-     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/nab-urges-changes-to-fccs-ownership-rule-proposal",
-     "date": "2026-12-09",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -510,8 +510,158 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "Michigan Passes Bill Binding Politicians To Disclose Payments To Influencers",
+     "url": "https://tvnewscheck.com/regulation/article/michigan-passes-bill-binding-politicians-to-disclose-payments-to-influencers/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Michael Jordan Started A TV Arms Race. The Stockpiles Are Shrinking",
+     "url": "https://tvnewscheck.com/programming/article/michael-jordan-started-a-tv-arms-race-the-stockpiles-are-shrinking/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Netflix Announces FIFA Men’s World Cup Deal; 2030 & 2034 Tournaments To Stream On All Subscriber Tiers In U.S.",
+     "url": "https://tvnewscheck.com/programming/article/netflix-announces-fifa-mens-world-cup-deal-2030-2034-tournaments-to-stream-on-all-subscriber-tiers-in-u-s/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+     "url": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?edition=144777",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Anime Was Worth $5 Billion To Netflix In 2025, Matching More Than A Third Of Its Revenue Growth",
+     "url": "https://tvnewscheck.com/business/article/anime-was-worth-5-billion-to-netflix-in-2025-matching-more-than-a-third-of-its-revenue-growth/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Hans Beimler, Writer-Producer On ‘Star Trek: The Next Generation’ & ‘Deep Space Nine,’ Dies At 73",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/hans-beimler-dead-star-trek-next-generation-deep-space-nine-1236779480/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Streaming Ratings: ‘The Hunting Wives’ Gets Back On Top",
+     "url": "https://tvnewscheck.com/programming/article/streaming-ratings-the-hunting-wives-gets-back-on-top/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "House Democrat Tells Netflix To ‘Cut The Crap,’ Commit To Free World Cup Access",
+     "url": "https://tvnewscheck.com/programming/article/house-democrat-tells-netflix-to-cut-the-crap-commit-to-free-world-cup-access/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "KDFW News Director Bruce Smith To Retire Next March",
+     "url": "https://tvnewscheck.com/journalism/article/kdfw-news-director-bruce-smith-to-retire-next-march/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Jessica Cha Joins WFAA Dallas News",
+     "url": "https://mikemcguff.blogspot.com/2026/12/jessica-cha-joins-wfaa-8-dfw.html",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "You Have Three Seconds: How CNN & NBCUniversal Are Rewriting The Rules Of Vertical Video",
+     "url": "https://tvnewscheck.com/journalism/article/you-have-three-seconds-how-cnn-nbcuniversal-are-rewriting-the-rules-of-vertical-video/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Vertical Video, Digital Twins & AI Graphics: Journalists Chart A New Path For News Storytelling",
+     "url": "https://tvnewscheck.com/journalism/article/vertical-video-digital-twins-ai-graphics-journalists-chart-a-new-path-for-news-storytelling/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Cable Giant Optimum Files For Chapter 11 Bankruptcy",
+     "url": "https://tvnewscheck.com/business/article/cable-giant-optimum-files-for-chapter-11-bankruptcy/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Fox Finishes Fall Up 10% In Total Viewers, Anchored By Series Highs For ‘Animal Control’ & ‘Best Medicine’",
+     "url": "https://tvnewscheck.com/programming/article/fox-finishes-fall-up-10-in-total-viewers-anchored-by-series-highs-for-animal-control-best-medicine/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Trey Gowdy, Greg Gutfeld Get New Hours In Fox News Weekend Revamp",
+     "url": "https://tvnewscheck.com/journalism/article/trey-gowdy-greg-gutfeld-get-new-hours-in-fox-news-weekend-revamp/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Magnite In Pact To Sell Programmatic Access To NBCUniversal Live Ad Inventory",
+     "url": "https://tvnewscheck.com/business/article/magnite-in-pact-to-sell-programmatic-access-to-nbcuniversal-live-ad-inventory/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "‘We Ran Out of Time’: Hollywood’s Federal Film & TV Tax Credit Hopes Dashed This Year",
+     "url": "https://tvnewscheck.com/business/article/we-ran-out-of-time-hollywoods-federal-film-tv-tax-credit-hopes-dashed-this-year/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "‘Chad Powers’ Renewed For Third & Final Season At Hulu",
+     "url": "https://tvnewscheck.com/programming/article/chad-powers-renewed-for-third-final-season-at-hulu/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies At 87",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Christmas Tops All Other Days For Heaviest SVOD Viewing, Says Digital i",
+     "url": "https://tvnewscheck.com/programming/article/christmas-tops-all-other-days-for-heaviest-svod-viewing-says-digital-i/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "FCC Revises Local TV & Radio Ownership Rules",
+     "url": "https://tvnewscheck.com/regulation/article/fcc-revises-local-tv-radio-ownership-rules/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Canela Media, Toyota Launch First Custom Micro-Series",
+     "url": "https://tvnewscheck.com/programming/article/canela-media-toyota-launch-first-custom-micro-series/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Jennifer Hansen Named GM Of WBRC, WABM Birmingham",
+     "url": "https://tvnewscheck.com/business/article/jennifer-hansen-named-gm-of-wbrc-wabm-birmingham/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "FCC Launches Proceeding To Prepare 7 GHz Band For Auction",
+     "url": "https://tvnewscheck.com/regulation/article/fcc-launches-proceeding-to-prepare-7-ghz-band-for-auction/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "Asharq News Uses Saga For Emergency Broadcast Operations",
+     "url": "https://tvnewscheck.com/tech/article/asharq-news-uses-saga-for-emergency-broadcast-operations/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
     {
      "title": "Gray, Sinclair Swap TV Stations In Six-Market Deal",
      "url": "https://tvnewscheck.com/business/article/gray-sinclair-swap-tv-stations-in-six-market-deal/",
@@ -601,156 +751,6 @@
      "url": "https://tvnewscheck.com/journalism/article/one-engine-room-multiple-vehicles-how-cbs-news-is-rethinking-its-operational-future/",
      "date": "2026-12-17",
      "relevant": false
-    },
-    {
-     "title": "From Storycentric To Agent-Ready: Charting The Newsroom’s Next Chapter",
-     "url": "https://tvnewscheck.com/journalism/article/from-storycentric-to-agent-ready-charting-the-newsrooms-next-chapter/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Fox Creator Studios Adds Four Brands To Five Creator-Led Shows",
-     "url": "https://tvnewscheck.com/business/article/fox-creator-studios-adds-four-brands-to-five-creator-led-shows/",
-     "date": "2026-12-16",
-     "relevant": true
-    },
-    {
-     "title": "‘Jimmy Kimmel Live!’ Renewed For One More Season At ABC, Summer Hosts Cut",
-     "url": "https://tvnewscheck.com/programming/article/jimmy-kimmel-live-renewed-for-one-more-season-at-abc-summer-hosts-cut/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "KTRK Reporter Sexually Assaulted During Jog, Shares Photo Of Attacker",
-     "url": "https://newsblues.com/2026/12/16/texas-tv-reporter-sexually-assaulted-during-jog-shares-photo-of-attacker/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Universal Television Alternative Studio President Toby Gorman Exiting",
-     "url": "https://tvnewscheck.com/business/article/universal-television-alternative-studio-president-toby-gorman-exiting/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Elaine Heffner Dies At 98. She Saved A TV Show When The Host, Her Husband, Died",
-     "url": "https://www.nytimes.com/2026/12/16/nyregion/elaine-heffner-dead.html",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "TikTok Releases Campaign Assistant For Advertisers, Creators",
-     "url": "https://tvnewscheck.com/business/article/tiktok-releases-campaign-assistant-for-advertisers-creators/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "NBCUniversal Unveils Ad Innovations Focused On Fandom & Live Events, Touts YouTube Team-Up",
-     "url": "https://tvnewscheck.com/business/article/nbcuniversal-unveils-ad-innovations-focused-on-fandom-live-events-touts-youtube-team-up/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Charles Rivkin To Remain Hollywood’s Top Lobbyist For Two More Years At MPA",
-     "url": "https://tvnewscheck.com/business/article/charles-rivkin-to-remain-hollywoods-top-lobbyist-for-two-more-years-at-mpa/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Choice Paralysis: Viewers Overwhelmed By TV Options, May Choose Nothing",
-     "url": "https://tvnewscheck.com/business/article/choice-paralysis-viewers-overwhelmed-by-tv-options-may-choose-nothing/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "‘Stick’ Renewed By Apple TV For Season 3",
-     "url": "https://tvnewscheck.com/programming/article/stick-renewed-by-apple-tv-for-season-3/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "‘South Park’ Fires ‘America,’ Reverts To Original Name",
-     "url": "https://tvnewscheck.com/programming/article/south-park-fires-america-reverts-to-original-name/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "‘I Love Lucy’ Celebrates Its 75th Birthday With A CBS Special, 2 Episodes And, Of Course, Chocolate",
-     "url": "https://tvnewscheck.com/programming/article/i-love-lucy-celebrates-its-75th-birthday-with-a-cbs-special-2-episodes-and-of-course-chocolate/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "HBCU GO Sets Jan. 2 SWAC Basketball Tipoff",
-     "url": "https://tvnewscheck.com/programming/article/hbcu-go-sets-jan-2-swac-basketball-tipoff/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Google To Pay $1B To Settle FTC Claims, Give Students AI-Free Search",
-     "url": "https://tvnewscheck.com/regulation/article/google-to-pay-1b-to-settle-ftc-claims-give-students-ai-free-search/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Broadcast Solutions Restructures Leadership For 2027",
-     "url": "https://tvnewscheck.com/tech/article/broadcast-solutions-restructures-leadership-for-2027/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Dalet Renews ISO 27001 Certification",
-     "url": "https://tvnewscheck.com/tech/article/dalet-renews-iso-27001-certification/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Axia Pathfinder Core PRO Version 2.0 Adds Containerized Release",
-     "url": "https://tvnewscheck.com/tech/article/axia-pathfinder-core-pro-version-2-0-adds-containerized-release/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Latino Public Broadcasting Rebrands As Latino Public Media",
-     "url": "https://tvnewscheck.com/programming/article/latino-public-broadcasting-rebrands-as-latino-public-media/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Bundle Up Philly Returns To Help Greater Philadelphia Families",
-     "url": "https://tvnewscheck.com/promotion/article/bundle-up-philly-returns-to-help-greater-philadelphia-families/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Four Nashville Predators Games To Air On WTVF",
-     "url": "https://tvnewscheck.com/programming/article/four-nashville-predators-games-to-air-on-wtvf/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "CBS Bay Area To Televise 24 Sea Lions Games on KPIX+",
-     "url": "https://tvnewscheck.com/programming/article/cbs-bay-area-to-televise-24-sea-lions-games-on-kpix/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Radial Entertainment Adds New Factual Series To U.S. Slate",
-     "url": "https://tvnewscheck.com/programming/article/radial-entertainment-adds-new-factual-series-to-u-s-slate/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "OpenGlass Appoints Bill Condon As First Chief Revenue Officer",
-     "url": "https://tvnewscheck.com/business/article/openglass-appoints-bill-condon-as-first-chief-revenue-officer/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Blue Ant Launches History + Warfare FAST Channel On Prime Video in U.S.",
-     "url": "https://tvnewscheck.com/programming/article/blue-ant-launches-history-warfare-fast-channel-on-prime-video-in-u-s/",
-     "date": "2026-12-16",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -773,8 +773,38 @@
    "ok": true,
    "feed_url": "https://www.avnetwork.com/rss",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "SCN Stocking Stuffers: Cobalt SAPPHIRE BBG-2110 Mini Converters",
+     "url": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cobalt-sapphire-bbg-2110-mini-converters",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "SunExpress Airlines Integrated Ops Control Center Relies on Extron NAV Systems",
+     "url": "https://www.avnetwork.com/news/sunexpress-airlines-integrated-ops-control-center-relies-on-extron-nav-systems",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Lectrosonics Introduces the L1 Sub-Miniature Lavalier",
+     "url": "https://www.avnetwork.com/news/lectrosonics-introduces-the-l1-sub-miniature-lavalier",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Anchor Up! iconic Lubbers Stadium Gets Largest Videoboard in DII Football",
+     "url": "https://www.avnetwork.com/news/anchor-up-iconic-lubbers-stadium-gets-largest-videoboard-in-dii-football",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Viewpoint: Global Integrators Can Embrace New Roles in 2027",
+     "url": "https://www.avnetwork.com/news/viewpoint-global-integrators-can-embrace-new-roles-in-2027",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "Broad Street Ballet: Nanolumens Illuminates Philadelphia Ballet",
      "url": "https://www.avnetwork.com/news/broad-street-ballet-nanolumens-illuminates-philadelphia-ballet",
@@ -984,36 +1014,6 @@
      "url": "https://www.avnetwork.com/news/executive-q-and-a-prioritizing-the-portfolio",
      "date": "2026-12-10",
      "relevant": false
-    },
-    {
-     "title": "Every Night Lights? Odessa Permian High School Enhances Auditorium with 22x39 SNA Displays Video Wall",
-     "url": "https://www.avnetwork.com/news/every-night-lights-odessa-permian-high-school-enhances-auditorium-with-22x39-sna-displays-video-wall",
-     "date": "2026-12-09",
-     "relevant": true
-    },
-    {
-     "title": "MultiDyne Acquires SlideKamera and Names New CTO",
-     "url": "https://www.avnetwork.com/news/multidyne-acquires-slidemakera-and-names-new-cto",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "Here's How Extron Helps Enable Real-Time Surgical Education",
-     "url": "https://www.avnetwork.com/news/heres-how-extron-helps-enable-real-time-surgical-education",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "SCN Stocking Stuffers: ViewSonic WPD-900 Wireless Screen Casting Kit",
-     "url": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-viewsonic-wpd-900-wireless-screen-casting-kit",
-     "date": "2026-12-09",
-     "relevant": false
-    },
-    {
-     "title": "Trends 2027: An Uneven Outlook",
-     "url": "https://www.avnetwork.com/news/trends-2027-an-uneven-outlook",
-     "date": "2026-12-09",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -1029,8 +1029,56 @@
    "ok": true,
    "feed_url": "https://www.digitalavmagazine.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "‘The Snowman’ cautiva al público londinense con efectos escénicos en tiempo real gracias a Disguise",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/disguise-ex-2c-muneco-nieve-peacock-theatre/",
+     "date": "2026-12-18",
+     "relevant": true
+    },
+    {
+     "title": "Las pantallas Sony Bravia Professional dan forma a la ‘A New Sport Language’ en París",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/sony-bravia-new-sport-language-paris-exposicion/",
+     "date": "2026-12-18",
+     "relevant": true
+    },
+    {
+     "title": "QuickLink amplía con StudioPro AiCL el control inteligente y la automatización de producciones en directo",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/quicklink-studiopro-aicl-control-inteligente-automatizacion-produccion/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "La Serie SL de d&b audiotechnik acompaña la gira europea de Romeo Santos y Prince Royce",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/db-audiotechnik-romeo-santos-prince-royce-gira-serie-sl/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Hyperquake diseña la llegada, el paisaje sonoro y el portal de despedida del Microsoft Experience Center One",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/hyperquake-microsoft-experience-center-one-redmond/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Displayce pone sus agentes de IA para DOOH al alcance de CTV, redes sociales y retail media",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/displayce-dooh-agentic-suite-plataformas-ad-tech/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "La MTSU renueva su Esports Level Up Arena con un sistema AV-over-IP de Extron integrado por AVDG",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/avdg-mtsu-esports-extron-nav/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "De un banco a un teatro: WSDG firma el diseño acústico del nuevo Strongbox Theater",
+     "url": "https://www.digitalavmagazine.com/2026/12/18/wsdg-strongbox-theater-diseno-acustico/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "La gira “The Lucky Me” de Hilary Duff adapta sus efectos visuales de salas a pabellones con Brompton",
      "url": "https://www.digitalavmagazine.com/2026/12/17/brompton-tessera-gira-hilary-duff/",
@@ -1086,12 +1134,6 @@
      "relevant": true
     },
     {
-     "title": "Axion Displays debutará en ISE 2027 con tres nuevos proyectores de Digital Projection",
-     "url": "https://www.digitalavmagazine.com/2026/12/16/axion-displays-digital-projection-ise-2027/",
-     "date": "2026-12-16",
-     "relevant": true
-    },
-    {
      "title": "Vitec y Datapath, juntos por primera vez en ISE 2027",
      "url": "https://www.digitalavmagazine.com/2026/12/16/vitec-datapath-ise-2027-salas-control/",
      "date": "2026-12-16",
@@ -1108,48 +1150,6 @@
      "url": "https://www.digitalavmagazine.com/2026/12/16/adam-hall-group-ise-2027-ld-systems-cameo/",
      "date": "2026-12-16",
      "relevant": false
-    },
-    {
-     "title": "La SL-Series de d&b audiotechnik llega a Brooklyn Pacha, nuevo club cubierto en Nueva York",
-     "url": "https://www.digitalavmagazine.com/2026/12/16/db-sl-series-brooklyn-pacha/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Producción audiovisual y cocina propia: así es Teatro Goya GastroHub, el espacio para eventos de El Hervidero",
-     "url": "https://www.digitalavmagazine.com/2026/12/16/teatro-goya-gastrohub-eventos-corporativos-mercamadrid/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "El Teatro Nacional de Tailandia confía por primera vez en Robert Juliat para su renovación lumínica",
-     "url": "https://www.digitalavmagazine.com/2026/12/16/robert-juliat-teatro-nacional-tailandia-led/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "ISE 2027 desgrana su programa de contenidos, con seis grandes bloques temáticos y tres summits",
-     "url": "https://www.digitalavmagazine.com/2026/12/15/ise-2027-programa-contenidos-megatendencias-cumbres/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "YB Bowl: una cúpula para experiencias inmersivas con sello español",
-     "url": "https://www.digitalavmagazine.com/2026/12/15/yb-bowl-cupula-inmersiva-inetum/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Menús, precios y campañas en remoto: así gestiona Sana Mediterranean sus pantallas con Fusion Signage",
-     "url": "https://www.digitalavmagazine.com/2026/12/15/fusion-signage-sana-mediterranean-senalizacion-digital-sidney/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Karnivool lleva 15 mezclas estéreo de monitorización a su gira con Sennheiser Spectera",
-     "url": "https://www.digitalavmagazine.com/2026/12/15/sennheiser-spectera-karnivool-gira/",
-     "date": "2026-12-15",
-     "relevant": false
     }
    ],
    "items_in_feed": 20
@@ -1158,13 +1158,43 @@
    "ok": true,
    "feed_url": "https://www.installation-international.com/feed",
    "error": null,
-   "newest_item_date": "2026-12-17",
+   "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "Sony brings all-in-one dvLED into Crestron ecosystem",
+     "url": "https://www.installation-international.com/technology/displays-signage/sony-brings-all-in-one-dvled-into-crestron-ecosystem",
+     "date": "2026-12-18",
+     "relevant": true
+    },
+    {
+     "title": "L-Acoustics rig handles Villa Park matchdays and gigs",
+     "url": "https://www.installation-international.com/case-studies/l-acoustics-arrays-pivot-between-matchdays-and-gigs-at-villa-park",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "WolfVision to unveil compact wireless presentation unit",
+     "url": "https://www.installation-international.com/business/ise-2027/wolfvision-to-unveil-new-wireless-presentation-range",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Powersoft and K-array sign private jet Dolby Atmos deal",
+     "url": "https://www.installation-international.com/technology/audio/powersoft-and-k-array-sign-private-jet-dolby-atmos-deal",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "ROE Visual screens feature in Dutch news studio revamp",
      "url": "https://www.installation-international.com/case-studies/roe-visual-screens-feature-in-dutch-news-studio-revamp",
      "date": "2026-12-17",
      "relevant": true
+    },
+    {
+     "title": "Kinly promotes head of UK and EMEA operations to COO",
+     "url": "https://www.installation-international.com/people/kinly-promotes-uk-and-emea-operations-head-to-coo",
+     "date": "2026-12-17",
+     "relevant": false
     },
     {
      "title": "Uniguest IPTV platform spans 1,800 stadium displays",
@@ -1249,36 +1279,6 @@
      "url": "https://www.installation-international.com/business/ise-2027/beyond-match-day-crestron-and-fc-barcelona-to-deliver-ise-partner-keynote",
      "date": "2026-12-15",
      "relevant": false
-    },
-    {
-     "title": "ISE 2027: New opportunities as technology worlds unite",
-     "url": "https://www.installation-international.com/business/ise-2027/ise-2027-new-opportunities-as-technology-worlds-unite",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "EET Group acquires German distributor Xortec",
-     "url": "https://www.installation-international.com/business/acquisitions/eet-group-acquires-german-distributor-xortec",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "L-Acoustics audio isolates The Weeknd’s live vocals",
-     "url": "https://www.installation-international.com/case-studies/l-acoustics-audio-isolates-the-weeknds-live-vocals",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Jabra adds heads of Personal Audio and Meeting Spaces",
-     "url": "https://www.installation-international.com/people/jabra-adds-heads-of-personal-audio-and-meeting-spaces",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Production Futures brings youth campaign to the Fira",
-     "url": "https://www.installation-international.com/business/ise-2027/production-futures-brings-youth-campaign-to-the-fira",
-     "date": "2026-12-15",
-     "relevant": false
     }
    ],
    "items_in_feed": 20
@@ -1294,6 +1294,18 @@
      "url": "https://www.provideocoalition.com/blackmagic-camera-3-6-ios-update/",
      "date": "2026-12-17",
      "relevant": true
+    },
+    {
+     "title": "Hasselblad Announces the XCD 1,7/65E, Its First XCD Exclusive Prime",
+     "url": "https://www.provideocoalition.com/hasselblad-xcd-1-7-65e-lens-announced/",
+     "date": "2026-12-17",
+     "relevant": false
+    },
+    {
+     "title": "ARRI LPS-1 SUP 1.6.0 Adds TSL Tally Over TCP/IP",
+     "url": "https://www.provideocoalition.com/arri-lps-1-sup-1-6-0-update/",
+     "date": "2026-12-17",
+     "relevant": false
     },
     {
      "title": "House Democrats Release AI Bill of Rights Ahead of 120th Congress",
@@ -1334,18 +1346,6 @@
     {
      "title": "Tool Tip Tuesday for Adobe Premiere: Color Mode Keyboard Discoveries (and a Few Remaps)",
      "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-color-mode-keyboard-discoveries-and-a-few-remaps/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Appear Adds Motion-Compensated Frame-Rate Conversion to X Platform",
-     "url": "https://www.provideocoalition.com/appear-x-platform-frame-rate-conversion/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Insta360 announces Toast, a six-color E-Ink photo display, for $74.99",
-     "url": "https://www.provideocoalition.com/insta360-toast-price-specs-battery-life/",
      "date": "2026-12-15",
      "relevant": false
     }
