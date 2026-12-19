@@ -1,6 +1,178 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "issues": [
+  {
+   "kind": "daily",
+   "date": "2026-12-19",
+   "headline": "Quiet day: ARRI LPS-1 update, AIMS grows",
+   "topline": "Quiet Saturday for screen processing and switching; the verifiable news is ARRI's LPS-1 SUP 1.6.0 adding TSL tally over TCP/IP for ALEXA 35 Live multicam, and 4TheWall and BirdDog joining AIMS.",
+   "items": [
+    {
+     "beat": "field",
+     "brief": "Software update for the ALEXA 35 Live fiber system adds IP tally and new monitoring meters.",
+     "category": "Cameras",
+     "id": "arri-lps1-sup-1-6-0-dec2026",
+     "sources": [
+      {
+       "label": "ProVideo Coalition",
+       "url": "https://www.provideocoalition.com/arri-lps-1-sup-1-6-0-update/"
+      },
+      {
+       "label": "Newsshooter",
+       "url": "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0/"
+      },
+      {
+       "label": "ARRI (download page, linked by both articles; not opened)",
+       "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/software-and-firmware-updates-for-live-production-system-lps-1"
+      }
+     ],
+     "spec": "TSL tally over TCP/IP; audio and intercom input meters; fiber power meters; FCA SDI out mirrors SDI 1 on external power",
+     "status": "ship",
+     "status_label": "SUP 1.6.0",
+     "tags": [
+      "arri",
+      "lps-1",
+      "tally",
+      "alexa35live"
+     ],
+     "title": "ARRI LPS-1 SUP 1.6.0 adds TSL tally over TCP/IP",
+     "vendor": "ARRI",
+     "watch": "Whether ARRI publishes release notes on its own LPS-1 update page; the page was not opened for this entry.",
+     "what": "ProVideo Coalition (Dec 17) reports SUP 1.6.0 for the LPS-1 Live Production System (Fiber Base Station and Fiber Camera Adaptor for ALEXA 35 Live Multicam) adds TSL tally over TCP/IP. It also adds audio and intercom level meters and fiber power meters in the web UI. With external power, the FCA's SDI output becomes active and mirrors the camera's SDI 1, and fan speed is sensor-controlled. FCA and FBS logs are now text files bundled in one .zip. It is said to work with all LPS-1 systems.",
+     "why": "TSL over TCP/IP lets the multicam fiber chain talk tally to third-party switchers and multiviewers without extra converters. Fiber power meters and readable logs speed up diagnosing a bad cable run on a show."
+    },
+    {
+     "beat": "cloud",
+     "brief": "Two more vendors join the IPMX and ST 2110 alliance, one from video walls, one from IP cameras.",
+     "category": "Standards",
+     "id": "aims-4thewall-birddog-dec2026",
+     "sources": [
+      {
+       "label": "TV Technology",
+       "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance"
+      }
+     ],
+     "status": "field",
+     "status_label": "Membership",
+     "tags": [
+      "ipmx",
+      "st2110",
+      "aims"
+     ],
+     "title": "4TheWall and BirdDog join AIMS",
+     "vendor": "AIMS, 4TheWall, BirdDog",
+     "watch": "Whether either vendor announces IPMX or ST 2110 product support, for example around ISE 2027.",
+     "what": "TV Tech (Dec 18) reports the Alliance for IP Media Solutions has added 4TheWall (command-and-control hardware and software with LED/LCD displays, video wall management, AV-over-IP and IP KVM) and BirdDog (IP-based PTZ and fixed cameras and connected-workflow gear). AIMS's Andrew Starks says they help build an IPMX ecosystem across the AV signal chain.",
+     "why": "Video wall and IP camera vendors in AIMS suggests IPMX interop will reach the display and camera ends of a venue chain, not just encoders and switches. Membership alone does not mean shipping IPMX products."
+    },
+    {
+     "beat": "led",
+     "brief": "Four Tessera SX40 processors run redundant LED walls across US amphitheatres and arenas.",
+     "category": "LED / Processing",
+     "id": "brompton-tessera-hilary-duff-lucky-me-dec2026",
+     "sources": [
+      {
+       "label": "Live Design",
+       "url": "https://www.livedesignonline.com/news/brompton-technology-delivers-striking-visuals-hilary-duffs-lucky-me-tour"
+      },
+      {
+       "label": "Digital AV Magazine",
+       "url": "https://www.digitalavmagazine.com/2026/12/17/brompton-tessera-gira-hilary-duff/"
+      }
+     ],
+     "spec": "4 Tessera SX40, 8 Tessera 10G XD; ROE Visual V4ST; arena main wall 17m x 9m (3,672 x 1,944 px)",
+     "status": "field",
+     "status_label": "On tour",
+     "tags": [
+      "brompton",
+      "tessera",
+      "tour"
+     ],
+     "title": "Brompton Tessera SX40 on Hilary Duff's the lucky me tour",
+     "vendor": "Brompton Technology, Upstaging, ROE Visual",
+     "watch": "Nothing specific; this is a deployment story, not a product release.",
+     "what": "Live Design (Dec 14) reports Brompton processing for the tour: four Tessera SX40 processors and eight Tessera 10G XD data distribution units in processor and panel redundancy modes, driving ROE Visual V4ST panels supplied by Upstaging. Amphitheatres get a 15m x 9m upstage wall (3,240 x 1,944 px) plus two 3m x 6m IMAG screens; arenas get a 17m x 9m main wall, two 4m x 9m IMAG screens and two mid-stage walls. Rob Sinclair designed the screens. Digital AV Magazine carried the story Dec 17 (listing only; not opened).",
+     "why": "A concrete reference for how a touring rig is spec'd: full processor and panel redundancy and per-venue canvases around 3,200 to 3,700 px wide."
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-11",
+     "end": "2027-01-11",
+     "kind": "class",
+     "name": "Class: PixelHue Remote Training",
+     "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+     "place": "Remote, 1-5 pm ET · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+    },
+    {
+     "date": "2027-01-13",
+     "end": "2027-01-13",
+     "kind": "class",
+     "name": "Class: Millumin Operator Fundamentals Workshop",
+     "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/millumin/"
+    },
+    {
+     "date": "2027-01-21",
+     "end": "2027-01-22",
+     "kind": "class",
+     "name": "Class: Analog Way LivePremier Level 1",
+     "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+     "place": "Orlando · Evolve Academy",
+     "url": "https://evolveacademy.live/product/live-premier-level-1/"
+    },
+    {
+     "date": "2027-01-25",
+     "end": "2027-01-26",
+     "kind": "class",
+     "name": "Class: Millumin Certified Training in New York (advanced)",
+     "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+     "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+     "url": "https://millumin.com/nyc/"
+    },
+    {
+     "date": "2027-02-01",
+     "end": "2027-02-05",
+     "kind": "class",
+     "name": "Class: Aquilon Certified Operator Training, Level 3",
+     "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+     "place": "Buford, GA · Analog Way Academy",
+     "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+    },
+    {
+     "date": "2027-02-02",
+     "end": "2027-02-05",
+     "highlight": true,
+     "name": "ISE 2027",
+     "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+     "place": "Fira Barcelona Gran Via, Barcelona"
+    },
+    {
+     "date": "2027-04-04",
+     "end": "2027-04-07",
+     "name": "NAB Show 2027",
+     "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+     "place": "Las Vegas Convention Center, Las Vegas"
+    },
+    {
+     "date": "2027-06-12",
+     "end": "2027-06-18",
+     "highlight": true,
+     "name": "InfoComm 2027 (exhibits Jun 16-18)",
+     "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+     "place": "Orange County Convention Center, Orlando"
+    },
+    {
+     "date": "2027-09-10",
+     "end": "2027-09-13",
+     "name": "IBC2027",
+     "note": "Dates from show.ibc.org; no city or venue stated.",
+     "place": "Venue not yet stated"
+    }
+   ]
+  },
   {
    "kind": "daily",
    "date": "2026-12-18",
@@ -4348,207 +4520,6 @@
      "kind": "class",
      "name": "Class: Pixera Operator Training",
      "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixera/"
-    }
-   ]
-  },
-  {
-   "kind": "daily",
-   "date": "2026-11-19",
-   "headline": "NDI 6.4 adds native recording, playback APIs",
-   "topline": "NDI 6.4 is out with a Recording & Playback API that writes an NDI stream to one MKV (video, multichannel audio, frame-accurate metadata) and plays it back while still recording, plus HEVC 4:4:4 with Intel/NVIDIA GPU acceleration.",
-   "items": [
-    {
-     "beat": "cloud",
-     "brief": "SDK adds record/playback API, HEVC 4:4:4, Wi-Fi receive buffer, synthesized timecode.",
-     "id": "ndi-6-4-release",
-     "sources": [
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/infrastructure/ip-networking/ndi-releases-latest-version-with-recording-playback-apis"
-      },
-      {
-       "label": "NDI",
-       "url": "https://ndi.video/tech/ndi6/"
-      }
-     ],
-     "spec": "Single-file MKV record (video + multichannel audio + metadata), read-while-write; HEVC 4:4:4 HW encode/decode on Intel and NVIDIA GPUs",
-     "status": "ship",
-     "status_label": "SDK out now",
-     "title": "NDI 6.4",
-     "vendor": "NDI",
-     "watch": "Which switchers, recorders and replay tools (vMix, TriCaster, OBS plugins) ship 6.4 record/playback support first.",
-     "what": "Announced Nov 18: NDI 6.4 adds a Recording & Playback API (record to one MKV with frame-accurate metadata, play back while recording), HEVC 4:4:4 full-chroma encode/decode with GPU acceleration, a configurable Wi-Fi receiver buffer, video-only receive modes at lowest/highest bandwidth, synthesized timecode, clock-drift fixes and a headless NDI Bridge service with API control. Developers can download the updated SDKs now; record/playback monitoring-and-control API keys are on request for NDI Advanced licensees.",
-     "why": "Recording and growing-file playback inside NDI itself means vendors can build ISO record and instant-replay-style tools without a separate capture path; 4:4:4 HEVC keeps graphics and text clean on lower-bitrate links."
-    },
-    {
-     "beat": "switching",
-     "brief": "Xscend SDI/IP gateway passes KAIROS interop testing; JPEG XS testing planned next.",
-     "id": "media-links-kairos-alliance",
-     "sources": [
-      {
-       "label": "SVG",
-       "url": "https://www.sportsvideo.org/2026/11/17/media-links-joins-panasonics-kairos-alliance-partner-program/"
-      },
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/production/media-links-joins-panasonic-kairos-partner-program"
-      }
-     ],
-     "status": "field",
-     "status_label": "Partner program",
-     "title": "Xscend joins KAIROS Alliance",
-     "vendor": "Media Links, Panasonic Connect",
-     "watch": "Dates and results of the JPEG XS interop work for remote production.",
-     "what": "Media Links joined Panasonic's KAIROS Alliance after completing interoperability testing between its Xscend multi-channel, multi-standard SDI/IP gateway and KAIROS. Follow-on interop testing with JPEG XS low-latency compression is planned; no dates given.",
-     "why": "A tested gateway lets a KAIROS control room take large numbers of SDI feeds alongside IP sources during a phased move to IP."
-    },
-    {
-     "beat": "switching",
-     "brief": "PTZ cameras send FreeD tracking straight into wVSet virtual sets and AR, no external trackers.",
-     "id": "wtvision-neoid-freed",
-     "sources": [
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/production/virtual-production/wtvision-qualifies-neoid-ptz-cameras-for-virtual-sets-ar"
-      }
-     ],
-     "spec": "4/3-inch Sony CMOS, 4K up to 60 fps, 20x optical zoom; FreeD pan/tilt/zoom/focus over a dedicated network",
-     "status": "field",
-     "status_label": "Qualified",
-     "title": "NEOiD PTZ 4K qualified for wVSet",
-     "vendor": "wTVision, NEOiD",
-     "watch": "Whether more PTZ makers get qualified on wVSet.",
-     "what": "wTVision qualified NEOiD PTZ 4K Broadcast cameras for its wVSet virtual set/AR platform (R³ Engine on Unreal). The cameras output FreeD PTZF data to wVSet's tracking plug-in; Studio CG can recall camera presets from the rundown. Each camera/lens is calibrated at deployment; output Full HD up to 4K.",
-     "why": "Built-in FreeD tracking removes the external tracking hardware cost from small virtual/AR studio builds."
-    },
-    {
-     "beat": "field",
-     "brief": "First live UFL draft telecast from Ballpark Village atrium, St. Louis, ~40 crew.",
-     "id": "ufl-draft-nfl-network",
-     "sources": [
-      {
-       "label": "SVG",
-       "url": "https://www.sportsvideo.org/2026/11/18/live-from-the-ufl-draft-leagues-first-live-draft-broadcast-set-to-innovate-bring-viewers-close-to-the-action/"
-      }
-     ],
-     "status": "field",
-     "status_label": "Aired Nov 18",
-     "title": "UFL Draft live on NFL Network",
-     "vendor": "NFL Network, Kwokman Productions, Big Creative",
-     "watch": "Whether the league keeps the live draft format for 2027.",
-     "what": "The UFL's first live televised draft aired Nov 18 on NFL Network from Ballpark Village in St. Louis, produced with Kwokman Productions and Big Creative. Coverage used two handhelds, a jib and robotic cameras; eight team banquettes had hardwired headsets and lavs, with coaches hearing program only.",
-     "why": "A good reference for a lean, ~40-person draft/event build in a non-venue atrium space."
-    },
-    {
-     "beat": "field",
-     "brief": "Free report sets requirements for keeping provenance through editing, transcoding and MXF workflows.",
-     "id": "smpte-content-authenticity-er",
-     "sources": [
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/standards/smpte-publishes-engineering-report-on-content-authenticity"
-      },
-      {
-       "label": "SMPTE",
-       "url": "https://www.smpte.org/blog/smpte-identifies-key-requirements-for-content-provenance-and-authenticity-in-the-age-of-ai"
-      }
-     ],
-     "status": "announced",
-     "status_label": "Free download",
-     "title": "SMPTE engineering report on content provenance",
-     "vendor": "SMPTE",
-     "watch": "Whether SMPTE opens formal standards work from these recommendations.",
-     "what": "SMPTE published an engineering report (from a survey of 127 professionals) on content provenance and authenticity: preserving provenance across edit/transcode/distribution/archive, aligning with C2PA, carrying provenance in MXF without changing core MXF, and lossless metadata transfer between systems.",
-     "why": "Sets the direction for how future standards may ask production and playout systems to carry provenance metadata end to end."
-    },
-    {
-     "beat": "field",
-     "brief": "New ST 2110 Melbourne Quarter Tower facility moves talkback from dual ADAM to ODIN cores.",
-     "id": "seven-melbourne-rts-odin",
-     "sources": [
-      {
-       "label": "TV Tech",
-       "url": "https://www.tvtechnology.com/infrastructure/ip-networking/australias-seven-selects-rts-comms-for-new-headquarters"
-      }
-     ],
-     "spec": "ODIN 1RU, 16x16 to 128x128; KP-5032, EXP-4016, DKP-4016, PAP5032 panels; two Gen2 Trunkmasters",
-     "status": "field",
-     "status_label": "Installed",
-     "title": "Seven Melbourne HQ on RTS ODIN",
-     "vendor": "RTS, Magna Systems, Seven Network",
-     "watch": "Whether RTS or Magna publish panel counts and the 2110/AES67 audio routing used.",
-     "what": "Seven Network's new Melbourne headquarters at Melbourne Quarter Tower, built on custom ST 2110 infrastructure, uses multiple RTS ODIN intercom cores specified by integrator Magna Systems, with KP-5032, EXP-4016, DKP-4016 and PAP5032 panels and two Gen2 Trunkmasters meshed into Seven's wider talkback. It replaces a dual RTS ADAM system at Docklands; some hybrids were reused. Counts and which audio formats (Dante, AES67, ST 2110) are in use were not stated.",
-     "why": "A reference for moving a legacy ADAM matrix onto 1RU IP-capable ODIN cores inside a 2110 plant while keeping trunked links to other sites."
-    }
-   ],
-   "watch": [
-    {
-     "date": "2026-11-30",
-     "end": "2026-12-04",
-     "name": "AWS re:Invent 2026",
-     "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-     "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-    },
-    {
-     "date": "2026-12-04",
-     "end": "2026-12-08",
-     "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-     "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-     "place": "Las Vegas"
-    },
-    {
-     "date": "2026-12-07",
-     "end": "2026-12-11",
-     "kind": "class",
-     "name": "Class: Aquilon Certified Operator Training, Level 3",
-     "note": "5-day in-person certification with Analog Way, instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact an Analog Way sales rep; seat availability not confirmed on the page.",
-     "place": "Buford, GA · Analog Way Academy",
-     "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-    },
-    {
-     "date": "2026-12-07",
-     "end": "2026-12-07",
-     "kind": "class",
-     "name": "Class: PixelHue Remote Training",
-     "note": "4-hour beginner course with certification, $300. The certification exam is required before the in-person Level 2.",
-     "place": "Remote, 1–5 pm ET · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-    },
-    {
-     "date": "2026-12-16",
-     "end": "2026-12-17",
-     "kind": "class",
-     "name": "Class: PixelHue Level 2 Advanced Certification",
-     "note": "2-day in-person course, $850. Practitioner certification required first. More dates in Orlando from Jan 12–13.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixelhue-level-2-advanced-certification/"
-    },
-    {
-     "date": "2027-01-13",
-     "end": "2027-01-13",
-     "kind": "class",
-     "name": "Class: Millumin Operator Fundamentals Workshop",
-     "note": "1-day in-person workshop, $500, no certification.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/millumin/"
-    },
-    {
-     "date": "2027-01-21",
-     "end": "2027-01-22",
-     "kind": "class",
-     "name": "Class: Analog Way LivePremier Level 1",
-     "note": "2-day in-person course with certification, $1,200. Next date Apr 20–21. Level 2 (Aquilon) requires Level 1.",
-     "place": "Orlando · Evolve Academy",
-     "url": "https://evolveacademy.live/product/live-premier-level-1/"
-    },
-    {
-     "date": "2027-02-11",
-     "end": "2027-02-13",
-     "kind": "class",
-     "name": "Class: Pixera Operator Training",
-     "note": "3-day in-person course with certification, $1,250. Next date Jun 19–21.",
      "place": "Las Vegas · Evolve Academy",
      "url": "https://evolveacademy.live/product/pixera/"
     }
