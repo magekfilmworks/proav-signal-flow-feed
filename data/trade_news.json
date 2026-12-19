@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:50:23Z",
+ "generated_at": "2026-12-19T12:43:16Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -8,10 +8,94 @@
    "newest_item_date": "2026-12-18",
    "items": [
     {
+     "title": "Op-Ed: Why Live Sports and News Are Moving Their Control Rooms to the Cloud",
+     "url": "https://www.sportsvideo.org/2026/12/18/op-ed-why-live-sports-and-news-are-moving-their-control-rooms-to-the-cloud/",
+     "date": "2026-12-18",
+     "relevant": true
+    },
+    {
      "title": "Telos Alliance, AudioShake Bring AI-Powered Real-Time Source Separation to MXL Workflows",
      "url": "https://www.sportsvideo.org/2026/12/18/telos-alliance-audioshake-bring-ai-powered-real-time-source-separation-to-mxl-workflows/",
      "date": "2026-12-18",
      "relevant": true
+    },
+    {
+     "title": "Ratings Roundup: NFL Takes Top Six Spots; Army-Navy, NBA Cup Final Draw Strong Audiences",
+     "url": "https://www.sportsvideo.org/2026/12/18/ratings-roundup-nfl-takes-top-six-spots-army-navy-nba-cup-final-draw-strong-audiences/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "SVG GameDay, Ep. 44: University of Nebraska’s Brandon Meier & PMY Group’s Logan Meier — It’s a Family Thing",
+     "url": "https://www.sportsvideo.org/2026/12/18/svg-gameday-ep-44-university-of-nebraskas-brandon-meier-pmy-groups-logan-meier-its-a-family-thing/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "ESPN’s CFP MegaCast Roster Adds a New Wrinkle With Debut of Skycast+",
+     "url": "https://www.sportsvideo.org/2026/12/18/espns-cfp-megacast-roster-adds-a-new-wrinkle-with-debut-of-skycast/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Broadcast Management Group Launches DC-4 Mobile TV Studio for Washington, D.C., Market",
+     "url": "https://www.sportsvideo.org/2026/12/18/broadcast-management-group-launches-dc-4-mobile-tv-studio-for-washington-d-c-market/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "AIMS Welcomes 4TheWall and BirdDog as Newest Members",
+     "url": "https://www.sportsvideo.org/2026/12/18/aims-welcomes-4thewall-and-birddog-as-newest-members/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Spalk Case Study: Scaling European Club Handball Coverage Through Remote Commentary",
+     "url": "https://www.sportsvideo.org/2026/12/18/spalk-case-study-scaling-european-club-handball-coverage-through-remote-commentary/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "TNA Wrestling and StarTimes Announce Multi-Year Programming Agreement Across Sub-Saharan Africa",
+     "url": "https://www.sportsvideo.org/2026/12/18/tna-wrestling-and-startimes-announce-multi-year-programming-agreement-across-sub-saharan-africa/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "ESPN Brings Championship-Caliber Productions to Four Campus Sites for CFP’s Opening Round",
+     "url": "https://www.sportsvideo.org/2026/12/18/espn-brings-championship-caliber-productions-to-four-campus-sites-for-cfps-opening-round/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Red Bee Media Completes DataMiner Rebuild of UK Managed Playout Platform",
+     "url": "https://www.sportsvideo.org/2026/12/18/red-bee-media-completes-dataminer-rebuild-of-uk-managed-playout-platform/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Gravity Media Expands Coverage of 2026 Rolex Sydney Hobart Yacht Race With New Commentary Team",
+     "url": "https://www.sportsvideo.org/2026/12/18/gravity-media-expands-coverage-of-2026-rolex-sydney-hobart-yacht-race-with-new-commentary-team/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "CONMEBOL and IMG Extend Digital Partnership Through 2030",
+     "url": "https://www.sportsvideo.org/2026/12/18/conmebol-and-img-extend-digital-partnership-through-2030/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Lawo AoIP Infrastructure Powers New Academy of Music Campus in Bydgoszcz, Poland",
+     "url": "https://www.sportsvideo.org/2026/12/18/lawo-aoip-infrastructure-powers-new-academy-of-music-campus-in-bydgoszcz-poland/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Riley Green to Headline 2027 NHL Stadium Series Game in Arlington",
+     "url": "https://www.sportsvideo.org/2026/12/18/riley-green-to-headline-2027-nhl-stadium-series-game-in-arlington/",
+     "date": "2026-12-18",
+     "relevant": false
     },
     {
      "title": "Telos Alliance Releases Axia Pathfinder Core PRO Version 2.0 With Containerized Option",
@@ -162,90 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/17/barker-road-methodist-church-uses-sennheiser-spectera-to-connect-multi-site-worship/",
      "date": "2026-12-17",
      "relevant": false
-    },
-    {
-     "title": "MTVG Returns as LOVB Production Partner for 2026-27 Season",
-     "url": "https://www.sportsvideo.org/2026/12/17/mtvg-returns-as-lovb-production-partner-for-2026-27-season/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "SVG Students To Watch: Noah Klosterman, University of Iowa",
-     "url": "https://www.sportsvideo.org/2026/12/17/svg-students-to-watch-noah-klosterman-university-of-iowa/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Sports Broadcasting Hall of Fame Inducts 10 Legends From Across the Industry",
-     "url": "https://www.sportsvideo.org/2026/12/16/sports-broadcasting-hall-of-fame-inducts-10-legends-from-across-the-industry/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "TwelveLabs Brings Decades of Pac-12 History Back Into Play With ‘Pac-12 Vault’",
-     "url": "https://www.sportsvideo.org/2026/12/15/twelvelabs-brings-decades-of-pac-12-history-back-into-play-with-pac-12-vault/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "WATCH: The SVG Summit General Sessions Are Live All Day Beginning at 10 a.m. ET",
-     "url": "https://events.sportsvideo.org/2026-svg-summit/live-stream/#new_tab",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "SES Expands Remote Production Offering for Live Sports and Events in the US",
-     "url": "https://www.sportsvideo.org/2026/12/14/ses-expands-remote-production-offering-for-live-sports-and-events-in-the-us/",
-     "date": "2026-12-14",
-     "relevant": true
-    },
-    {
-     "title": "Op-Ed: How Smarter Live Event Management Can Make More Games Pay",
-     "url": "https://www.sportsvideo.org/2026/12/14/op-ed-how-smarter-live-event-management-can-make-more-games-pay/",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "PSSI Global Services Names Michael Schneider as New Project Manager",
-     "url": "https://www.sportsvideo.org/2026/12/14/pssi-global-services-names-michael-schneider-as-new-project-manager/",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "The 127th Army-Navy Game: CBS Sports Presents One of College Football’s Greatest Rivalries With a Touch of Tech Innovation",
-     "url": "https://www.sportsvideo.org/2026/12/12/the-127th-army-navy-game-cbs-sports-presents-one-of-college-footballs-greatest-rivalries-with-a-touch-of-tech-innovation/",
-     "date": "2026-12-12",
-     "relevant": false
-    },
-    {
-     "title": "Hawk-Eye Innovations Names Ross Video Veteran Shawn Snider Head of Broadcast Solutions",
-     "url": "https://www.sportsvideo.org/2026/12/11/hawk-eye-innovations-names-ross-video-veteran-shawn-snider-head-of-broadcast-solutions/",
-     "date": "2026-12-11",
-     "relevant": true
-    },
-    {
-     "title": "Tagboard Releases Desktop App to Send HTML5 Graphics To NDI Switchers With Transparency",
-     "url": "https://www.sportsvideo.org/2026/12/11/tagboard-releases-desktop-app-to-send-html5-graphics-to-ndi-switchers-with-transparency/",
-     "date": "2026-12-11",
-     "relevant": true
-    },
-    {
-     "title": "SVG Summit 2026 Preview: Everything You Need To Know for Next Week’s Big Show in NYC",
-     "url": "https://www.sportsvideo.org/2026/12/11/svg-summit-2026-preview-everything-you-need-to-know-for-next-weeks-big-show-in-nyc/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Prime Video Brings Hoosiers Magic, Big-Game Feel to NBA Cup Championship at Hinkle Fieldhouse",
-     "url": "https://www.sportsvideo.org/2026/12/11/prime-video-brings-hoosiers-magic-big-game-feel-to-nba-cup-championship-at-hinkle-fieldhouse/",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Tagboard Adds Scheduling for Graphics Playlists on FAST Channels and IPTV Screens",
-     "url": "https://www.sportsvideo.org/2026/12/11/tagboard-adds-scheduling-for-graphics-playlists-on-fast-channels-and-iptv-screens/",
-     "date": "2026-12-11",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -263,6 +263,12 @@
    "error": null,
    "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "Tegna Names John Treviño GM of WBNS Columbus",
+     "url": "https://www.tvtechnology.com/business/people/tegna-names-john-trevino-as-gm-of-wbns-columbus",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "4TheWall, BirdDog Join AIMS Alliance",
      "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance",
@@ -496,12 +502,6 @@
      "url": "https://www.tvtechnology.com/infrastructure/cloud/bitpress-makes-applications-available-via-sdvi-rally",
      "date": "2026-12-10",
      "relevant": false
-    },
-    {
-     "title": "Open Broadcast Systems Introduces C-200 Ultra HEVC Encoder",
-     "url": "https://www.tvtechnology.com/production/remote-production/open-broadcast-systems-introduces-c-200-ultra-hevc-encoder",
-     "date": "2026-12-10",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -512,6 +512,48 @@
    "error": null,
    "newest_item_date": "2026-12-18",
    "items": [
+    {
+     "title": "Dow Climbs 601, Nasdaq Gains 468, S&P 500 Adds 105",
+     "url": "https://tvnewscheck.com/business/article/dow-climbs-601-nasdaq-gains-468-sp-500-adds-105/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Newsweek Files Class-Action Suit Against OpenAI Over Scraping Of Its Journalism",
+     "url": "https://tvnewscheck.com/ai/article/newsweek-files-class-action-suit-against-openai-over-scraping-of-its-journalism/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "‘Mickey’s Home Alone’ Holiday Special To Air On ABC",
+     "url": "https://tvnewscheck.com/programming/article/mickeys-home-alone-holiday-special-to-air-on-abc/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Genevieve Bujold, Star Of ‘Dead Ringers,’ ‘Coma,’ Dies At 84",
+     "url": "https://variety.com/2026/tv/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "‘Leanne’ Canceled At Netflix After Two Seasons",
+     "url": "https://tvnewscheck.com/programming/article/leanne-canceled-at-netflix-after-two-seasons/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "4TheWall, BirdDog Join AIMS Alliance",
+     "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance",
+     "date": "2026-12-18",
+     "relevant": false
+    },
+    {
+     "title": "Tegna Names John Trevino To Expanded Ohio Role",
+     "url": "https://tvnewscheck.com/business/article/tegna-names-john-trevifio-to-expanded-ohio-role/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "WMAQ Chicago To Carry Bears-Packers Christmas Game On Netflix",
      "url": "https://tvnewscheck.com/programming/article/wmaq-chicago-to-carry-bears-packers-christmas-game-on-netflix/",
@@ -707,48 +749,6 @@
     {
      "title": "From Tornado Tackling To Story Selection, AI Shifts Into New Gears For Newsrooms",
      "url": "https://tvnewscheck.com/ai/article/from-tornado-tackling-to-story-selection-ai-shifts-into-new-gears-for-newsrooms/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Ugly Fights, Thin Skin: Bob Iger’s ‘Emotionally Charged’ Leadership",
-     "url": "https://www.wsj.com/business/media/ugly-fights-thin-skinbob-igers-emotionally-charged-leadership-1c528399?mod=media_news_article_pos1",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "NBA Schedules Vote On Las Vegas Expansion, Seattle Deal Moves Closer As Well",
-     "url": "https://tvnewscheck.com/programming/article/nba-schedules-vote-on-las-vegas-expansion-seattle-deal-moves-closer-as-well/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "The Little Log That Could",
-     "url": "https://tvnewscheck.com/programming/article/the-little-log-that-could/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Troy Aikman & Joe Buck’s Breakup Was A Year In The Making",
-     "url": "https://tvnewscheck.com/journalism/article/troy-aikman-joe-bucks-breakup-was-a-year-in-the-making/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Number Of Jailed Journalists Climbs To 341 In 2026, The Majority On Anti-State Charges",
-     "url": "https://tvnewscheck.com/journalism/article/number-of-jailed-journalists-climbs-to-341-in-2026-the-majority-on-anti-state-charges/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "NetChoice Pushes To Block Vermont Kids Safety Code",
-     "url": "https://tvnewscheck.com/digital/article/netchoice-pushes-to-block-vermont-kids-safety-code/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Married WCCO Anchors Leaving After 20 Years Together On Desk",
-     "url": "https://www.thewrap.com/creative-content/tv-shows/married-news-anchors-amelia-santaniello-frank-vascellaro-to-depart-wcoo/",
      "date": "2026-12-17",
      "relevant": false
     }
@@ -1021,7 +1021,7 @@
   "avnation.tv": {
    "ok": false,
    "feed_url": null,
-   "error": "URLError: <urlopen error timed out>",
+   "error": "HTTP 429",
    "newest_item_date": null,
    "items": []
   },
@@ -1287,8 +1287,20 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-18",
+   "newest_item_date": "2026-12-19",
    "items": [
+    {
+     "title": "Sony Plans 4K 240p X-OCN for the FX5 in August 2027 or Later",
+     "url": "https://www.provideocoalition.com/sony-fx5-stock-availability/",
+     "date": "2026-12-19",
+     "relevant": true
+    },
+    {
+     "title": "Halide 3.5 for iPhone: new release built without any AI",
+     "url": "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/",
+     "date": "2026-12-18",
+     "relevant": false
+    },
     {
      "title": "Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions",
      "url": "https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/",
@@ -1336,18 +1348,6 @@
      "url": "https://www.provideocoalition.com/septon-40mm-f2-aspherical-v-a-120g-pancake-for-your-leica/",
      "date": "2026-12-16",
      "relevant": false
-    },
-    {
-     "title": "Review: supercharged PWA for Rolling Weeks Proton Calendar extension goes beyond my requests to the developer",
-     "url": "https://www.provideocoalition.com/review-supercharged-pwa-for-rolling-weeks-proton-calendar-extension-goes-beyond-my-requests-to-the-developer/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "The Week in Review: Resolve adds Blackmagic RAW 6.1 and Kodak returns to microfilm",
-     "url": "https://www.provideocoalition.com/week-in-review-blackmagic-raw-6-1-kodak-microfilm/",
-     "date": "2026-12-15",
-     "relevant": true
     }
    ],
    "items_in_feed": 10
