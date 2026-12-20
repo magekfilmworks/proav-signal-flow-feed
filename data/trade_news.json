@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:02:52Z",
+ "generated_at": "2026-12-20T12:49:20Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -1296,6 +1296,12 @@
      "relevant": true
     },
     {
+     "title": "My “Best of PVC Post Production” for 2026",
+     "url": "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026/",
+     "date": "2026-12-19",
+     "relevant": false
+    },
+    {
      "title": "Halide 3.5 for iPhone: new release built without any AI",
      "url": "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/",
      "date": "2026-12-18",
@@ -1340,12 +1346,6 @@
     {
      "title": "OWC Announces Atlas Dual Reader for CFexpress Type A and SD Cards",
      "url": "https://www.provideocoalition.com/owc-atlas-dual-reader-cfexpress-type-a-sd/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "SEPTON 40mm F2 Aspherical V: a 120g pancake for your Leica",
-     "url": "https://www.provideocoalition.com/septon-40mm-f2-aspherical-v-a-120g-pancake-for-your-leica/",
      "date": "2026-12-16",
      "relevant": false
     }
