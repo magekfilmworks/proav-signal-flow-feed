@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:49:20Z",
+ "generated_at": "2026-12-20T15:18:07Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -1287,8 +1287,14 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-19",
+   "newest_item_date": "2026-12-20",
    "items": [
+    {
+     "title": "Canon Firmware Updates Are Available Now for the C400, C80, C50 and R5 C",
+     "url": "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c/",
+     "date": "2026-12-20",
+     "relevant": true
+    },
     {
      "title": "Sony Plans 4K 240p X-OCN for the FX5 in August 2027 or Later",
      "url": "https://www.provideocoalition.com/sony-fx5-stock-availability/",
@@ -1340,12 +1346,6 @@
     {
      "title": "Adobe adds an off switch for generative AI in Photoshop and Lightroom",
      "url": "https://www.provideocoalition.com/adobe-adds-an-off-switch-for-generative-ai-in-photoshop-and-lightroom/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "OWC Announces Atlas Dual Reader for CFexpress Type A and SD Cards",
-     "url": "https://www.provideocoalition.com/owc-atlas-dual-reader-cfexpress-type-a-sd/",
      "date": "2026-12-16",
      "relevant": false
     }
