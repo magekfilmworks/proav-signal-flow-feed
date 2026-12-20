@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "issues": [
+  {
+   "kind": "daily",
+   "date": "2026-12-20",
+   "headline": "Quiet day",
+   "topline": "Quiet Sunday: no verifiable screen-processing, switching, replay or cloud news inside the 48-hour window; the only fresh items are two OWC ingest and connectivity products.",
+   "items": [
+    {
+     "beat": "field",
+     "brief": "USB4 dual-slot reader ingests CFexpress Type A and SD cards at the same time, $149.99.",
+     "category": "Capture",
+     "id": "owc-atlas-dual-reader",
+     "sources": [
+      {
+       "label": "OWC",
+       "url": "https://www.owc.com/blog/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards-brings-full-speed-dual-ingest-to-sony-workflows"
+      }
+     ],
+     "spec": "USB4 40Gb/s; up to 1678MB/s (CFexpress A), 305MB/s (SD), 1980MB/s combined; bus-powered, fanless",
+     "status": "announced",
+     "status_label": "Pre-order",
+     "tags": [
+      "OWC",
+      "capture",
+      "storage"
+     ],
+     "title": "OWC Atlas Dual Reader for CFexpress Type A & SD Cards",
+     "vendor": "OWC",
+     "watch": "Pre-orders open at $149.99; shipping from the end of December per OWC.",
+     "what": "OWC's post lists simultaneous CFexpress Type A and SD ingest over USB4 with a 0.8m cable included, falling back to USB 10Gb/s on Thunderbolt 3 hosts. Innergize mode handles card health checks and firmware updates.",
+     "why": "One reader for mixed-card Sony shoots cuts offload time at the DIT or ingest station."
+    },
+    {
+     "beat": "field",
+     "brief": "Portable USB4 dock with dual HDMI 2.1 outputs and 75W pass-through charging, $109.99.",
+     "category": "Connectivity",
+     "id": "owc-usb4-portable-dock",
+     "sources": [
+      {
+       "label": "OWC News",
+       "url": "https://www.owc.com/news/other-world-computing-owc-launches-owc-usb4-portable-dock"
+      }
+     ],
+     "spec": "2 x HDMI 2.1 (two monitors to 4K 120Hz); 2 x USB-C and 2 x USB-A at 10Gb/s; 2.5GbE; 75W pass-through",
+     "status": "ship",
+     "status_label": "Shipping now",
+     "tags": [
+      "OWC",
+      "owcnews",
+      "connectivity"
+     ],
+     "title": "OWC USB4 Portable Dock",
+     "vendor": "OWC",
+     "watch": "Price $109.99; generally available through owc.com.",
+     "what": "OWC's release lists four 10Gb/s USB ports, 2.5Gb Ethernet, an integrated USB4 cable and two HDMI 2.1 ports for two displays at up to 4K at 120Hz. It passes 75W to the laptop from a USB-C charger (not included), with up to 25W shared across other devices.",
+     "why": "A travel dock for laptop-based show-site or ingest work; the release does not state dimensions or weight."
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-11",
+     "end": "2027-01-11",
+     "kind": "class",
+     "name": "Class: PixelHue Remote Training",
+     "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+     "place": "Remote, 1-5 pm ET · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+    },
+    {
+     "date": "2027-01-13",
+     "end": "2027-01-13",
+     "kind": "class",
+     "name": "Class: Millumin Operator Fundamentals Workshop",
+     "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/millumin/"
+    },
+    {
+     "date": "2027-01-21",
+     "end": "2027-01-22",
+     "kind": "class",
+     "name": "Class: Analog Way LivePremier Level 1",
+     "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+     "place": "Orlando · Evolve Academy",
+     "url": "https://evolveacademy.live/product/live-premier-level-1/"
+    },
+    {
+     "date": "2027-01-25",
+     "end": "2027-01-26",
+     "kind": "class",
+     "name": "Class: Millumin Certified Training in New York (advanced)",
+     "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+     "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+     "url": "https://millumin.com/nyc/"
+    },
+    {
+     "date": "2027-02-01",
+     "end": "2027-02-05",
+     "kind": "class",
+     "name": "Class: Aquilon Certified Operator Training, Level 3",
+     "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+     "place": "Buford, GA · Analog Way Academy",
+     "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+    },
+    {
+     "date": "2027-02-02",
+     "end": "2027-02-05",
+     "highlight": true,
+     "name": "ISE 2027",
+     "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+     "place": "Fira Barcelona Gran Via, Barcelona"
+    },
+    {
+     "date": "2027-04-04",
+     "end": "2027-04-07",
+     "name": "NAB Show 2027",
+     "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+     "place": "Las Vegas Convention Center, Las Vegas"
+    },
+    {
+     "date": "2027-06-12",
+     "end": "2027-06-18",
+     "highlight": true,
+     "name": "InfoComm 2027 (exhibits Jun 16-18)",
+     "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+     "place": "Orange County Convention Center, Orlando"
+    },
+    {
+     "date": "2027-09-10",
+     "end": "2027-09-13",
+     "name": "IBC2027",
+     "note": "Dates from show.ibc.org; no city or venue stated.",
+     "place": "Venue not yet stated"
+    }
+   ]
+  },
   {
    "kind": "daily",
    "date": "2026-12-19",
@@ -4293,174 +4428,6 @@
      "watch": "Production partner and venue announcements for TST 2027.",
      "what": "Sports Video Group reported on Nov 20 that NBC Sports and The Soccer Tournament agreed a two-year extension for TST 2027 and 2028. Production details could not be read this run.",
      "why": "Multi-year renewals lock in summer production capacity and crew planning for those windows."
-    }
-   ],
-   "watch": [
-    {
-     "date": "2026-11-30",
-     "end": "2026-12-04",
-     "name": "AWS re:Invent 2026",
-     "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-     "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-    },
-    {
-     "date": "2026-12-04",
-     "end": "2026-12-08",
-     "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-     "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-     "place": "Las Vegas"
-    },
-    {
-     "date": "2026-12-07",
-     "end": "2026-12-11",
-     "kind": "class",
-     "name": "Class: Aquilon Certified Operator Training, Level 3",
-     "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Seat status unclear: the listing shows both \"1 seat left\" and \"Full session\".",
-     "place": "Buford, GA · Analog Way Academy",
-     "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-    },
-    {
-     "date": "2026-12-07",
-     "end": "2026-12-07",
-     "kind": "class",
-     "name": "Class: PixelHue Remote Training",
-     "note": "4-hour beginner course with certification, $300. The exam is required before the in-person Advanced course. Next date Jan 11.",
-     "place": "Remote, 1–5 pm ET · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-    },
-    {
-     "date": "2027-01-13",
-     "end": "2027-01-13",
-     "kind": "class",
-     "name": "Class: Millumin Operator Fundamentals Workshop",
-     "note": "1-day in-person workshop, $500, no certification.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/millumin/"
-    },
-    {
-     "date": "2027-01-21",
-     "end": "2027-01-22",
-     "kind": "class",
-     "name": "Class: Analog Way LivePremier Level 1",
-     "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-     "place": "Orlando · Evolve Academy",
-     "url": "https://evolveacademy.live/product/live-premier-level-1/"
-    },
-    {
-     "date": "2027-02-11",
-     "end": "2027-02-13",
-     "kind": "class",
-     "name": "Class: Pixera Operator Training",
-     "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixera/"
-    }
-   ]
-  },
-  {
-   "kind": "daily",
-   "date": "2026-11-20",
-   "headline": "JPEG XS reaches the suites at Maryland",
-   "topline": "FanConnect put a JPEG XS encoder in its venue IPTV Edge Server, cutting suite-display delay at the University of Maryland's XFINITY Center from about 600 ms to 67 ms. Separately, EITB commissioned its first ST 2110 studio on Lawo's software-only HOME mc² DSP.",
-   "items": [
-    {
-     "beat": "field",
-     "brief": "Edge Server gains a JPEG XS encoder; suite video delay drops from ~600 ms to 67 ms.",
-     "id": "fanconnect-jpeg-xs-umd-xfinity-center",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/19/fanconnect-brings-jpeg-xs-beyond-the-control-room-cuts-in-venue-iptv-latency-89-at-university-of-maryland/"
-      }
-     ],
-     "spec": "3G/12G-SDI in; 1080p60 124–249 Mbps, 4K60 498–995 Mbps; lab SDI-to-screen 55 ms (1080p60) / 65 ms (4K60)",
-     "status": "field",
-     "status_label": "Live 2026–27 season",
-     "title": "JPEG XS in-venue IPTV at XFINITY Center",
-     "vendor": "FanConnect",
-     "watch": "Whether Maryland extends it to football premium areas and concessions, and when ST 2110-20 ingest ships.",
-     "what": "FanConnect built a JPEG XS encoder into the onsite Edge Server of its hybrid-cloud IPTV platform; existing FC5 players at Maryland got decode support by software upgrade. The first rollout covers 14 suite devices, and the live game feed only runs JPEG XS while H.264/H.265 channels, scorebugs and captions stay. Native ST 2110-20 ingest is on the roadmap (JPEG XS is carried per ST 2110-22).",
-     "why": "Suite screens lagging the room by half a second is a common complaint; this is a low-latency fix that rides the venue network, but it needs roughly 0.5–1 Gbps per 4K60 feed, so plan switch capacity before copying it."
-    },
-    {
-     "beat": "cloud",
-     "brief": "Phase 1 of a five-studio renewal: mixing runs as software on COTS servers.",
-     "id": "eitb-lawo-home-mc2-dsp-st2110",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/19/eitb-deploys-smpte-st-2110-infrastructure-with-lawo-home-mc-dsp-processing/"
-      },
-      {
-       "label": "TV Technology",
-       "url": "https://www.tvtechnology.com/production/spanish-media-group-deploys-lawo-ip-audio-infrastructure"
-      }
-     ],
-     "spec": "mc²56 MkIII (58 faders); DSP 512 ch at launch, licensable to 2,048; Power Core Gateway 512 ST 2110-30/AES67 + 256 MADI; ST 2110, AES67, RAVENNA, NMOS IS-04/05, PTP",
-     "status": "field",
-     "status_label": "Studio 3 commissioned",
-     "title": "EITB moves studio audio to HOME mc² DSP on ST 2110",
-     "vendor": "Lawo",
-     "watch": "Phase 2 scope and whether Lawo's Flex licensing shows up in OB and event rental workflows.",
-     "what": "Basque public broadcaster EITB, with integrator Telefónica Servicios Audiovisuales, commissioned Studio 3 in Bilbao on an mc²56 MkIII surface with no dedicated DSP core; processing runs in the HOME mc² DSP app on redundant servers and is shared across the Bilbao and Miramon sites. Lawo says it is Spain's first HOME mc² DSP install; phase 2 is under way.",
-     "why": "Pooled, licensable DSP is the same shift happening to video processing: capacity moves between rooms by license instead of by hardware, which changes how you size and spare a facility."
-    },
-    {
-     "beat": "cloud",
-     "brief": "Live 8K RED feeds go straight into Colorfront Engine for real-time SDR/HDR grading.",
-     "id": "red-connect-colorfront-engine",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/19/red-connect-adds-native-colorfront-color-management-for-live-red-camera-feeds/"
-      }
-     ],
-     "spec": "R3D RAW over IP; HD/4K/8K playout; lift/gamma/gain; single-master SDR + HDR outputs",
-     "status": "ship",
-     "status_label": "Available now",
-     "title": "RED Connect adds native Colorfront color management",
-     "vendor": "RED Digital Cinema, Colorfront",
-     "watch": "Pricing and which Colorfront hardware or licenses are required.",
-     "what": "RED Connect sources can now flow directly into a broadcast-optimized Colorfront Engine with Perceptual Processing, giving real-time grading and SDR/HDR mapping of live RAW R3D feeds and simultaneous SDR and HDR outputs from one source. No version number or price was given.",
-     "why": "For shows mixing cinema cameras with system cameras, a single-master HDR/SDR path from the RAW feed removes a separate conversion stage and keeps color consistent across deliverables."
-    },
-    {
-     "beat": "cloud",
-     "brief": "Operator-free graphics, streaming and highlights, sold by module with published pricing.",
-     "id": "ligr-studio-self-serve-launch",
-     "sources": [
-      {
-       "label": "SVG Europe",
-       "url": "https://www.svgeurope.org/blog/news-roundup/ligr-brings-zero-operator-sports-broadcasting-within-reach-of-every-club-with-ligr-studio-launch/"
-      }
-     ],
-     "spec": "SRT and RTMP ingest; up to 3 destinations per stream; overlay output for OBS and vMix; automatic highlights",
-     "status": "ship",
-     "status_label": "Sign-up open",
-     "title": "LIGR Studio self-serve cloud production",
-     "vendor": "LIGR",
-     "watch": "Whether the vMix/OBS overlay output becomes the common way small productions use it.",
-     "what": "LIGR launched Studio, a self-serve version of its cloud platform with four modules (Graphics, Streaming, Highlights & Editing, GamePlan Automation), plus a higher-end LIGR Pro with custom packages and production services. Prices are published per tier on LIGR's site; every account starts with a free trial.",
-     "why": "Score-driven automated graphics and SRT ingest without a venue operator puts more low-tier sports streams in the cloud, competing with small vMix/ATEM rigs on lower-budget jobs."
-    },
-    {
-     "beat": "field",
-     "brief": "Two new auto-tracking PTZ cameras; the ADV adds 3G-SDI, NDI HX3, FreeD and PoE+.",
-     "id": "obsbot-tail-air-2-tail-2-adv",
-     "sources": [
-      {
-       "label": "TV Technology",
-       "url": "https://www.tvtechnology.com/production/obsbot-unveils-2-new-ptzr-cameras"
-      }
-     ],
-     "spec": "Tail 2 ADV: 1/2-inch Dual Native ISO, 21x optical / 40x hybrid, 4K60, 3G-SDI + HDMI, NDI HX3, FreeD, PoE+. Tail Air 2: 1-inch CMOS, 4K60, SRT/RTSP/RTMP, NDI HX3 optional",
-     "status": "ship",
-     "status_label": "On sale now",
-     "title": "Tail Air 2 and Tail 2 ADV PTZR cameras",
-     "vendor": "OBSBOT",
-     "watch": "Price and real-world FreeD accuracy with common virtual-set engines.",
-     "what": "OBSBOT released the Tail Air 2 (1-inch sensor, LOFIC HDR, Log profile, SRT) and the Tail 2 ADV (21x optical, SDI, FreeD tracking data, PoE+), both sold through its website. Price was not stated in the coverage.",
-     "why": "SDI plus FreeD and PoE+ on a low-cost tracking PTZ makes it a candidate for budget virtual-set or multi-cam corporate rooms where the bigger PTZ brands are over budget."
     }
    ],
    "watch": [
