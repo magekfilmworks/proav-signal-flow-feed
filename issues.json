@@ -1,6 +1,246 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "issues": [
+  {
+   "kind": "weekly",
+   "date": "2026-12-21",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-20",
+   "headline": "Week in review: ST 2110 news studio, Jupiter exit",
+   "topline": "Light week for new vendor releases; the new item is NOS Studio 8 (ROE Topaz LED on redundant Megapixel Helios with ST 2110), and the week's open threads are Jupiter's shutdown and Vizrt's agentic AI pilot.",
+   "items": [
+    {
+     "beat": "led",
+     "brief": "Dutch broadcaster NOS went live in November with a news studio built around moving 1.5mm LED screens.",
+     "category": "LED / Processing",
+     "id": "nos-studio-8-roe-topaz-megapixel-helios",
+     "sources": [
+      {
+       "label": "Installation",
+       "url": "https://www.installation-international.com/case-studies/roe-visual-screens-feature-in-dutch-news-studio-revamp"
+      }
+     ],
+     "spec": "ROE Topaz 1.5mm; Helios redundant, ST 2110 inputs; Lucid Studio, FreeD",
+     "status": "field",
+     "status_label": "On air",
+     "tags": [
+      "led-processing",
+      "deployment",
+      "broadcast"
+     ],
+     "title": "NOS Studio 8: ROE Topaz moving LED screens on Megapixel Helios",
+     "vendor": "ROE Visual / Megapixel / Fisheye / Ross Video",
+     "watch": "Whether more broadcasters adopt moving LED scenery with ST 2110 processor feeds; the article gives no screen dimensions.",
+     "what": "Installation reports NOS's new Studio 8 in Hilversum started with the 8pm NOS Journaal. Fisheye designed and installed it: six flat-panel Topaz moving LED screens and a curved motorised Topaz column (1.5mm pitch), fed by Megapixel Helios processors in active redundancy with SMPTE ST 2110 inputs, with Ross Lucid Studio presets and FreeD screen positions to the XR environment.",
+     "why": "A working example of redundant ST 2110-fed LED processing in a daily news studio, with motion-tracked screens driving the XR render. Useful reference for anyone speccing LED plus tracking in broadcast."
+    },
+    {
+     "beat": "field",
+     "brief": "Closed customer pilot of two AI agents for product knowledge and Viz Artist / Viz Engine graphics work.",
+     "category": "AI",
+     "id": "vizrt-agentic-ai-pilot-dec2026",
+     "sources": [
+      {
+       "label": "TV Technology",
+       "url": "https://www.tvtechnology.com/production/vizrt-agentic-ai-pilot-aims-at-real-world-production-workflows"
+      },
+      {
+       "label": "TVNewsCheck",
+       "url": "https://tvnewscheck.com/ai/article/vizrt-brings-agentic-ai-into-live-production-workflows/"
+      }
+     ],
+     "spec": "Knowledge Base Agent: 500+ plug-ins, ~2,000 training lessons; Design Agent: editable output",
+     "status": "announced",
+     "status_label": "Week recap: Closed pilot",
+     "tags": [
+      "ai",
+      "graphics"
+     ],
+     "title": "Vizrt agentic AI pilot: Knowledge Base Agent and Design Agent",
+     "vendor": "Vizrt",
+     "watch": "Wider market release is planned for early Q1 2027; pricing and licensing not stated.",
+     "what": "Vizrt started a closed pilot with selected sports, media and enterprise customers, limited to non-production workflows. The Knowledge Base Agent answers natural-language questions on products, licensing, scripting and APIs and cites its sources; the Design Agent helps with scene creation, animation and scripting in Viz Artist and Viz Engine, working inside approved Graphic Hub and local folders. The pilot began in late October 2026 and runs to the end of January 2027.",
+     "why": "Shows how far vendor AI will be allowed near graphics scenes; keeping output editable and folder-scoped is the part to check before it touches a show file."
+    },
+    {
+     "beat": "led",
+     "brief": "Video wall processing maker Jupiter shut down Nov 23; rivals offer migration programs for stranded control-room users.",
+     "category": "LED / Processing",
+     "id": "jupiter-systems-closes-dec2026",
+     "sources": [
+      {
+       "label": "AV Network",
+       "url": "https://www.avnetwork.com/news/jupiter-systems-closes-userful-and-activu-offer-migration-programs"
+      }
+     ],
+     "status": "field",
+     "status_label": "Week recap: Vendor exit",
+     "tags": [
+      "led-processing",
+      "deployment"
+     ],
+     "title": "Jupiter Systems ceases operations; Userful and Activu offer migration",
+     "vendor": "Jupiter Systems / Userful / Activu",
+     "watch": "Whether other video wall processing vendors announce competing migration offers, and what happens to Jupiter's installed-base spares.",
+     "what": "AV Network reports Jupiter Systems ceased operations on November 23 after a receivership that began in May, leaving customers without warranty or tech support. Userful (Infinity Platform) and Activu (hardware-agnostic visibility platform) have each announced programs to move Jupiter customers over.",
+     "why": "Any control room, command center or fixed video wall still running Jupiter processors now has no manufacturer support. Activu itself notes unsupported systems carry security risk, so plan a replacement path rather than waiting for a failure."
+    },
+    {
+     "beat": "cloud",
+     "brief": "MCFRC built into the X Platform SIx300 modules, due Q1 2027; customer trials under way.",
+     "category": "AV over IP",
+     "id": "appear-x-platform-mcfrc-q1-2027",
+     "sources": [
+      {
+       "label": "ProVideo Coalition",
+       "url": "https://www.provideocoalition.com/appear-x-platform-frame-rate-conversion/"
+      }
+     ],
+     "spec": "8 rates 23.98-60 Hz; 1080p/1080i/720p 10-bit 4:2:2; 32 ch embedded PCM; 2 HD ch per SIx300; up to 12 ch in a fully loaded X10 (1 RU)",
+     "status": "later",
+     "status_label": "Week recap: Q1 2027",
+     "tags": [
+      "avoip",
+      "software"
+     ],
+     "title": "Appear X Platform adds motion-compensated frame-rate conversion",
+     "vendor": "Appear",
+     "watch": "General availability in Q1 2027 and pricing; check conversion latency before using it on live program paths.",
+     "what": "Per Pro Video Coalition, Appear is adding motion-compensated frame-rate conversion to its X Platform on SIx300 modules in the X10 or X20 chassis, covering 23.98, 24, 25, 29.97, 30, 50, 59.94 and 60 Hz. Price was not mentioned; customer proof-of-concept trials are under way.",
+     "why": "Mixed 50/60 Hz contribution and distribution feeds are a routine headache on international events; doing conversion inside the contribution/IP gateway removes a separate converter box from the chain."
+    },
+    {
+     "beat": "led",
+     "brief": "Four Tessera SX40 processors run redundant LED walls across US amphitheatres and arenas.",
+     "category": "LED / Processing",
+     "id": "brompton-tessera-hilary-duff-lucky-me-dec2026",
+     "sources": [
+      {
+       "label": "Live Design",
+       "url": "https://www.livedesignonline.com/news/brompton-technology-delivers-striking-visuals-hilary-duffs-lucky-me-tour"
+      },
+      {
+       "label": "Digital AV Magazine",
+       "url": "https://www.digitalavmagazine.com/2026/12/17/brompton-tessera-gira-hilary-duff/"
+      }
+     ],
+     "spec": "4 Tessera SX40, 8 Tessera 10G XD; ROE Visual V4ST; arena main wall 17m x 9m (3,672 x 1,944 px)",
+     "status": "field",
+     "status_label": "Week recap: On tour",
+     "tags": [
+      "brompton",
+      "tessera",
+      "tour"
+     ],
+     "title": "Brompton Tessera SX40 on Hilary Duff's the lucky me tour",
+     "vendor": "Brompton Technology, Upstaging, ROE Visual",
+     "watch": "Nothing specific; this is a deployment story, not a product release.",
+     "what": "Live Design (Dec 14) reports Brompton processing for the tour: four Tessera SX40 processors and eight Tessera 10G XD data distribution units in processor and panel redundancy modes, driving ROE Visual V4ST panels supplied by Upstaging. Amphitheatres get a 15m x 9m upstage wall (3,240 x 1,944 px) plus two 3m x 6m IMAG screens; arenas get a 17m x 9m main wall, two 4m x 9m IMAG screens and two mid-stage walls. Rob Sinclair designed the screens. Digital AV Magazine carried the story Dec 17 (listing only; not opened).",
+     "why": "A concrete reference for how a touring rig is spec'd: full processor and panel redundancy and per-venue canvases around 3,200 to 3,700 px wide."
+    },
+    {
+     "beat": "cloud",
+     "brief": "Two more vendors join the IPMX and ST 2110 alliance, one from video walls, one from IP cameras.",
+     "category": "Standards",
+     "id": "aims-4thewall-birddog-dec2026",
+     "sources": [
+      {
+       "label": "TV Technology",
+       "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance"
+      }
+     ],
+     "status": "field",
+     "status_label": "Week recap: Membership",
+     "tags": [
+      "ipmx",
+      "st2110",
+      "aims"
+     ],
+     "title": "4TheWall and BirdDog join AIMS",
+     "vendor": "AIMS, 4TheWall, BirdDog",
+     "watch": "Whether either vendor announces IPMX or ST 2110 product support, for example around ISE 2027.",
+     "what": "TV Tech (Dec 18) reports the Alliance for IP Media Solutions has added 4TheWall (command-and-control hardware and software with LED/LCD displays, video wall management, AV-over-IP and IP KVM) and BirdDog (IP-based PTZ and fixed cameras and connected-workflow gear). AIMS's Andrew Starks says they help build an IPMX ecosystem across the AV signal chain.",
+     "why": "Video wall and IP camera vendors in AIMS suggests IPMX interop will reach the display and camera ends of a venue chain, not just encoders and switches. Membership alone does not mean shipping IPMX products."
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-11",
+     "end": "2027-01-11",
+     "kind": "class",
+     "name": "Class: PixelHue Remote Training",
+     "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+     "place": "Remote, 1-5 pm ET · Evolve Academy",
+     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+    },
+    {
+     "date": "2027-01-13",
+     "end": "2027-01-13",
+     "kind": "class",
+     "name": "Class: Millumin Operator Fundamentals Workshop",
+     "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+     "place": "Las Vegas · Evolve Academy",
+     "url": "https://evolveacademy.live/product/millumin/"
+    },
+    {
+     "date": "2027-01-21",
+     "end": "2027-01-22",
+     "kind": "class",
+     "name": "Class: Analog Way LivePremier Level 1",
+     "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+     "place": "Orlando · Evolve Academy",
+     "url": "https://evolveacademy.live/product/live-premier-level-1/"
+    },
+    {
+     "date": "2027-01-25",
+     "end": "2027-01-26",
+     "kind": "class",
+     "name": "Class: Millumin Certified Training in New York (advanced)",
+     "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+     "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+     "url": "https://millumin.com/nyc/"
+    },
+    {
+     "date": "2027-02-01",
+     "end": "2027-02-05",
+     "kind": "class",
+     "name": "Class: Aquilon Certified Operator Training, Level 3",
+     "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+     "place": "Buford, GA · Analog Way Academy",
+     "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+    },
+    {
+     "date": "2027-02-02",
+     "end": "2027-02-05",
+     "highlight": true,
+     "name": "ISE 2027",
+     "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+     "place": "Fira Barcelona Gran Via, Barcelona"
+    },
+    {
+     "date": "2027-04-04",
+     "end": "2027-04-07",
+     "name": "NAB Show 2027",
+     "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+     "place": "Las Vegas Convention Center, Las Vegas"
+    },
+    {
+     "date": "2027-06-12",
+     "end": "2027-06-18",
+     "highlight": true,
+     "name": "InfoComm 2027 (exhibits Jun 16-18)",
+     "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+     "place": "Orange County Convention Center, Orlando"
+    },
+    {
+     "date": "2027-09-10",
+     "end": "2027-09-13",
+     "name": "IBC2027",
+     "note": "Dates from show.ibc.org; no city or venue stated.",
+     "place": "Venue not yet stated"
+    }
+   ]
+  },
   {
    "kind": "daily",
    "date": "2026-12-20",
@@ -4323,111 +4563,6 @@
      "watch": "Pitch, pricing and shipping dates for the new rental platform, none of which have been stated.",
      "what": "Previously reported: ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve and show a new rental platform pitched as a single inventory for indoor and outdoor use. No new information today.",
      "why": "Curved-capable tile and a unified rental inventory affect LED spec and prep decisions for touring and rental shops; worth knowing before the show floor."
-    }
-   ],
-   "watch": [
-    {
-     "date": "2026-11-30",
-     "end": "2026-12-04",
-     "name": "AWS re:Invent 2026",
-     "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-     "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-    },
-    {
-     "date": "2026-12-04",
-     "end": "2026-12-08",
-     "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-     "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-     "place": "Las Vegas"
-    },
-    {
-     "date": "2026-12-07",
-     "end": "2026-12-11",
-     "kind": "class",
-     "name": "Class: Aquilon Certified Operator Training, Level 3",
-     "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Seat status unclear: the listing shows both \"1 seat left\" and \"Full session\".",
-     "place": "Buford, GA · Analog Way Academy",
-     "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-    },
-    {
-     "date": "2026-12-07",
-     "end": "2026-12-07",
-     "kind": "class",
-     "name": "Class: PixelHue Remote Training",
-     "note": "4-hour beginner course with certification, $300. The exam is required before the in-person Advanced course. Next date Jan 11.",
-     "place": "Remote, 1–5 pm ET · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-    },
-    {
-     "date": "2027-01-13",
-     "end": "2027-01-13",
-     "kind": "class",
-     "name": "Class: Millumin Operator Fundamentals Workshop",
-     "note": "1-day in-person workshop, $500, no certification.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/millumin/"
-    },
-    {
-     "date": "2027-01-21",
-     "end": "2027-01-22",
-     "kind": "class",
-     "name": "Class: Analog Way LivePremier Level 1",
-     "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-     "place": "Orlando · Evolve Academy",
-     "url": "https://evolveacademy.live/product/live-premier-level-1/"
-    },
-    {
-     "date": "2027-02-11",
-     "end": "2027-02-13",
-     "kind": "class",
-     "name": "Class: Pixera Operator Training",
-     "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-     "place": "Las Vegas · Evolve Academy",
-     "url": "https://evolveacademy.live/product/pixera/"
-    }
-   ]
-  },
-  {
-   "kind": "daily",
-   "date": "2026-11-21",
-   "headline": "Quiet day: nothing new from the vendors",
-   "topline": "No new product, firmware or standards news dated Nov 19–21 turned up across the vendor newsrooms, Panasonic, SMPTE and AWS; the only dated items are two rights stories from Sports Video Group.",
-   "items": [
-    {
-     "beat": "field",
-     "brief": "F1 Academy's U.S. media rights move to Apple TV beginning in 2027.",
-     "id": "apple-tv-f1-academy-us-2027",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/20/apple-tv-becomes-u-s-home-of-f1-academy-beginning-in-2027/"
-      }
-     ],
-     "status": "later",
-     "status_label": "From 2027",
-     "title": "Apple TV becomes U.S. home of F1 Academy from 2027",
-     "vendor": "Apple, F1 Academy",
-     "watch": "Whether Apple uses the world feed or adds U.S.-specific production.",
-     "what": "Sports Video Group reported on Nov 20 that Apple TV becomes the U.S. home of F1 Academy beginning in 2027. Details beyond the headline could not be read this run.",
-     "why": "Another motorsport property moving to a streamer; production and contribution model for the U.S. feed is not yet known."
-    },
-    {
-     "beat": "field",
-     "brief": "Two-year rights extension covers TST 2027 and 2028.",
-     "id": "nbc-sports-tst-2027-2028",
-     "sources": [
-      {
-       "label": "Sports Video Group",
-       "url": "https://www.sportsvideo.org/2026/11/20/nbc-sports-and-the-soccer-tournament-agree-to-two-year-extension-for-tst-2027-and-2028/"
-      }
-     ],
-     "status": "field",
-     "status_label": "Rights extended",
-     "title": "NBC Sports extends The Soccer Tournament for 2027 and 2028",
-     "vendor": "NBC Sports, The Soccer Tournament",
-     "watch": "Production partner and venue announcements for TST 2027.",
-     "what": "Sports Video Group reported on Nov 20 that NBC Sports and The Soccer Tournament agreed a two-year extension for TST 2027 and 2028. Production details could not be read this run.",
-     "why": "Multi-year renewals lock in summer production capacity and crew planning for those windows."
     }
    ],
    "watch": [
