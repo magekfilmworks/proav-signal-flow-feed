@@ -1,12 +1,24 @@
 {
- "generated_at": "2026-12-21T19:10:12Z",
+ "generated_at": "2026-12-22T14:33:30Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
    "feed_url": "https://www.sportsvideo.org/feed/",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Red5’s Chris Allen on Company’s Constant Work With Media over QUIC",
+     "url": "https://www.sportsvideo.org/2026/12/22/red5s-chris-allen-on-companys-constant-work-with-media-over-quic/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Heart Rate Monitoring, New Virtual Camera Angles Highlight Busy Week for WTGL, TGL, and TMRW Sports",
+     "url": "https://www.sportsvideo.org/2026/12/22/heart-rate-monitoring-new-virtual-camera-angles-highlight-busy-week-for-wtgl-tgl-and-tmrw-sports/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "SMPTE and Lawo Complete Six-City ST 2110 Training Tour Across Asia-Pacific",
      "url": "https://www.sportsvideo.org/2026/12/21/smpte-and-lawo-complete-six-city-st-2110-training-tour-across-asia-pacific/",
@@ -18,6 +30,12 @@
      "url": "https://www.sportsvideo.org/2026/12/21/awss-jason-dvorkin-on-advancements-in-agentic-generative-ai-vertical-video-cloud-adoption/",
      "date": "2026-12-21",
      "relevant": true
+    },
+    {
+     "title": "Five Takeaways From National Sports Broadcasters on What’s Ahead in 2027",
+     "url": "https://www.sportsvideo.org/2026/12/21/five-takeaways-from-national-sports-broadcasters-on-whats-ahead-in-2027/",
+     "date": "2026-12-21",
+     "relevant": false
     },
     {
      "title": "New Sponsor Spotlight: BTX’s Stephen O’Connell on Broadcast Logistics and the Road to 2027",
@@ -206,12 +224,6 @@
      "relevant": true
     },
     {
-     "title": "Vizrt Opens Closed Pilot of Agentic AI Tools for Live Production",
-     "url": "https://www.sportsvideo.org/2026/12/17/vizrt-opens-closed-pilot-of-agentic-ai-tools-for-live-production/",
-     "date": "2026-12-17",
-     "relevant": true
-    },
-    {
      "title": "Netflix Lands Exclusive U.S. Media Rights to 2030 and 2034 FIFA World Cups",
      "url": "https://www.sportsvideo.org/2026/12/17/netflix-lands-exclusive-u-s-media-rights-to-2030-and-2034-fifa-world-cups/",
      "date": "2026-12-17",
@@ -234,18 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/17/gravity-media-expands-support-of-rolex-sydney-hobart-yacht-race/",
      "date": "2026-12-17",
      "relevant": false
-    },
-    {
-     "title": "IMG, CONMEBOL Extend Digital Partnership Through 2030",
-     "url": "https://www.sportsvideo.org/2026/12/17/img-conmebol-extend-digital-partnership-through-2030/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "X Games Names Will Staeger Executive Producer of MoonPay X Games League",
-     "url": "https://www.sportsvideo.org/2026/12/17/x-games-names-will-staeger-executive-producer-of-moonpay-x-games-league/",
-     "date": "2026-12-17",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -261,8 +261,38 @@
    "ok": true,
    "feed_url": "https://www.tvtechnology.com/feeds.xml",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "The Days are Numbered for D.C.'s Tallest Broadcast Tower",
+     "url": "https://www.tvtechnology.com/infrastructure/the-days-are-numbered-for-d-c-s-tallest-broadcast-tower",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Taking a Closer Look at the New TV Ownership Rules",
+     "url": "https://www.tvtechnology.com/regulatory-legal/taking-a-closer-look-at-the-new-tv-ownership-rules",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "PR Veteran Jim Weiss Retires from Scripps",
+     "url": "https://www.tvtechnology.com/business/people/pr-veteran-jim-weiss-retires-from-scripps",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Samba Names Arthur Stein as CFO",
+     "url": "https://www.tvtechnology.com/business/people/samba-names-arthur-stein-as-cfo",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Gracenote, Jascent Introduce AI-Powered Video Intelligence Platform",
+     "url": "https://www.tvtechnology.com/platform/streaming/gracenote-jascent-introduce-ai-powered-video-intelligence-platform",
+     "date": "2026-12-21",
+     "relevant": false
+    },
     {
      "title": "Krotos Releases Krotos Studio 3.2.3",
      "url": "https://www.tvtechnology.com/production/krotos-releases-krotos-studio-3-2-3",
@@ -472,36 +502,6 @@
      "url": "https://www.tvtechnology.com/infrastructure/ip-networking/encompass-delivered-satellite-ip-and-fiber-feeds-for-pope-leos-argentina-visit",
      "date": "2026-12-14",
      "relevant": false
-    },
-    {
-     "title": "Appear Adds Motion-Compensated Frame Rate Conversion to X Platform",
-     "url": "https://www.tvtechnology.com/production/appear-adds-motion-compensated-frame-rate-conversion-to-x-platform",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Ampere: Global Streaming Revenues Have Now Surpassed Pay-TV",
-     "url": "https://www.tvtechnology.com/business/ampere-global-streaming-revenues-have-now-surpassed-pay-tv",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Appeals Court Puts Nexstar-Tegna Merger on Hold",
-     "url": "https://www.tvtechnology.com/regulatory-legal/appeals-court-puts-nexstar-tegna-merger-on-hold",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Netflix’s World Cup Deal Ignites Battle Over the Future of Free TV",
-     "url": "https://www.tvtechnology.com/business/netflixs-world-cup-deal-ignites-battle-over-the-future-of-free-tv",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Playout, FAST and Cloud Workflows: Where International Buyers Really Are in Their Decisions",
-     "url": "https://www.tvtechnology.com/insights/opinion/playout-fast-and-cloud-workflows-where-international-buyers-really-are-in-their-decisions",
-     "date": "2026-12-11",
-     "relevant": true
     }
    ],
    "items_in_feed": 50
@@ -510,8 +510,176 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
+     "url": "https://tvnewscheck.com/business/article/comcasts-brian-roberts-selling-versant-stake-to-len-blavatnik/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Fox News Media Sets New Year’s Eve Programming",
+     "url": "https://tvnewscheck.com/journalism/article/fox-news-media-sets-new-years-eve-programming/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Samba Hires Arthur Stein As CFO To Scale Media Intelligence Globally",
+     "url": "https://tvnewscheck.com/ai/article/samba-hires-arthur-stein-as-cfo-to-scale-media-intelligence-globally/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Georgia Broadcasters Announce 2027 Hall Of Fame Class",
+     "url": "https://tvnewscheck.com/people/article/georgia-broadcasters-announce-2027-hall-of-fame-class/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "The Legal Brain Behind Trump’s War On The Media",
+     "url": "https://tvnewscheck.com/people/article/the-legal-brain-behind-trumps-war-on-the-media/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Nielsen’s AI Division Strikes Partnership With LG",
+     "url": "https://tvnewscheck.com/ai/article/nielsens-ai-division-strikes-partnership-with-lg/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Inside Disney’s Multi-Generational Holiday Ad Blitz",
+     "url": "https://tvnewscheck.com/business/article/inside-disneys-multi-generational-holiday-ad-blitz/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "AI Slop Faces Gen Z Backlash As 53% Reject AI-Generated Content",
+     "url": "https://tvnewscheck.com/ai/article/ai-slop-faces-gen-z-backlash-as-53-reject-ai-generated-content/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "‘Family Guy,’ ‘Bob’s Burgers’ & ‘American Dad!’ Set February Returns On Fox",
+     "url": "https://tvnewscheck.com/programming/article/family-guy-bobs-burgers-american-dad-set-february-returns-on-fox/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "NAB Applauds Passage Of College Sports Legislation",
+     "url": "https://tvnewscheck.com/regulation/article/nab-applauds-passage-of-college-sports-legislation/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "OpenAI Shuts Down Experimental Model After Agents Create An AI ‘Daughter,’ Organize A Wedding",
+     "url": "https://tvnewscheck.com/ai/article/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Jonathan Mejia Joins WMAQ-WSNS Chicago News",
+     "url": "https://mikemcguff.blogspot.com/2026/12/jonathan-mejia-joins-nbc-5-chicago-and.html",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Broadcasters Chart Hard-Won Progress On The Path To Storycentric Workflows",
+     "url": "https://tvnewscheck.com/tech/article/broadcasters-chart-hard-won-progress-on-the-path-to-storycentric-workflows/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Trump Renamed AI ‘Super Intelligence.’ Should Your Newsroom Follow?",
+     "url": "https://tvnewscheck.com/ai/article/trump-renamed-ai-super-intelligence-should-your-newsroom-follow/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Congress Unanimously Passes AI Chip Restrictions Amid Nvidia Scandal",
+     "url": "https://tvnewscheck.com/ai/article/congress-unanimously-passes-ai-chip-restrictions-amid-nvidia-scandal/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Richard Portnow, ‘The Sopranos’ & ‘Boston Legal’ Actor, Dies At 79",
+     "url": "https://www.thewrap.com/media-platforms/tv/richard-portnow-dead-the-sopranos-boston-legal-actor/?auid=b6b14f69-7c36-4608-87a3-d1aa97dbe488&utm_medium=email&utm_campaign=Breaking%20News%208129845%20-%20Post%208129857%20-%202026-12-21%20152045&utm_content=Breaking%20News%208129845%20-%20Post%208129857%20-%202026-12-21%20152045+CID_52185244bb36ba32788eb8d010cce54a&utm_source=Email%20marketing%20software&utm_term=Richard%20Portnow%20The%20Sopranos%20and%20Boston%20Legal%20Actor%20Dies%20at%2079",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Gene Jankowski Dies: Former CBS President Was 92",
+     "url": "https://tvnewscheck.com/people/article/gene-jankowski-dies-former-cbs-president-was-92/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Glenn Leopold, ‘The Smurfs’ & ‘Scooby-Doo’ Writer, Dies At 78",
+     "url": "https://www.thewrap.com/media-platforms/tv/glenn-leopold-dead-the-smurfs-scooby-doo-writer/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Dow Adds 225, Nasdaq Climbs 129, S&P 500 Gains 48",
+     "url": "https://tvnewscheck.com/business/article/dow-adds-225-nasdaq-climbs-129-sp-500-gains-48/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "SellCord Partners With Vibe.co On Walmart TV Ads",
+     "url": "https://tvnewscheck.com/business/article/sellcord-partners-with-vibe-co-on-walmart-tv-ads/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Vance Allies Think Murdoch Outlets Are Trying To Sabotage The VP",
+     "url": "https://tvnewscheck.com/journalism/article/vance-allies-think-murdoch-outlets-are-trying-to-sabotage-the-vp/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "California Sues DraftKings",
+     "url": "https://tvnewscheck.com/business/article/california-sues-draftkings/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Nvidia’s Political Problems Complicate A Drive To Make AI A Commodity",
+     "url": "https://tvnewscheck.com/ai/article/nvidias-political-problems-complicate-a-drive-to-make-ai-a-commodity/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Amazon Inks Its First AI Shopping Deal With Outside Agent",
+     "url": "https://tvnewscheck.com/ai/article/amazon-inks-its-first-ai-shopping-deal-with-outside-agent/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "‘Call The Midwife: Sister In Arms’ Holiday Special Sets Spring Debut On PBS",
+     "url": "https://tvnewscheck.com/programming/article/call-the-midwife-sister-in-arms-holiday-special-sets-spring-debut-on-pbs/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Skydance Restructures Legal Team, Sets Plan To Incorporate AI Into Workflow",
+     "url": "https://tvnewscheck.com/ai/article/skydance-restructures-legal-team-sets-plan-to-incorporate-ai-into-workflow/",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "SMPTE, Lawo Stage SMPTE ST 2100 Training In Asia, Oceania",
+     "url": "https://www.tvtechnology.com/standards/smpte-lawo-stage-smpte-st-2100-training-in-asia-oceania",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "Krotos Releases Krotos Studio 3.2.3",
+     "url": "https://www.tvtechnology.com/production/krotos-releases-krotos-studio-3-2-3",
+     "date": "2026-12-21",
+     "relevant": false
+    },
     {
      "title": "TV PR Veteran Jim Weiss To Retire From Scripps",
      "url": "https://tvnewscheck.com/people/article/tv-pr-veteran-jim-weiss-to-retire-from-scripps/",
@@ -583,174 +751,6 @@
      "url": "https://tvnewscheck.com/journalism/article/ap-sees-midterm-election-revenue-jump-85-after-landing-major-tv-networks/",
      "date": "2026-12-21",
      "relevant": false
-    },
-    {
-     "title": "CBC/Radio-Canada To Drop Online Gambling Ads, Citing ‘Public Trust’",
-     "url": "https://tvnewscheck.com/business/article/cbc-radio-canada-to-drop-online-gambling-ads-citing-public-trust/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "David Ellison’s Scorched-Earth Campaign To Forge A Media Empire",
-     "url": "https://tvnewscheck.com/business/article/david-ellisons-scorched-earth-campaign-to-forge-a-media-empire/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "OpenAI Unveils ‘ChatGPT For Marketing’ Ahead Of IPO",
-     "url": "https://tvnewscheck.com/ai/article/openai-unveils-chatgpt-for-marketing-ahead-of-ipo/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Hollywood’s Production Exodus Is Leaving Crew Members Behind, Annie Potts Says",
-     "url": "https://tvnewscheck.com/business/article/hollywoods-production-exodus-is-leaving-crew-members-behind-annie-potts-says/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Frankie Valli Dies: Four Seasons Lead Singer, Solo Star & ‘Jersey Boys’ Subject Was 92",
-     "url": "https://deadline.com/2026/12/frankie-valli-dead-1237255472/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Lance Henriksen, Star Of ‘Aliens,’ ‘Millennium,’ Dies At 86",
-     "url": "https://variety.com/2026/tv/news/lance-henriksen-dead-aliens-millennium-1236981004/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Local TV’s Real Test Comes In 2027",
-     "url": "https://tvnewscheck.com/business/article/local-tvs-real-test-comes-in-2027/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Beyond The Linear Rundown: How Broadcasters Are Reinventing News For The Streaming Age",
-     "url": "https://tvnewscheck.com/journalism/article/beyond-the-linear-rundown-how-broadcasters-are-reinventing-news-for-the-streaming-age/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "How local broadcasters can stop revenue from leaking through their tech stack",
-     "url": "https://tvnewscheck.com/digital/article/how-local-broadcasters-can-stop-revenue-from-leaking-through-their-tech-stack/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Dow Climbs 601, Nasdaq Gains 468, S&P 500 Adds 105",
-     "url": "https://tvnewscheck.com/business/article/dow-climbs-601-nasdaq-gains-468-sp-500-adds-105/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Newsweek Files Class-Action Suit Against OpenAI Over Scraping Of Its Journalism",
-     "url": "https://tvnewscheck.com/ai/article/newsweek-files-class-action-suit-against-openai-over-scraping-of-its-journalism/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "‘Mickey’s Home Alone’ Holiday Special To Air On ABC",
-     "url": "https://tvnewscheck.com/programming/article/mickeys-home-alone-holiday-special-to-air-on-abc/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Genevieve Bujold, Star Of ‘Dead Ringers,’ ‘Coma,’ Dies At 84",
-     "url": "https://variety.com/2026/tv/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "‘Leanne’ Canceled At Netflix After Two Seasons",
-     "url": "https://tvnewscheck.com/programming/article/leanne-canceled-at-netflix-after-two-seasons/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "4TheWall, BirdDog Join AIMS Alliance",
-     "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Tegna Names John Trevino To Expanded Ohio Role",
-     "url": "https://tvnewscheck.com/business/article/tegna-names-john-trevifio-to-expanded-ohio-role/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "WMAQ Chicago To Carry Bears-Packers Christmas Game On Netflix",
-     "url": "https://tvnewscheck.com/programming/article/wmaq-chicago-to-carry-bears-packers-christmas-game-on-netflix/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Quinn Pacini Named WLNS Lansing VP-GM",
-     "url": "https://tvnewscheck.com/business/article/quinn-pacini-named-wlns-lansing-vp-gm/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Lauren Crawford Joins WSOC Charlotte after leaving KTVT Dallas",
-     "url": "https://mikemcguff.blogspot.com/2026/12/lauren-crawford-joins-wsoc-9-charlotte.html",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Radial Entertainment Launches 10 Channels On Philo",
-     "url": "https://tvnewscheck.com/programming/article/radial-entertainment-launches-10-channels-on-philo/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Gloria Morelia Leaves KRGV  News Rio Grande Valley",
-     "url": "https://mikemcguff.blogspot.com/2026/12/gloria-morelia-leaves-krgv-channel-5.html",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "VideoAmp To Measure Reach, Incremental Reach For Roblox Ads",
-     "url": "https://tvnewscheck.com/business/article/videoamp-to-measure-reach-incremental-reach-for-roblox-ads/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Michigan Passes Bill Binding Politicians To Disclose Payments To Influencers",
-     "url": "https://tvnewscheck.com/regulation/article/michigan-passes-bill-binding-politicians-to-disclose-payments-to-influencers/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Michael Jordan Started A TV Arms Race. The Stockpiles Are Shrinking",
-     "url": "https://tvnewscheck.com/programming/article/michael-jordan-started-a-tv-arms-race-the-stockpiles-are-shrinking/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Netflix Announces FIFA Men’s World Cup Deal; 2030 & 2034 Tournaments To Stream On All Subscriber Tiers In U.S.",
-     "url": "https://tvnewscheck.com/programming/article/netflix-announces-fifa-mens-world-cup-deal-2030-2034-tournaments-to-stream-on-all-subscriber-tiers-in-u-s/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
-     "url": "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?edition=144777",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Anime Was Worth $5 Billion To Netflix In 2025, Matching More Than A Third Of Its Revenue Growth",
-     "url": "https://tvnewscheck.com/business/article/anime-was-worth-5-billion-to-netflix-in-2025-matching-more-than-a-third-of-its-revenue-growth/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Hans Beimler, Writer-Producer On ‘Star Trek: The Next Generation’ & ‘Deep Space Nine,’ Dies At 73",
-     "url": "https://www.hollywoodreporter.com/tv/tv-news/hans-beimler-dead-star-trek-next-generation-deep-space-nine-1236779480/",
-     "date": "2026-12-18",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -773,8 +773,50 @@
    "ok": true,
    "feed_url": "https://www.avnetwork.com/rss",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Cloud Power: Neoscalers Offer Custom Compute for Integrators",
+     "url": "https://www.avnetwork.com/news/cloud-power-neoscalers-offer-custom-compute-for-integrators",
+     "date": "2026-12-22",
+     "relevant": true
+    },
+    {
+     "title": "SCN Stocking Stuffers: CableEZ Sampler Pack",
+     "url": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cableez-sampler-pack",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Kordz Group Makes Strategic Investment in Blustream",
+     "url": "https://www.avnetwork.com/news/kordz-group-makes-strategic-investment-in-blustream",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "AV/IT Experts On Audio",
+     "url": "https://www.avnetwork.com/news/av-it-experts-on-audio",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "JUST IN: FORTÉ Acquires Niza",
+     "url": "https://www.avnetwork.com/news/forte-acquires-niza",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "AV Technology Manager's Guide: Great Installs of 2026 & Your Pain Points Answered",
+     "url": "https://www.avnetwork.com/news/av-technology-managers-guide-great-installs-of-2026-and-your-pain-points-answered",
+     "date": "2026-12-21",
+     "relevant": false
+    },
+    {
+     "title": "AV Technology Manager's Guide to Sporting AV/IT",
+     "url": "https://www.avnetwork.com/features/av-technology-managers-guide-to-sporting-av-it",
+     "date": "2026-12-21",
+     "relevant": false
+    },
     {
      "title": "Don't Let AI Drive You Into a River",
      "url": "https://www.avnetwork.com/news/dont-let-ai-drive-you-into-a-river",
@@ -960,54 +1002,6 @@
      "url": "https://www.avnetwork.com/news/on-audio-ampetronic-listen-technologies",
      "date": "2026-12-12",
      "relevant": false
-    },
-    {
-     "title": "Designing the Venue for a Story Yet to Be Told",
-     "url": "https://www.avnetwork.com/news/designing-the-venue-for-a-story-yet-to-be-told",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "Now Available: The Integration Guide to Video Displays and Mounts",
-     "url": "https://www.avnetwork.com/news/now-available-the-integration-guide-to-video-display-and-mounts",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "On Audio: Renkus-Heinz",
-     "url": "https://www.avnetwork.com/news/on-audio-renkus-heinz",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "No Code Required: Neat Brings Agentic App Creation Across Its Device Fleet",
-     "url": "https://www.avnetwork.com/news/no-code-required-neat-brings-agentic-app-creation-across-its-device-fleet",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "SCN Author Alert: Mark J. Pescatore",
-     "url": "https://www.avnetwork.com/news/scn-author-alert-mark-j-pescatore",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "SCN Stocking Stuffers: C2G USB-C to USB-C Active Optical Cable",
-     "url": "https://www.avnetwork.com/news/scn-stocking-stuffers-c2g-usb-c-to-usb-c-active-optical-cable",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "How a Fire Station Enhanced Its Emergency Communications with AtlasIED",
-     "url": "https://www.avnetwork.com/news/how-a-fire-station-enhanced-its-emergency-communications-with-atlasied",
-     "date": "2026-12-11",
-     "relevant": false
-    },
-    {
-     "title": "SCN Top 50: The Nexus Effect",
-     "url": "https://www.avnetwork.com/news/scn-top-50-the-nexus-effect",
-     "date": "2026-12-11",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -1023,8 +1017,56 @@
    "ok": true,
    "feed_url": "https://www.digitalavmagazine.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "5G SA, XGS-PON y 64 metros cuadrados de LED: la nueva tecnología de LaCabina (Telefónica)",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/telefonica-lacabina-led-madrid/",
+     "date": "2026-12-22",
+     "relevant": true
+    },
+    {
+     "title": "Verdant Sound: un refugio sonoro equipado con monitores Genelec",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/verdant-sound-monitores-genelec/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Solid State Logic viaja a ISE 2027 con todas sus novedades: L350 Plus, S500m, Odyssey Future Analogue…",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/solid-state-logic-ise-2027-l350-plus-system-t-odyssey/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "L-Acoustics sonoriza la nueva sala de conciertos del Aston Villa: Sports Illustrated Warehouse One",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/l-acoustics-aston-villa-warehouse-one/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Powersoft y K-array entran en la aviación privada de la mano de SkyCinema Aviation",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/powersoft-k-array-skycinema-aviation-aviones-privados/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Navigalia vuelve al Guadalquivir con pantallas de agua, láser y fuego de la mano de Acciona",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/acciona-navigalia-tiempo-regalo-sevilla-guadalquivir/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Más de 60 altavoces convierten la sala de congresos de Heidelberg en un auditorio sinfónico",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/wireworx-vivace-acustica-activa-centro-congresos-heidelberg/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Lectrosonics L1: nuevo micrófono de solapa con cápsula MEMS de Sonaura y tolerancia de 0,5 dB",
+     "url": "https://www.digitalavmagazine.com/2026/12/22/lectrosonics-l1-nuevo-microfono-de-solapa-con-capsula-mems-de-sonaura-y-tolerancia-de-05-db/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "Souly adapta su set noche tras noche con los efectos visuales de Disguise EX 3+",
      "url": "https://www.digitalavmagazine.com/2026/12/21/souly-disguise-ex-3-efectos-visuales-festivales/",
@@ -1074,18 +1116,6 @@
      "relevant": false
     },
     {
-     "title": "‘The Snowman’ cautiva al público londinense con efectos escénicos en tiempo real gracias a Disguise",
-     "url": "https://www.digitalavmagazine.com/2026/12/18/disguise-ex-2c-muneco-nieve-peacock-theatre/",
-     "date": "2026-12-18",
-     "relevant": true
-    },
-    {
-     "title": "Las pantallas Sony Bravia Professional dan forma a la ‘A New Sport Language’ en París",
-     "url": "https://www.digitalavmagazine.com/2026/12/18/sony-bravia-new-sport-language-paris-exposicion/",
-     "date": "2026-12-18",
-     "relevant": true
-    },
-    {
      "title": "QuickLink amplía con StudioPro AiCL el control inteligente y la automatización de producciones en directo",
      "url": "https://www.digitalavmagazine.com/2026/12/18/quicklink-studiopro-aicl-control-inteligente-automatizacion-produccion/",
      "date": "2026-12-18",
@@ -1108,42 +1138,6 @@
      "url": "https://www.digitalavmagazine.com/2026/12/18/displayce-dooh-agentic-suite-plataformas-ad-tech/",
      "date": "2026-12-18",
      "relevant": false
-    },
-    {
-     "title": "La MTSU renueva su Esports Level Up Arena con un sistema AV-over-IP de Extron integrado por AVDG",
-     "url": "https://www.digitalavmagazine.com/2026/12/18/avdg-mtsu-esports-extron-nav/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "De un banco a un teatro: WSDG firma el diseño acústico del nuevo Strongbox Theater",
-     "url": "https://www.digitalavmagazine.com/2026/12/18/wsdg-strongbox-theater-diseno-acustico/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "La gira “The Lucky Me” de Hilary Duff adapta sus efectos visuales de salas a pabellones con Brompton",
-     "url": "https://www.digitalavmagazine.com/2026/12/17/brompton-tessera-gira-hilary-duff/",
-     "date": "2026-12-17",
-     "relevant": true
-    },
-    {
-     "title": "Genelec Smart IP sonoriza el nuevo hotel literario de Akureyri, en el norte de Islandia",
-     "url": "https://www.digitalavmagazine.com/2026/12/17/genelec-smart-ip-skald-akureyri-hilton-islandia/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Martin Audio sonoriza el recorrido lumínico inmersivo ‘The Enchanted Garden’",
-     "url": "https://www.digitalavmagazine.com/2026/12/17/martin-audio-enchanted-garden-audio-inmersivo/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "IMOOH y Wildstone instalan tres pantallas DOOH en la fachada del centro comercial Camelias de Vigo",
-     "url": "https://www.digitalavmagazine.com/2026/12/17/impact-ooh-imooh-dooh-camelias-vigo-wildstone/",
-     "date": "2026-12-17",
-     "relevant": false
     }
    ],
    "items_in_feed": 20
@@ -1152,8 +1146,26 @@
    "ok": true,
    "feed_url": "https://www.installation-international.com/feed",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Fourier Audio system bridges eras for London musical",
+     "url": "https://www.installation-international.com/case-studies/fourier-audio-system-bridges-eras-for-london-musical",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "VITEC prepares to highlight Datapath integration",
+     "url": "https://www.installation-international.com/business/ise-2027/vitec-prepares-to-highlight-datapath-integration",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "KV2 Audio system handles Tunisia’s coastal festival",
+     "url": "https://www.installation-international.com/case-studies/kv2-audio-system-handles-tunisias-coastal-festival",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "CLT appoints Lang UK to distribute LED displays",
      "url": "https://www.installation-international.com/business/distribution/clt-appoints-lang-uk-to-distribute-led-displays",
@@ -1167,14 +1179,14 @@
      "relevant": true
     },
     {
-     "title": "Genelec Smart IP handles Icelandic hotel soundscape",
-     "url": "https://www.installation-international.com/case-studies/genelec-smart-ip-handles-icelandic-hotel-soundscape",
+     "title": "CODA Audio system drives Times Square festival",
+     "url": "https://www.installation-international.com/case-studies/coda-audio-system-drives-times-square-festival",
      "date": "2026-12-21",
      "relevant": false
     },
     {
-     "title": "CODA Audio system drives Times Square festival",
-     "url": "https://www.installation-international.com/case-studies/coda-audio-system-drives-times-square-festival",
+     "title": "Genelec Smart IP handles Icelandic hotel soundscape",
+     "url": "https://www.installation-international.com/case-studies/genelec-smart-ip-handles-icelandic-hotel-soundscape",
      "date": "2026-12-21",
      "relevant": false
     },
@@ -1245,18 +1257,6 @@
      "relevant": false
     },
     {
-     "title": "Global LED display revenue rebounds in Q3 2026",
-     "url": "https://www.installation-international.com/technology/displays-signage/global-led-display-revenue-rebounds-in-q3-2026",
-     "date": "2026-12-16",
-     "relevant": true
-    },
-    {
-     "title": "New Digital Projection laser projectors to debut",
-     "url": "https://www.installation-international.com/business/ise-2027/new-digital-projection-laser-projectors-to-debut",
-     "date": "2026-12-16",
-     "relevant": true
-    },
-    {
      "title": "Stage Precision powers d&b’s London experience centre",
      "url": "https://www.installation-international.com/case-studies/stage-precision-powers-dbs-london-experience-centre",
      "date": "2026-12-16",
@@ -1265,12 +1265,6 @@
     {
      "title": "Wesco Anixter highlights AV and security integration",
      "url": "https://www.installation-international.com/business/ise-2027/wesco-anixter-highlights-av-and-security-integration",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "nsign lines up Samsung CMS switch demo",
-     "url": "https://www.installation-international.com/business/ise-2027/nsign-lines-up-samsung-cms-switch-demo",
      "date": "2026-12-16",
      "relevant": false
     }
