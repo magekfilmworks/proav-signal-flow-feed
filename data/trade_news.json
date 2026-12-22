@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:33:30Z",
+ "generated_at": "2026-12-22T16:56:08Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -7,6 +7,54 @@
    "error": null,
    "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "AyM Sports Relies on Blackmagic Design Workflow Across 10 OB Trucks",
+     "url": "https://www.sportsvideo.org/2026/12/22/aym-sports-relies-on-blackmagic-design-workflow-across-10-ob-trucks/",
+     "date": "2026-12-22",
+     "relevant": true
+    },
+    {
+     "title": "Naoya Inoue and Bruce Carrington to Fight at Tokyo Dome in Netflix’s First Live Boxing Event From Japan",
+     "url": "https://www.sportsvideo.org/2026/12/22/naoya-inoue-and-bruce-carrington-to-fight-at-tokyo-dome-in-netflixs-first-live-boxing-event-from-japan/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Mary Nutter Collegiate Classic Adds The Nutter Derby and The Nutter Cup for 2027",
+     "url": "https://www.sportsvideo.org/2026/12/22/mary-nutter-collegiate-classic-adds-the-nutter-derby-and-the-nutter-cup-for-2027/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "NHL Releases Rendering of Rice-Eccles Stadium Field Design for Discover NHL Winter Classic in Salt Lake City",
+     "url": "https://www.sportsvideo.org/2026/12/22/nhl-releases-rendering-of-rice-eccles-stadium-field-design-for-discover-nhl-winter-classic-in-salt-lake-city/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "X Games CEO Jeremy Bloom Named to Sports Business Journal’s Inaugural Impact CEOs List",
+     "url": "https://www.sportsvideo.org/2026/12/22/x-games-ceo-jeremy-bloom-named-to-sports-business-journals-inaugural-impact-ceos-list/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "HBS’s Ronald den Hollander on Producing 2026 FIFA Men’s World Cup, Adjusting to New Role of CEO",
+     "url": "https://www.sportsvideo.org/2026/12/22/hbss-ronald-den-hollander-on-producing-2026-fifa-mens-world-cup-adjusting-to-new-role-of-ceo/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Q&A: Albert Lai on AI Agents in the Control Room and the Rise of ‘Liquid Content’",
+     "url": "https://www.sportsvideo.org/2026/12/22/qa-albert-lai-on-ai-agents-in-the-control-room-and-the-rise-of-liquid-content/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Amid Regional Sports Network Upheaval, the Games Go On and Broadcast Innovation Still Reigns",
+     "url": "https://www.sportsvideo.org/2026/12/22/amid-regional-sports-network-upheaval-the-games-go-on-and-broadcast-innovation-still-reigns/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "Red5’s Chris Allen on Company’s Constant Work With Media over QUIC",
      "url": "https://www.sportsvideo.org/2026/12/22/red5s-chris-allen-on-companys-constant-work-with-media-over-quic/",
@@ -198,54 +246,6 @@
      "url": "https://www.sportsvideo.org/2026/12/18/mls-productions-to-deploy-iphone-goal-cams-ar-graphics-for-apple-tv-broadcast-of-mls-cup/",
      "date": "2026-12-18",
      "relevant": false
-    },
-    {
-     "title": "BallerCam, GameChanger Improved Integration Makes Live Streaming Easier",
-     "url": "https://www.sportsvideo.org/2026/12/18/ballercam-gamechanger-improved-integration-makes-live-streaming-easier/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Heard Around SVG Summit: NHL Referees Go Digital as NBA-Tested Q5X PlayerMic X Becomes Available for Commercial Release",
-     "url": "https://www.sportsvideo.org/2026/12/18/heard-around-svg-summit-nhl-referees-go-digital-as-nba-tested-q5x-playermic-x-becomes-available-for-commercial-release/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Ultra-Low–Latency Streaming Helps University of Florida’s WRUF-FM Bring Gator Fans Closer to the Action",
-     "url": "https://www.sportsvideo.org/2026/12/18/ultra-low-latency-streaming-helps-university-of-floridas-wruf-fm-bring-gator-fans-closer-to-the-action/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Brazil’s Liga Nacional de Futsal Adopts Haivision Cellular Video Transmission",
-     "url": "https://www.sportsvideo.org/2026/12/17/brazils-liga-nacional-de-futsal-adopts-haivision-cellular-video-transmission/",
-     "date": "2026-12-17",
-     "relevant": true
-    },
-    {
-     "title": "Netflix Lands Exclusive U.S. Media Rights to 2030 and 2034 FIFA World Cups",
-     "url": "https://www.sportsvideo.org/2026/12/17/netflix-lands-exclusive-u-s-media-rights-to-2030-and-2034-fifa-world-cups/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "At 2026 SVG Summit, Sports-Production Industry Takes Stock of a Historic Year, Looks Ahead to 2027",
-     "url": "https://www.sportsvideo.org/2026/12/17/at-2026-svg-summit-sports-production-industry-takes-stock-of-a-historic-year-looks-ahead-to-2027/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Jordan Bazant Named Big 12 Commissioner",
-     "url": "https://www.sportsvideo.org/2026/12/17/jordan-bazant-named-big-12-commissioner/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Gravity Media Expands Support of Rolex Sydney Hobart Yacht Race",
-     "url": "https://www.sportsvideo.org/2026/12/17/gravity-media-expands-support-of-rolex-sydney-hobart-yacht-race/",
-     "date": "2026-12-17",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -263,6 +263,24 @@
    "error": null,
    "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Media HR Group C2HR to Shut Down Dec. 31 After 30-Year Run",
+     "url": "https://www.tvtechnology.com/business/people/media-hr-group-c2hr-to-shut-down-dec-31-after-30-year-run",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Red Bee Media Completes Major DataMiner rebuild",
+     "url": "https://www.tvtechnology.com/infrastructure/cloud/red-bee-media-completes-major-dataminer-rebuild",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "OpenArt AI Introduces IP Safety Check for AI-Generated Videos",
+     "url": "https://www.tvtechnology.com/infrastructure/security/openart-ai-introduces-ip-safety-check-for-ai-generated-videos",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "The Days are Numbered for D.C.'s Tallest Broadcast Tower",
      "url": "https://www.tvtechnology.com/infrastructure/the-days-are-numbered-for-d-c-s-tallest-broadcast-tower",
@@ -484,24 +502,6 @@
      "url": "https://www.tvtechnology.com/business/bia-local-advertising-will-top-usd187-billion-in-2027",
      "date": "2026-12-14",
      "relevant": false
-    },
-    {
-     "title": "QuickLink Introduces StudioPro AiCL",
-     "url": "https://www.tvtechnology.com/production/live-production/quicklink-introduces-studiopro-aicl",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Michael Schneider Joins PSSI Global Services as Project Manager",
-     "url": "https://www.tvtechnology.com/business/people/michael-schneider-joins-pssi-global-services-as-project-manager",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Encompass Delivered Satellite, IP and Fiber Feeds for Pope Leo’s Argentina Visit",
-     "url": "https://www.tvtechnology.com/infrastructure/ip-networking/encompass-delivered-satellite-ip-and-fiber-feeds-for-pope-leos-argentina-visit",
-     "date": "2026-12-14",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -512,6 +512,24 @@
    "error": null,
    "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Gray Media Announces Retirements Of Five GMs",
+     "url": "https://tvnewscheck.com/business/article/gray-media-announces-retirements-of-five-gms/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "NewsNation To Air 2026 Year In Review On Christmas Day",
+     "url": "https://tvnewscheck.com/journalism/article/newsnation-to-air-2026-year-in-review-on-christmas-day/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
+    {
+     "title": "Nielsen Inks Multiyear Measurement Deal With Comcast NBCU",
+     "url": "https://tvnewscheck.com/business/article/nielsen-inks-multiyear-measurement-deal-with-comcast-nbcu/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
      "url": "https://tvnewscheck.com/business/article/comcasts-brian-roberts-selling-versant-stake-to-len-blavatnik/",
@@ -731,24 +749,6 @@
     {
      "title": "Tegna hiring Austin-Based Texas Capitol Reporter & Photojournalist",
      "url": "https://mikemcguff.blogspot.com/2026/12/tegna-hiring-austin-based-texas-capitol.html",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Nick Mantas Leaves KPRC Houston",
-     "url": "https://mikemcguff.blogspot.com/2026/12/nick-mantas-leaves-kprc-2-houston.html",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "The Surprisingly Difficult Art Of Writing A Hallmark Christmas Movie",
-     "url": "https://tvnewscheck.com/programming/article/the-surprisingly-difficult-art-of-writing-a-hallmark-christmas-movie/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "AP Sees Midterm Election Revenue Jump 85% After Landing Major TV Networks",
-     "url": "https://tvnewscheck.com/journalism/article/ap-sees-midterm-election-revenue-jump-85-after-landing-major-tv-networks/",
      "date": "2026-12-21",
      "relevant": false
     }
@@ -1275,8 +1275,14 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-21",
+   "newest_item_date": "2026-12-22",
    "items": [
+    {
+     "title": "Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors",
+     "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/",
+     "date": "2026-12-22",
+     "relevant": false
+    },
     {
      "title": "AyM Sports Uses 60 Blackmagic URSA Broadcast G2 Cameras for Mexican League Coverage",
      "url": "https://www.provideocoalition.com/aym-sports-blackmagic-cameras/",
@@ -1329,12 +1335,6 @@
      "title": "Digital Heaven Launches CaptionMaster Mac App for Open and Closed Captions",
      "url": "https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/",
      "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Hasselblad Announces the XCD 1,7/65E, Its First XCD Exclusive Prime",
-     "url": "https://www.provideocoalition.com/hasselblad-xcd-1-7-65e-lens-announced/",
-     "date": "2026-12-17",
      "relevant": false
     }
    ],
