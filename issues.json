@@ -1,6 +1,120 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-23",
+      "headline": "Quiet day: AyM Sports' 10 Blackmagic OB trucks",
+      "topline": "Quiet day: no new screen-processing, switching, replay or cloud product news inside the window from the vendors tracked; the one verifiable story is AyM Sports' Blackmagic-based OB fleet in Mexico.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "Mexican producer details 60 URSA Broadcast G2 cameras and 40+ ATEM switchers across 10 OB trucks.",
+          "category": "Switching",
+          "id": "aym-sports-blackmagic-10-ob-trucks-dec2026",
+          "sources": [
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/aym-sports-blackmagic-cameras/"
+            },
+            {
+              "label": "SVG (Sports Video Group)",
+              "url": "https://www.sportsvideo.org/2026/12/22/aym-sports-relies-on-blackmagic-design-workflow-across-10-ob-trucks/"
+            }
+          ],
+          "spec": "60 URSA Broadcast G2; 40+ ATEM (Constellation 8K, 4 M/E Constellation 4K and HD); ATEM Camera Control Panels; SmartScope Duo 4K, SmartView Duo",
+          "status": "field",
+          "status_label": "Deployment",
+          "tags": [
+            "switching",
+            "cameras",
+            "deployment"
+          ],
+          "title": "AyM Sports runs 10 OB trucks on Blackmagic ATEM and URSA Broadcast G2",
+          "vendor": "Blackmagic Design / AyM Sports",
+          "watch": "Whether the planned expandable trucks add Blackmagic IP or cloud-connected routing; the coverage names no router models.",
+          "what": "Per ProVideo Coalition's coverage, AyM Sports uses 60 Blackmagic URSA Broadcast G2 cameras and more than 40 ATEM switchers across 10 OB trucks. The switchers are tiered: ATEM Constellation 8K for flagship high-I/O shows, 4 M/E Constellation 4K for Ultra HD feeds, and 4 M/E Constellation HD for standard HD and remote events. The fleet covers the Mexican Baseball League (LMB), Liga de Expansion MX and other leagues, with more than 20 tournaments a day and a 400-person event team; AyM plans new expandable trucks.",
+          "why": "A working reference for tiering ATEM Constellation models by show size across a multi-truck fleet, with camera control panels and SmartScope monitoring standardised. The coverage is vendor-aligned, so treat the workflow claims as Blackmagic's and AyM's own."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-22",
@@ -4496,95 +4610,6 @@
           "watch": "Pitch, pricing and shipping dates for the new rental platform, none of which have been stated.",
           "what": "Previously reported: ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve and show a new rental platform pitched as a single inventory for indoor and outdoor use. No new information today.",
           "why": "Curved-capable tile and a unified rental inventory affect LED spec and prep decisions for touring and rental shops; worth knowing before the show floor."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Seat status unclear: the listing shows both \"1 seat left\" and \"Full session\".",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300. The exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        }
-      ]
-    },
-    {
-      "kind": "weekly",
-      "date": "2026-11-23",
-      "week_start": "2026-11-16",
-      "week_end": "2026-11-22",
-      "headline": "Quiet week: no new vendor news confirmed",
-      "topline": "Nothing new could be confirmed from the vendor, Barco, Blackmagic, Panasonic, SMPTE or AWS pages this run because page fetches were refused; web search surfaced only a follow-up on Riot's remote-production playbook.",
-      "items": [
-        {
-          "beat": "field",
-          "brief": "SVG details Riot's next-gen remote production: Contribution 2.0, vertical video and IRL streaming.",
-          "id": "svg-riot-remote-production-playbook-2026-11-16",
-          "sources": [
-            {
-              "label": "Sports Video Group",
-              "url": "https://sportsvideo.org/2026/11/16/inside-riot-games-next-gen-remote-production-playbook-from-contribution-2-0-to-vertical-video-and-irl-streaming"
-            }
-          ],
-          "status": "field",
-          "status_label": "Deployment story",
-          "title": "Riot Games remote-production playbook",
-          "vendor": "Riot Games; Sports Video Group",
-          "watch": "Read the full SVG article for contribution specs before citing numbers.",
-          "what": "Sports Video Group published a Nov 16 piece on Riot Games' remote production approach, covering Contribution 2.0, vertical video and IRL streaming. Only the headline was readable this run; the Worlds Grand Final Barclays Center story was covered Nov 17.",
-          "why": "A large esports producer's remote-first workflow is a reference point for venue-to-cloud contribution design."
         }
       ],
       "watch": [
