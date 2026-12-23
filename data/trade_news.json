@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:16:33Z",
+ "generated_at": "2026-12-23T16:42:48Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -264,6 +264,12 @@
    "newest_item_date": "2026-12-23",
    "items": [
     {
+     "title": "FCC Appeals Judge's Block Against Early ABC License Renewal",
+     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-appeals-judges-block-against-early-abc-license-renewal",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
      "title": "FCC Sets Lump Sum Payout Conditions for C-Band Reimbursement",
      "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-sets-lump-sum-payout-conditions-for-c-band-reimbursement",
      "date": "2026-12-23",
@@ -496,12 +502,6 @@
      "url": "https://www.tvtechnology.com/production/sports-production/spectrum-sportsnet-to-cease-carrying-l-a-lakers-at-the-end-of-the-2026-2027-regular-season",
      "date": "2026-12-15",
      "relevant": false
-    },
-    {
-     "title": "Vizrt Agentic AI Pilot Aims at Real-World Production Workflows",
-     "url": "https://www.tvtechnology.com/production/vizrt-agentic-ai-pilot-aims-at-real-world-production-workflows",
-     "date": "2026-12-14",
-     "relevant": true
     }
    ],
    "items_in_feed": 50
@@ -512,6 +512,24 @@
    "error": null,
    "newest_item_date": "2026-12-23",
    "items": [
+    {
+     "title": "TAFE NSW Students Train On Brompton LED Processing In New Virtual Production Studio",
+     "url": "https://tvnewscheck.com/tech/article/tafe-nsw-students-train-on-brompton-led-processing-in-new-virtual-production-studio/",
+     "date": "2026-12-23",
+     "relevant": true
+    },
+    {
+     "title": "KXAS DFW To Present ‘Lone Star NYE 2027’ On Dec. 31",
+     "url": "https://tvnewscheck.com/programming/article/kxas-dfw-to-present-lone-star-nye-2027-on-dec-31/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
+     "title": "HD Broadcast Expands OB Fleet With New Expander Vehicle",
+     "url": "https://tvnewscheck.com/tech/article/hd-broadcast-expands-ob-fleet-with-new-expander-vehicle/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
     {
      "title": "KPRC Taps Joy Addison As ‘Houston Life’ Co-Host",
      "url": "https://mikemcguff.blogspot.com/2026/12/joy-addison-named-houston-life-co-host.html",
@@ -731,24 +749,6 @@
     {
      "title": "Nielsen Inks Multiyear Measurement Deal With Comcast NBCU",
      "url": "https://tvnewscheck.com/business/article/nielsen-inks-multiyear-measurement-deal-with-comcast-nbcu/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
-     "url": "https://tvnewscheck.com/business/article/comcasts-brian-roberts-selling-versant-stake-to-len-blavatnik/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Fox News Media Sets New Year’s Eve Programming",
-     "url": "https://tvnewscheck.com/journalism/article/fox-news-media-sets-new-years-eve-programming/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Samba Hires Arthur Stein As CFO To Scale Media Intelligence Globally",
-     "url": "https://tvnewscheck.com/ai/article/samba-hires-arthur-stein-as-cfo-to-scale-media-intelligence-globally/",
      "date": "2026-12-22",
      "relevant": false
     }
@@ -1290,6 +1290,42 @@
    "newest_item_date": "2026-12-23",
    "items": [
     {
+     "title": "RØDE firmware update adds USB-C 4K ISO recording & more to RØDEcaster Video capture modes with version 1.5",
+     "url": "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5/",
+     "date": "2026-12-23",
+     "relevant": true
+    },
+    {
+     "title": "Panasonic Updates LUMIX Flow and LUMIX Lab With SHX1 Support",
+     "url": "https://www.provideocoalition.com/panasonic-lumix-flow-lab-app-updates/",
+     "date": "2026-12-23",
+     "relevant": true
+    },
+    {
+     "title": "Tamron Ends Review After Sony Withdraws Acquisition Proposal",
+     "url": "https://www.provideocoalition.com/sony-withdraws-tamron-acquisition-proposal/",
+     "date": "2026-12-23",
+     "relevant": true
+    },
+    {
+     "title": "Art of the Frame Podcast: Editors on Editing with “Behemoth” Editor John Gilroy",
+     "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-editors-on-editing-with-behemoth-editor-john-gilroy/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
+     "title": "Fujifilm RAW FILE CONVERTER EX 3.0 Adds X-T30 III Support",
+     "url": "https://www.provideocoalition.com/fujifilm-raw-file-converter-ex-3-x-t30-iii-compatibility/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
+     "title": "Omnicom’s Adobe Practice Releases Adobe MAX 2026 Wrap-Up Report",
+     "url": "https://www.provideocoalition.com/omnicom-adobe-max-2026-report/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
      "title": "TECNO reveals a 260mm telephoto adapter for smartphones",
      "url": "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones/",
      "date": "2026-12-23",
@@ -1311,42 +1347,6 @@
      "title": "Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors",
      "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/",
      "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "AyM Sports Uses 60 Blackmagic URSA Broadcast G2 Cameras for Mexican League Coverage",
-     "url": "https://www.provideocoalition.com/aym-sports-blackmagic-cameras/",
-     "date": "2026-12-21",
-     "relevant": true
-    },
-    {
-     "title": "Tilta Releases Speed Pan Cine Rigging Kit for Larger Cinema Cameras at $149",
-     "url": "https://www.provideocoalition.com/tilta-speed-pan-cine-rigging-kit/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Frame.io Introduces Upload Links for Contributors Without Accounts",
-     "url": "https://www.provideocoalition.com/frame-io-upload-links/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "You Can Use Substance in After Effects, and It’s Less Scary Than It Sounds",
-     "url": "https://www.provideocoalition.com/you-can-use-substance-in-after-effects-and-its-less-scary-than-it-sounds/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Canon Firmware Updates Are Available Now for the C400, C80, C50 and R5 C",
-     "url": "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c/",
-     "date": "2026-12-20",
-     "relevant": true
-    },
-    {
-     "title": "My “Best of PVC Post Production” for 2026",
-     "url": "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026/",
-     "date": "2026-12-19",
      "relevant": false
     }
    ],

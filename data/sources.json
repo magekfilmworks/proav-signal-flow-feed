@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:16:33Z",
+ "generated_at": "2026-12-23T16:42:48Z",
  "sources": {
   "panasonic_whatsnew": {
    "url": "https://pro-av.panasonic.net/en/whatsnew/",
@@ -333,43 +333,43 @@
   },
   "evolve_livepremier_l1": {
    "url": "https://evolveacademy.live/product/live-premier-level-1/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2065,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Live Premier Level 1 – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nImage Processing\nIn Person\nManufacture Certified\nLive Premier Level 1\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\n2 Days\nCertification:\nYes\n$ 1,200.00\nTrainings\nChoose an option January 21-22 Orlando April 20-21 Orlando Clear\nLive Premier Level 1 quantity\nAdd To cart\nLearn basic concepts and operating principles behind the Aquilon 4K/8K video presentation and management systems of the LivePremier Series. Complete review of the Live Premier platform to operate the Aquilon presentation systems in a variety of environments: live events, fixed installations, etc. Including how to deploy and use the main features of the LivePremier series products to run a variety of video displays.\nParticipants must provide:\nFamiliarities with video signals (formats, connectors, HDCP and EDID)\nBasic understanding of image processing\nFamiliarity with video presentation switchers\nBasic computer and network experience\nRecommended Prerequisites: LivePremier from A to Z online training\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nPixelhue level 2-Advanced Certification\nBarco UDM Certified Projection\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_encore3": {
    "url": "https://evolveacademy.live/product/encore3-certified-specialist/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2931,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Encore3 Certified Specialist – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nAll Courses\nImage Processing\nIn Person\nManufacture Certified\nEncore3 Certified Specialist\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\n3 Days\nCertification:\nYes\nOut of stock\nThis product is currently out of stock and unavailable.\nEncore3 Specialist\nThis course is designed for those familiar with the Event Master E2 as well as those new to Barco Image Processing.\nTopics covered include:\nEncore3 hardware components\nSystem configuration\nProgramming Presets in Event Master Ver. 10\nCueing external devices\nLinking Encore3 processors\nProcessing for LED Walls\nTarget Audience\nFreelance Events professionals\nFixed install Deployment engineers\nTechnical customer support engineering staff\nPrerequisites\nStudents should be familiar with basic video formats and connectors such as HDMI, DisplayPort and SDI. Experience with multi-destination screen switching is a plus. Certification will be given based on successful completion of both a practical and online exam. There are no course pre-requisites.\nStudents must bring a Windows OS based laptop to run the Event Master Version 10 software.\nObjective\nStudents will engage in hands-on activities in order to enhance their understanding of the lesson materials. They will gain the required At the end of the session the attendee will be able to:\n* Successfully install an Encore3 system\n* Successfully operate an Encore3 system\n* Be able to do basic troubleshooting\nParticipants must provide their own laptop computer with the following minimum specifications:\nIntel Core i5 or greater with at least 4GB of System RAM\nBuilt-in Display with native resolution 1920×1080 or higher\nWindows 7, Windows 10, or Mac w/OS X (High Sierra or greater).\nBuilt-in RJ-45 Ethernet port (USB to RJ-45 Dongle must be supplied by attendee if not built-in).1\nA full-sized wired or wireless mouse is suggested.\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nPixelhue level 2-Advanced Certification\nBarco UDM Certified Projection\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_pixelhue_l2": {
    "url": "https://evolveacademy.live/product/pixelhue-level-2-advanced-certification/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 3337,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Pixelhue level 2-Advanced Certification – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nImage Processing\nIn Person\nManufacture Certified\nPixelhue level 2-Advanced Certification\nMust complete Practitioner First.\nType:\nIn-Person\nSkill Level:\nIntermediate\nDuration:\n2 Days\nCertification:\nYes\nThis product is currently out of stock and unavailable.\nLevel 2 Certification\nPixelhue Certified Advanced Training. Level 2\nThis advanced two-day training program provides an in-depth exploration of the Q8 presentation switcher, P-Series presentation switchers, and U5 controllers. As the second level of Pixelhue certification, the course focuses on advanced system configurations, controller programming, and techniques for managing complex setups in large-scale venue environments\nAttendees will learn the setup and operation of complex systems using the Pixelflow software for use in mid-sized and large events including LED walls, blended projection screens, auxiliary screens, redundancy and more.\nKey topics include:\n-Edge Blending – Techniques for seamless multi-projector image alignment and blending.\n-Cut & Fill – Advanced layer and content management for professional video production.\n-Key Frame & DSK (Downstream Keying) – Dynamic video effects, overlays, and transitions.\n-Dante & Audio Matrix – Advanced audio routing, management, and integration with Dante networks.\n-Synchronization – Managing multiple interfaces and devices within a single machine for precise sync.\n-Latency Management – Optimization techniques for reducing system and signal delays.\n-Console & Equipment Overview – Comprehensive introduction to hardware components.\n-MIDI & Timecode – External device control and time-based event automation.\n-KVM & Companion Control – Efficient control setups for multi-system operations.\n-Custom Button Programming – Creating tailored control workflows for unique applications.\nAttendees must complete and pass a written and practical examination to earn the Pixelhue certification.\nUpon successful completion of the training course, attendees will be granted the title of Pixelhue Certified Advanced Operator\nAttendees are required to provide their own laptop for use during class. Pixelhue supports Windows 10 and 11 machines and Apple OS.\nAn ethernet port or suitable ethernet adapter is required.\nAn external mouse is highly recommended\nYou Might Like\nNetgear AV Level 2 Certification\nPanasonic Camera EIC\n$ 2,000.00\n/ Month\nBarco UDM Certified Projection\nWatchout 7\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_pixelhue_remote": {
    "url": "https://evolveacademy.live/product/pixelhue-remote-training/",
-   "ok": true,
-   "http_status": 200,
-   "error": null,
+   "ok": false,
+   "http_status": 429,
+   "error": "HTTP 429",
    "newest_date_seen": null,
-   "chars_total": 2704,
+   "chars_total": 0,
    "truncated": false,
-   "text": "Pixelhue Remote Training – The Evolve Academy\nSkip to main content\nTraining Calendar\nCourses\nAbout\nCart\nLogin\nContact Us\nTraining Calendar\nCourses\nOur Latest Courses\nSee All Courses\nCalendar View\nFeatured Courses\nPixelhue level 2-Advanced Certification\nPanasonic Kairos Training\nPixera Operator Training\nAbout\nContact\nCart\nCourses\nIn Person\nProjection\nImage Processing\nMedia Server\nCamera / Production\neLearning\nManufacture Certified\nAbout\nContact Us\nLog In\nRegister\nRemote\nPixelhue Remote Training\nDive into remote Pixelhue training and learn how to master video processing workflows with confidence, speed, and flexibility—guided by Evolve’s expert Solutionists.\nType:\nRemote\nSkill Level:\nBeginner\nDuration:\n4 Hours\nCertification:\nYes\n$ 300.00\nSessions\nChoose an option November 9 1-5est December 7 1-5est January 11 1-5est February 8 1-5est March 8 1-5est April 12 1-5est May 10 1-5est June 7 1-5est June 21 1 1-5est Clear\nPixelhue Remote Training quantity\nAdd To cart\nControl Every Pixel—From Anywhere\n“This class will work in cunjunction with all Pixelhue Advanced classes starting in September”\nPixelhue Remote Training is a convenient, instructor-led course designed to introduce users to the Pixelhue hardware platform from the comfort of their own workspace. This remote training uses the Pixelhue hardware simulator to guide attendees through essential concepts and workflows without the need for physical hardware.\nThis course provides a solid foundation in the setup and operation of Pixelhue systems, including virtualized demonstrations of the Q8, and P20 presentation switchers.\nKey Topics Include:\nIntroduction to Pixelhue hardware (simulated environment)\nNavigating and utilizing the Pixelflow software\nConfiguring projection screens, including widescreen blends\nDesigning LED wall layouts, with custom EDIDs and unique resolutions\nCreating and managing Screen and Layer Presets\nThis training does include a certification exam that will need to be passed in order to take the Advanced course in-person.\nRequired: A good laptop with USB mouse and strong internet connection. Windows 10/11 machines and Apple OS are both supported by Pixelflow.\nA secondary monitor is a HUGE plus to being efficient in this class.\nYou Might Like\nEvolve training on your terms\nCustom Training\nCan’t make it to one of our classes? Have a team of technicians that you need to train but can’t find the time to send them all out for training?\nSchedule Custom Training Now\nSubscribe to Our Newsletter\nCourses\neLearning\nIn Person\nManufacture Certified\nRemote\nCustom Training\nEquipment\nRENT\nBUY\nAbout Evolve\nResources\nAbout\nTerms of Use\nNews\n© Evolve Technology. All rights reserved. Powered by Evolve Technology ."
+   "text": ""
   },
   "evolve_view_all": {
    "url": "https://evolveacademy.live/view-all/",
@@ -409,14 +409,18 @@
   }
  },
  "summary": {
-  "ok": 32,
-  "failed": 6,
+  "ok": 28,
+  "failed": 10,
   "failed_ids": [
    "barco_portal",
    "barco_live_events",
    "barco_software",
    "evolve_millumin",
    "evolve_pixera",
+   "evolve_livepremier_l1",
+   "evolve_encore3",
+   "evolve_pixelhue_l2",
+   "evolve_pixelhue_remote",
    "evolve_view_all"
   ]
  },
@@ -620,28 +624,28 @@
    "reading": "FETCH FAILED"
   },
   "evolve_livepremier_l1": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_encore3": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_pixelhue_l2": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_pixelhue_remote": {
-   "fetched": true,
-   "http_status": 200,
+   "fetched": false,
+   "http_status": 429,
    "newest_date_seen": null,
-   "reading": "fetched; newest dated item unknown (no date found)"
+   "reading": "FETCH FAILED"
   },
   "evolve_view_all": {
    "fetched": false,
