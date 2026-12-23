@@ -4,9 +4,35 @@
     {
       "kind": "daily",
       "date": "2026-12-23",
-      "headline": "Quiet day: AyM Sports' 10 Blackmagic OB trucks",
-      "topline": "Quiet day: no new screen-processing, switching, replay or cloud product news inside the window from the vendors tracked; the one verifiable story is AyM Sports' Blackmagic-based OB fleet in Mexico.",
+      "headline": "ATEM 11.1 beta adds visual Macro Editor",
+      "topline": "Blackmagic announced ATEM Switchers 11.1 Public Beta, adding a drag-and-drop Macro Editor to ATEM Software Control for Mini Pro and Extreme, SDI ISO, Television Studio and Constellation HD, 4K and IP models.",
       "items": [
+        {
+          "id": "atem-switchers-11-1-beta-macro-editor",
+          "beat": "switching",
+          "category": "Broadcast Switcher",
+          "title": "ATEM Switchers 11.1 Public Beta adds the visual ATEM Macro Editor",
+          "vendor": "Blackmagic Design",
+          "brief": "New drag-and-drop Macro Editor in ATEM Software Control; free public beta for Mini Pro through Constellation.",
+          "spec": "Models: ATEM Mini Pro, Mini Extreme, SDI Pro ISO, SDI Extreme ISO, Television Studio, all Constellation HD, 4K and IP",
+          "price": "Free download",
+          "status": "announced",
+          "status_label": "Public beta",
+          "what": "Blackmagic Design announced ATEM Switchers 11.1 Public Beta, which adds a visual Macro Editor inside ATEM Software Control. Macros are built by dragging action blocks (transitions, keyers, media players, camera control and more) and adjusting each one's settings; they can be built with no switcher connected and copied over later. Recorded macros now appear step by step, so a single setting such as a transition rate can be edited without re-recording or hand-editing XML, and actions can be reordered, limited to chosen settings, or moved between slots. A built-in code editor exposes each macro's code for sharing, and Blackmagic says macros can control external devices over the network.",
+          "why": "Editing a recorded macro step by step, and building one offline before a show, removes the XML round trip for show-specific cues such as ad breaks and keyer fades. Blackmagic positions AI-assisted macro building as a use of the code editor; test any such macro before it goes on air.",
+          "watch": "Final 11.1 release timing and whether the beta is stable enough for live use on Constellation and Mini Extreme rigs; the beta also carries general performance and stability changes.",
+          "tags": [
+            "switching",
+            "software",
+            "firmware"
+          ],
+          "sources": [
+            {
+              "label": "Blackmagic Design",
+              "url": "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers"
+            }
+          ]
+        },
         {
           "beat": "field",
           "brief": "Mexican producer details 60 URSA Broadcast G2 cameras and 40+ ATEM switchers across 10 OB trucks.",

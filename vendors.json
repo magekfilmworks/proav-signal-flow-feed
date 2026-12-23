@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-23",
   "vendors": [
     {
       "key": "adobe",
@@ -74,6 +74,32 @@
         "https://www.blackmagicdesign.com/media/release/archive"
       ],
       "items": [
+        {
+          "id": "atem-switchers-11-1-beta-macro-editor",
+          "beat": "switching",
+          "category": "Broadcast Switcher",
+          "title": "ATEM Switchers 11.1 Public Beta adds the visual ATEM Macro Editor",
+          "vendor": "Blackmagic Design",
+          "brief": "New drag-and-drop Macro Editor in ATEM Software Control; free public beta for Mini Pro through Constellation.",
+          "spec": "Models: ATEM Mini Pro, Mini Extreme, SDI Pro ISO, SDI Extreme ISO, Television Studio, all Constellation HD, 4K and IP",
+          "status_label": "Public beta",
+          "what": "Blackmagic Design announced ATEM Switchers 11.1 Public Beta, which adds a visual Macro Editor inside ATEM Software Control. Macros are built by dragging action blocks (transitions, keyers, media players, camera control and more) and adjusting each one's settings; they can be built with no switcher connected and copied over later. Recorded macros now appear step by step, so a single setting such as a transition rate can be edited without re-recording or hand-editing XML, and actions can be reordered, limited to chosen settings, or moved between slots. A built-in code editor exposes each macro's code for sharing, and Blackmagic says macros can control external devices over the network.",
+          "why": "Editing a recorded macro step by step, and building one offline before a show, removes the XML round trip for show-specific cues such as ad breaks and keyer fades. Blackmagic positions AI-assisted macro building as a use of the code editor; test any such macro before it goes on air.",
+          "watch": "Final 11.1 release timing and whether the beta is stable enough for live use on Constellation and Mini Extreme rigs; the beta also carries general performance and stability changes.",
+          "tags": [
+            "switching",
+            "software",
+            "firmware"
+          ],
+          "sources": [
+            {
+              "label": "Blackmagic Design",
+              "url": "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers"
+            }
+          ],
+          "date": "2026-12-23",
+          "when": "Dec 23, 2026"
+        },
         {
           "id": "blackmagic-resolve-21-2-2",
           "beat": "field",
@@ -189,29 +215,6 @@
             "avoip"
           ],
           "category": "AV over IP"
-        },
-        {
-          "id": "davinci-resolve-21-1",
-          "beat": "field",
-          "title": "DaVinci Resolve 21.1",
-          "vendor": "Blackmagic Design",
-          "date": "2026-09-08",
-          "when": "Sep 8, 2026",
-          "brief": "Free update adds AI assistant integration, 25+ new Fusion tools and 100+ edit and color tools.",
-          "status_label": "Free update",
-          "sources": [
-            {
-              "label": "Blackmagic Design",
-              "url": "https://www.blackmagicdesign.com/products/davinciresolve/whatsnew"
-            }
-          ],
-          "spec": "Announced at IBC 2026",
-          "what": "Blackmagic Design announced DaVinci Resolve 21.1 at IBC 2026. It adds AI assistant integration, expanded camera support on the Photo page, more than 25 new Krokodove tools for Fusion's 3D and shape toolkit, and over 100 new tools and controls for editing and color grading.",
-          "tags": [
-            "editing",
-            "software"
-          ],
-          "category": "Editing"
         }
       ],
       "direct": true,
