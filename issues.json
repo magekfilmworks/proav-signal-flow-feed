@@ -1,6 +1,168 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-24",
+      "headline": "Quiet day: disguise flies The Snowman",
+      "topline": "Quiet day: no major launches or standards news in the window; Panasonic posted AW-UE160 firmware 2.68 and a disguise EX 2C show went live in London.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "EX 2C renders a real-time Unreal scene to three 20K Epson projectors and an INFiLED wall.",
+          "category": "Playback",
+          "id": "disguise-ex2c-the-snowman-peacock-dec2026",
+          "sources": [
+            {
+              "label": "AV Network",
+              "url": "https://www.avnetwork.com/news/christmas-audiences-take-flight-with-the-snowman-thanks-to-disguise"
+            }
+          ],
+          "spec": "disguise EX 2C + Designer; 3 x 20K Epson projectors; INFiLED panel on a Brompton processor; Notch, NDI",
+          "status": "field",
+          "status_label": "Running to Jan 3",
+          "tags": [
+            "playback",
+            "projection",
+            "led-processing",
+            "deployment"
+          ],
+          "title": "disguise EX 2C drives projection and LED for The Snowman, London",
+          "vendor": "disguise; Blue-i; INFiLED; Brompton",
+          "watch": "Whether disguise publishes its own case study with server and output details; the show runs through Jan 3, 2027.",
+          "what": "Per AV Network, a disguise EX 2C media server renders and plays back the 3D environment for the Peacock Theatre production of The Snowman, feeding both the projection and LED systems. Performer tracking triggers floor effects, and tree-prop encoders let the server map lighting and textures onto the set.",
+          "why": "A compact example of one server driving projection surfaces and an LED backdrop with live tracking, with Designer used to previsualise the stage before load-in. Useful reference for small-venue theatre and live-event media server design."
+        },
+        {
+          "beat": "field",
+          "brief": "AW-UE160 4K integrated PTZ camera firmware updated to ver. 2.68; Auto Framing needs MPS 1.21 or later.",
+          "category": "PTZ",
+          "id": "panasonic-aw-ue160-fw-2-68-dec2026",
+          "sources": [
+            {
+              "label": "Panasonic Connect",
+              "url": "https://pro-av.panasonic.net/en/whatsnew/"
+            },
+            {
+              "label": "Panasonic Connect",
+              "url": "https://eww.pass.panasonic.co.jp/pro-av/support/content/download/EN/ep2main/soft/upgue160_e.htm"
+            }
+          ],
+          "status": "ship",
+          "status_label": "Firmware 2.68",
+          "tags": [
+            "ptz",
+            "firmware",
+            "cameras"
+          ],
+          "title": "Panasonic AW-UE160 firmware ver. 2.68",
+          "vendor": "Panasonic Connect",
+          "watch": "The ver. 2.68 release notes for any other changes.",
+          "what": "Panasonic lists AW-UE160 firmware ver. 2.68 with a Dec 24, 2026 last-update date. The download page says that to use Auto Framing, Media Production Suite 1.21 or later must be used with camera ver. 2.68 or later; updating the camera while MPS is 1.20 or earlier removes the built-in Auto Framing and the MPS version. The release notes could not be opened.",
+          "why": "If you run AW-UE160s with Auto Framing, update MPS (1.21.5 was posted Dec 2) before or with the camera, or the feature drops out."
+        },
+        {
+          "beat": "field",
+          "brief": "Companion apps add LUMIX SHX1 support, plus Frame Preview and Smartphone Sync Recording.",
+          "category": "Cameras",
+          "id": "lumix-flow-1-8-lab-3-2-shx1-dec2026",
+          "sources": [
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/panasonic-lumix-flow-lab-app-updates/"
+            }
+          ],
+          "status": "ship",
+          "status_label": "Flow 1.8.0 / Lab 3.2.0",
+          "tags": [
+            "cameras",
+            "software"
+          ],
+          "title": "LUMIX Flow 1.8.0 and LUMIX Lab 3.2.0 add SHX1 support",
+          "vendor": "Panasonic",
+          "watch": "Whether the SHX1 gets live-production features beyond the AU-SHX1 / AU-LPU1 pairing.",
+          "what": "Per ProVideo Coalition (Dec 23), both apps add support for the LUMIX SHX1. Flow adds Frame Preview, which shows footage cropped to the intended framing while shooting, plus Smartphone Sync Recording and Sequential Play, which the article says work only with the SHX1.",
+          "why": "Relevant if SHX1 bodies are part of a live or cinema camera pool; these are monitoring and review conveniences, not streaming features."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-23",
@@ -8,30 +170,30 @@
       "topline": "Blackmagic announced ATEM Switchers 11.1 Public Beta, adding a drag-and-drop Macro Editor to ATEM Software Control for Mini Pro and Extreme, SDI ISO, Television Studio and Constellation HD, 4K and IP models.",
       "items": [
         {
-          "id": "atem-switchers-11-1-beta-macro-editor",
           "beat": "switching",
-          "category": "Broadcast Switcher",
-          "title": "ATEM Switchers 11.1 Public Beta adds the visual ATEM Macro Editor",
-          "vendor": "Blackmagic Design",
           "brief": "New drag-and-drop Macro Editor in ATEM Software Control; free public beta for Mini Pro through Constellation.",
-          "spec": "Models: ATEM Mini Pro, Mini Extreme, SDI Pro ISO, SDI Extreme ISO, Television Studio, all Constellation HD, 4K and IP",
+          "category": "Broadcast Switcher",
+          "id": "atem-switchers-11-1-beta-macro-editor",
           "price": "Free download",
-          "status": "announced",
-          "status_label": "Public beta",
-          "what": "Blackmagic Design announced ATEM Switchers 11.1 Public Beta, which adds a visual Macro Editor inside ATEM Software Control. Macros are built by dragging action blocks (transitions, keyers, media players, camera control and more) and adjusting each one's settings; they can be built with no switcher connected and copied over later. Recorded macros now appear step by step, so a single setting such as a transition rate can be edited without re-recording or hand-editing XML, and actions can be reordered, limited to chosen settings, or moved between slots. A built-in code editor exposes each macro's code for sharing, and Blackmagic says macros can control external devices over the network.",
-          "why": "Editing a recorded macro step by step, and building one offline before a show, removes the XML round trip for show-specific cues such as ad breaks and keyer fades. Blackmagic positions AI-assisted macro building as a use of the code editor; test any such macro before it goes on air.",
-          "watch": "Final 11.1 release timing and whether the beta is stable enough for live use on Constellation and Mini Extreme rigs; the beta also carries general performance and stability changes.",
-          "tags": [
-            "switching",
-            "software",
-            "firmware"
-          ],
           "sources": [
             {
               "label": "Blackmagic Design",
               "url": "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers"
             }
-          ]
+          ],
+          "spec": "Models: ATEM Mini Pro, Mini Extreme, SDI Pro ISO, SDI Extreme ISO, Television Studio, all Constellation HD, 4K and IP",
+          "status": "announced",
+          "status_label": "Public beta",
+          "tags": [
+            "switching",
+            "software",
+            "firmware"
+          ],
+          "title": "ATEM Switchers 11.1 Public Beta adds the visual ATEM Macro Editor",
+          "vendor": "Blackmagic Design",
+          "watch": "Final 11.1 release timing and whether the beta is stable enough for live use on Constellation and Mini Extreme rigs; the beta also carries general performance and stability changes.",
+          "what": "Blackmagic Design announced ATEM Switchers 11.1 Public Beta, which adds a visual Macro Editor inside ATEM Software Control. Macros are built by dragging action blocks (transitions, keyers, media players, camera control and more) and adjusting each one's settings; they can be built with no switcher connected and copied over later. Recorded macros now appear step by step, so a single setting such as a transition rate can be edited without re-recording or hand-editing XML, and actions can be reordered, limited to chosen settings, or moved between slots. A built-in code editor exposes each macro's code for sharing, and Blackmagic says macros can control external devices over the network.",
+          "why": "Editing a recorded macro step by step, and building one offline before a show, removes the XML round trip for show-specific cues such as ad breaks and keyer fades. Blackmagic positions AI-assisted macro building as a use of the code editor; test any such macro before it goes on air."
         },
         {
           "beat": "field",
@@ -4534,94 +4696,6 @@
           "beat": "led",
           "brief": "Booth 2203 will launch Graphite Curve and show a new indoor/outdoor rental platform.",
           "id": "roe-ldi-2026-countdown-nov25",
-          "sources": [
-            {
-              "label": "Lighting&Sound America",
-              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
-            }
-          ],
-          "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
-          "status": "later",
-          "status_label": "LDI Dec 4-8",
-          "title": "ROE Visual LDI 2026 lineup (context)",
-          "vendor": "ROE Visual",
-          "watch": "Pitch, pricing and shipping dates for the new rental platform, none of which have been stated.",
-          "what": "Previously reported: ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve and show a new rental platform pitched as a single inventory for indoor and outdoor use. No new information today.",
-          "why": "Curved-capable tile and a unified rental inventory affect LED spec and prep decisions for touring and rental shops; worth knowing before the show floor."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Seat status unclear: the listing shows both \"1 seat left\" and \"Full session\".",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300. The exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-24",
-      "headline": "Quiet day",
-      "topline": "Nothing new could be confirmed from vendor, trade or standards sources today; LDI (Dec 4-8) and AWS re:Invent (from Nov 30) are the next catalysts.",
-      "items": [
-        {
-          "beat": "led",
-          "brief": "Booth 2203 will launch Graphite Curve and show a new indoor/outdoor rental platform.",
-          "id": "roe-ldi-2026-countdown",
           "sources": [
             {
               "label": "Lighting&Sound America",
