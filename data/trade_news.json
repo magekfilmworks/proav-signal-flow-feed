@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:18:21Z",
+ "generated_at": "2026-12-24T16:36:53Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -1019,181 +1019,11 @@
    "items_in_feed": 50
   },
   "avnation.tv": {
-   "ok": true,
-   "feed_url": "https://www.avnation.tv/feed/",
-   "error": null,
-   "newest_item_date": "2026-12-24",
-   "items": [
-    {
-     "title": "AV Redundancy vs. Resilience: Are They the Same Thing?",
-     "url": "https://www.avnation.tv/2026/12/24/av-redundancy-vs-resilience-are-they-the-same-thing/",
-     "date": "2026-12-24",
-     "relevant": false
-    },
-    {
-     "title": "The AI Lab comes to ISE 2027: What would “AV” build if it could start again?",
-     "url": "https://www.avnation.tv/2026/12/23/the-ai-lab-comes-to-ise-2027-what-would-av-build-if-it-could-start-again/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "The Lyric Equips for National Touring Acts with an L-Acoustics L2 Concert Sound System",
-     "url": "https://www.avnation.tv/2026/12/23/the-lyric-equips-for-national-touring-acts-with-an-l-acoustics-l2-concert-sound-system/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Big Thief’s Engineers Get Big Sound on the Road with DiGiCo Quantum326 Pulse",
-     "url": "https://www.avnation.tv/2026/12/23/big-thiefs-engineers-get-big-sound-on-the-road-with-digico-quantum326-pulse/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "AIMS Welcomes 4TheWall and BirdDog as Newest Members",
-     "url": "https://www.avnation.tv/2026/12/22/aims-welcomes-4thewall-and-birddog-as-newest-members/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Fourier Audio’s transform.engine Lets Jesus Christ Superstar Evoke Both ’70s Sonics and Modern Processing",
-     "url": "https://www.avnation.tv/2026/12/22/fourier-audios-transform-engine-lets-jesus-christ-superstar-evoke-both-70s-sonics-and-modern-processing/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "L-Acoustics Kara IIi and A15i Deliver Speech Clarity and Full-Range Music in Coleman Coliseum’s Acoustically-Challenging Bowl",
-     "url": "https://www.avnation.tv/2026/12/22/l-acoustics-kara-iii-and-a15i-deliver-speech-clarity-and-full-range-music-in-coleman-coliseums-acoustically-challenging-bowl/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Draper Breaks Ground on New Experience Center",
-     "url": "https://www.avnation.tv/2026/12/22/draper-breaks-ground-on-new-experience-center/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "DisplayNote Brings Simplified Sharing and Collaboration to Sony Electronics’ BRAVIA® Professional Displays",
-     "url": "https://www.avnation.tv/2026/12/21/displaynote-brings-simplified-sharing-and-collaboration-to-sony-electronics-bravia-professional-displays/",
-     "date": "2026-12-21",
-     "relevant": true
-    },
-    {
-     "title": "AtlasIED Aimline Series and Atmosphere Help Restore Clarity and Connection at Historic St. Mary Catholic Church",
-     "url": "https://www.avnation.tv/2026/12/21/atlasied-aimline-series-and-atmosphere-help-restore-clarity-and-connection-at-historic-st-mary-catholic-church/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "L-Acoustics Creative Studio Launches as a Worldwide Network Extending L-ISA Immersive Production to the Earliest Stage of Creation",
-     "url": "https://www.avnation.tv/2026/12/21/l-acoustics-creative-studio-launches-as-a-worldwide-network-extending-l-isa-immersive-production-to-the-earliest-stage-of-creation/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Powersoft Signs An Exclusive Multi-Year Commercial Partnership Agreement With “Skycinema Aviation”, An Aviation Sector Operator, For The Supply Of Audio Systems For The “Private Aviation Market”",
-     "url": "https://www.avnation.tv/2026/12/18/powersoft-signs-an-exclusive-multi-year-commercial-partnership-agreement-with-skycinema-aviation-an-aviation-sector-operator-for-the-supply-of-audio-systems-for-the-privat/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "LynTec Unifies Electrical Power Portfolio Under a Single Brand",
-     "url": "https://www.avnation.tv/2026/12/18/lyntec-unifies-electrical-power-portfolio-under-a-single-brand/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "The Court Technology Lifecycle: What Happens When Systems Reach End of Life?",
-     "url": "https://www.avnation.tv/2026/12/18/the-court-technology-lifecycle-what-happens-when-systems-reach-end-of-life/",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Absen Showcased AbsenLive PL V3 Rental LED Series at LDI 2026",
-     "url": "https://www.avnation.tv/2026/12/17/absen-showcased-absenlive-pl-v3-rental-led-series-at-ldi-2026/",
-     "date": "2026-12-17",
-     "relevant": true
-    },
-    {
-     "title": "Bad Bunny’s tour immerses fans with real-time characters and FX driven by GX 3+",
-     "url": "https://www.avnation.tv/2026/12/17/bad-bunnys-tour-immerses-fans-with-real-time-characters-and-fx-driven-by-gx-3/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "L-Acoustics L1 and Source Intelligence Carry The Weeknd’s Record-Breaking Tour Across Europe and Beyond",
-     "url": "https://www.avnation.tv/2026/12/17/l-acoustics-l1-and-source-intelligence-carry-the-weeknds-record-breaking-tour-across-europe-and-beyond/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Crestron Cypress Experience Center: A Room-by-Room Look",
-     "url": "https://www.avnation.tv/2026/12/17/crestron-cypress-experience-center-room-by-room/",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Axion Displays to showcase new industry firsts from Digital Projection at ISE 2027",
-     "url": "https://www.avnation.tv/2026/12/16/axion-displays-to-showcase-new-industry-firsts-from-digital-projection-at-ise-2027/",
-     "date": "2026-12-16",
-     "relevant": true
-    },
-    {
-     "title": "nsign migrates 5,000 Samsung displays from MagicINFO with no on-site visits or hardware replacement",
-     "url": "https://www.avnation.tv/2026/12/16/nsign-migrates-5000-samsung-displays-from-magicinfo-with-no-on-site-visits-or-hardware-replacement/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Epson Now Shipping Ultra-Portable PowerLite L320FG and L370EG Laser Projectors",
-     "url": "https://www.avnation.tv/2026/12/16/epson-now-shipping-ultra-portable-powerlite-l320fg-and-l370eg-laser-projectors/",
-     "date": "2026-12-16",
-     "relevant": false
-    },
-    {
-     "title": "Kramer AV-over-IP brings advanced 4K learning to City University of Hong Kong veterinary laboratory",
-     "url": "https://www.avnation.tv/2026/12/15/kramer-av-over-ip-brings-advanced-4k-learning-to-city-university-of-hong-kong-veterinary-laboratory/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "AtlasIED Atmosphere Transforms the Medtronic Cafeteria Experience",
-     "url": "https://www.avnation.tv/2026/12/15/atlasied-atmosphere-transforms-the-medtronic-cafeteria-experience/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Barker Road Methodist Church Unites Multi-Site Worship with Sennheiser Spectera",
-     "url": "https://www.avnation.tv/2026/12/15/barker-road-methodist-church-unites-multi-site-worship-with-sennheiser-spectera/",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "JBL Professional Brings Summer Performances to Milan’s Historic Estate al Castello Festival",
-     "url": "https://www.avnation.tv/2026/12/14/jbl-professional-brings-summer-performances-to-milans-historic-estate-al-castello-festival/",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "SDVoE Alliance Puts AV-over-IP Interoperability to the Test with Launch of Certified Products Program",
-     "url": "https://www.avnation.tv/2026/12/14/sdvoe-alliance-puts-av-over-ip-interoperability-to-the-test-with-launch-of-certified-products-program/",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "From Concert to Content Factory: How Venues Are Extending the Life of Live Events",
-     "url": "https://www.avnation.tv/2026/12/14/from-concert-to-content-factory-how-venues-are-extending-the-life-of-live-events/",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "AV’s Biggest Questions Have Outgrown AV: ISE 2027 Is Ready to Tackle Them",
-     "url": "https://www.avnation.tv/2026/12/14/avs-biggest-questions-have-outgrown-av-ise-2027-is-ready-to-tackle-them/",
-     "date": "2026-12-14",
-     "relevant": false
-    }
-   ],
-   "items_in_feed": 600
+   "ok": false,
+   "feed_url": null,
+   "error": "HTTP 429",
+   "newest_item_date": null,
+   "items": []
   },
   "digitalavmagazine.com": {
    "ok": true,
@@ -1457,8 +1287,14 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-23",
+   "newest_item_date": "2026-12-24",
    "items": [
+    {
+     "title": "AtomOS 12.9.0 Adds On-Device Display Calibration to Ninja Recorders",
+     "url": "https://www.provideocoalition.com/atomos-12-9-0-update/",
+     "date": "2026-12-24",
+     "relevant": false
+    },
     {
      "title": "RØDE firmware update adds USB-C 4K ISO recording & more to RØDEcaster Video capture modes with version 1.5",
      "url": "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5/",
@@ -1512,12 +1348,6 @@
      "url": "https://www.provideocoalition.com/kondor-blue-minirail-camera-mounting-standard/",
      "date": "2026-12-23",
      "relevant": false
-    },
-    {
-     "title": "The Week in Review: Canon updates four Cinema EOS cameras as Sony lays out 4K 240p plans for the FX5",
-     "url": "https://www.provideocoalition.com/canon-updates-cinema-eos-cameras/",
-     "date": "2026-12-22",
-     "relevant": true
     }
    ],
    "items_in_feed": 10
@@ -1531,11 +1361,12 @@
   }
  },
  "summary": {
-  "ok": 8,
+  "ok": 7,
   "failed": [
    "svgeurope.org",
    "newscaststudio.com",
    "ravepubs.com",
+   "avnation.tv",
    "lightingandsoundamerica.com"
   ]
  }
