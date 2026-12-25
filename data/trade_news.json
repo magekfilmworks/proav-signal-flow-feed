@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:15:08Z",
+ "generated_at": "2026-12-25T16:40:03Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -1263,8 +1263,14 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-24",
+   "newest_item_date": "2026-12-25",
    "items": [
+    {
+     "title": "Review: Detail Pro app for iPad/iPhone for inboard dual-cam recordings, with built-in teleprompter",
+     "url": "https://www.provideocoalition.com/review-detail-pro-app-for-ipad-iphone-for-inboard-dual-cam-recordings-with-built-in-teleprompter/",
+     "date": "2026-12-25",
+     "relevant": false
+    },
     {
      "title": "AtomOS 12.9.0 Adds On-Device Display Calibration to Ninja Recorders",
      "url": "https://www.provideocoalition.com/atomos-12-9-0-update/",
@@ -1316,12 +1322,6 @@
     {
      "title": "TECNO reveals a 260mm telephoto adapter for smartphones",
      "url": "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Kondor Blue Introduces MiniRail Mounting Standard for Camera Cages",
-     "url": "https://www.provideocoalition.com/kondor-blue-minirail-camera-mounting-standard/",
      "date": "2026-12-23",
      "relevant": false
     }
