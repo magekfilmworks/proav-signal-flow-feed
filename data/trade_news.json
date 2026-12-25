@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:36:53Z",
+ "generated_at": "2026-12-25T14:15:08Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -513,7 +513,7 @@
    "newest_item_date": "2026-12-24",
    "items": [
     {
-     "title": "HAPPY HOLIDAYS TO ALL",
+     "title": "HAPPY HOLIDAYS",
      "url": "https://tvnewscheck.com/business/article/happy-holidays-to-all-2/",
      "date": "2026-12-24",
      "relevant": false
@@ -990,30 +990,6 @@
      "url": "https://www.avnetwork.com/news/audinate-building-on-20-years-of-networking-innovation",
      "date": "2026-12-15",
      "relevant": false
-    },
-    {
-     "title": "WSDG Delivers Acoustic Design for East New Strongbox Theater",
-     "url": "https://www.avnetwork.com/news/wsdg-delivers-acoustic-design-for-east-new-strongbox-theater",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Martin Professional Introduces MAC Quantum XIP",
-     "url": "https://www.avnetwork.com/news/martin-professional-introduces-mac-quantum-xip",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Pro AV Newsmakers: Another Acquisition and Plenty of Personnel Moves You May Have Missed",
-     "url": "https://www.avnetwork.com/news/pro-av-newsmakers-another-acquisition-and-plenty-of-personnel-moves-you-may-have-missed",
-     "date": "2026-12-14",
-     "relevant": false
-    },
-    {
-     "title": "Editorial: AVIXA's Labuskes Leaves a Legacy",
-     "url": "https://www.avnetwork.com/news/editorial-avixas-labuskes-leaves-a-legacy",
-     "date": "2026-12-14",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -1167,6 +1143,12 @@
      "relevant": true
     },
     {
+     "title": "Vieunite readies 32in colour e-paper art canvas for ISE",
+     "url": "https://www.installation-international.com/business/ise-2027/vieunite-readies-32in-colour-e-paper-art-canvas-for-ise",
+     "date": "2026-12-24",
+     "relevant": false
+    },
+    {
      "title": "Torus Power to debut multi-zone power isolation system",
      "url": "https://www.installation-international.com/business/ise-2027/torus-power-to-debut-multi-zone-power-isolation-system",
      "date": "2026-12-24",
@@ -1271,12 +1253,6 @@
     {
      "title": "WolfVision to unveil compact wireless presentation unit",
      "url": "https://www.installation-international.com/business/ise-2027/wolfvision-to-unveil-new-wireless-presentation-range",
-     "date": "2026-12-18",
-     "relevant": false
-    },
-    {
-     "title": "Powersoft and K-array sign private jet Dolby Atmos deal",
-     "url": "https://www.installation-international.com/technology/audio/powersoft-and-k-array-sign-private-jet-dolby-atmos-deal",
      "date": "2026-12-18",
      "relevant": false
     }
