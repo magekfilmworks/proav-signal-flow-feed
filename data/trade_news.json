@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:40:03Z",
+ "generated_at": "2026-12-26T13:40:00Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -478,30 +478,6 @@
      "url": "https://www.tvtechnology.com/platform/broadcast/wsc-sports-partners-with-abc-on-content-automation",
      "date": "2026-12-16",
      "relevant": false
-    },
-    {
-     "title": "Dalet Renews Key Cloud and Media Protection Standard",
-     "url": "https://www.tvtechnology.com/standards/dalet-renews-key-cloud-and-media-protection-standard",
-     "date": "2026-12-15",
-     "relevant": true
-    },
-    {
-     "title": "Brazilian Futsal League Deploys Haivision’s Live Video Contribution",
-     "url": "https://www.tvtechnology.com/production/sports-production/brazilian-futsal-league-deploys-haivisions-live-video-contribution",
-     "date": "2026-12-15",
-     "relevant": true
-    },
-    {
-     "title": "Sinclair Taps Todd Ricke to Lead San Antonio Stations",
-     "url": "https://www.tvtechnology.com/business/people/sinclair-taps-todd-ricke-to-lead-san-antonio-stations",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Broadcast Management Group’s DC-4 Mobile Studio Hits the Road",
-     "url": "https://www.tvtechnology.com/production/remote-production/broadcast-management-groups-dc-4-mobile-studio-hits-the-road",
-     "date": "2026-12-15",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -954,42 +930,6 @@
      "url": "https://www.avnetwork.com/products/scn-stocking-stuffers-lyntec-sli-600-ups",
      "date": "2026-12-16",
      "relevant": false
-    },
-    {
-     "title": "Companies Create Migration Options for Stranded Jupiter Systems Customers",
-     "url": "https://www.avnetwork.com/news/jupiter-systems-closes-userful-and-activu-offer-migration-programs",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "How L-Acoustics Helps the Au-Rene Theater Host the Opera, Ballet, Orchestras, and Hip-Hop... in the Same Week",
-     "url": "https://www.avnetwork.com/news/how-l-acoustics-helps-the-au-rene-theater-host-the-opera-ballet-orchestras-and-hip-hop-in-the-same-week",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "AVer Introduces New Medical Camera",
-     "url": "https://www.avnetwork.com/news/aver-introduces-new-medical-camera",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "SCN Stocking Stuffers: Dante AVIO Install Adapters",
-     "url": "https://www.avnetwork.com/products/audio/scn-stocking-stuffers-dante-avio-install-adapters",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Jatan Shah on Six Years of AVIXA Board Service and the Future of the AV Industry",
-     "url": "https://www.avnetwork.com/news/jatan-shah-on-six-years-of-avixa-board-service-and-the-future-of-the-av-industry",
-     "date": "2026-12-15",
-     "relevant": false
-    },
-    {
-     "title": "Audinate: Building on 20 Years of Networking Innovation",
-     "url": "https://www.avnetwork.com/news/audinate-building-on-20-years-of-networking-innovation",
-     "date": "2026-12-15",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -1263,8 +1203,20 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-25",
+   "newest_item_date": "2026-12-26",
    "items": [
+    {
+     "title": "Adobe Camera Raw 19.1 Adds Analog Film Negative Conversion and Lighting Masks",
+     "url": "https://www.provideocoalition.com/adobe-camera-raw-19-1-update/",
+     "date": "2026-12-26",
+     "relevant": false
+    },
+    {
+     "title": "ASUS Announces ROG OLED Monitors for CES 2027 With Refresh Modes Up to 750Hz",
+     "url": "https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027/",
+     "date": "2026-12-26",
+     "relevant": false
+    },
     {
      "title": "Review: Detail Pro app for iPad/iPhone for inboard dual-cam recordings, with built-in teleprompter",
      "url": "https://www.provideocoalition.com/review-detail-pro-app-for-ipad-iphone-for-inboard-dual-cam-recordings-with-built-in-teleprompter/",
@@ -1290,12 +1242,6 @@
      "relevant": true
     },
     {
-     "title": "Tamron Ends Review After Sony Withdraws Acquisition Proposal",
-     "url": "https://www.provideocoalition.com/sony-withdraws-tamron-acquisition-proposal/",
-     "date": "2026-12-23",
-     "relevant": true
-    },
-    {
      "title": "Art of the Frame Podcast: The Alan Smithee Round Table – CtrlMovie",
      "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-ctrlmovie/",
      "date": "2026-12-23",
@@ -1316,12 +1262,6 @@
     {
      "title": "Omnicom’s Adobe Practice Releases Adobe MAX 2026 Wrap-Up Report",
      "url": "https://www.provideocoalition.com/omnicom-adobe-max-2026-report/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "TECNO reveals a 260mm telephoto adapter for smartphones",
-     "url": "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones/",
      "date": "2026-12-23",
      "relevant": false
     }
