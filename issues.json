@@ -1,6 +1,140 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-26",
+      "headline": "Quiet day: Tessera runs Hilary Duff LED, AtomOS 12.9",
+      "topline": "Quiet holiday Saturday: no new releases from Barco, Analog Way, Blackmagic, Panasonic, PixelHue or NovaStar inside the window; two items from the last few days are worth a look.",
+      "items": [
+        {
+          "beat": "led",
+          "brief": "Tessera SX40 and 10G XD workflow runs the tour's amphitheatre and arena LED configurations.",
+          "category": "LED / Processing",
+          "id": "brompton-tessera-roe-v4st-hilary-duff-dec2026",
+          "sources": [
+            {
+              "label": "Installation",
+              "url": "https://www.installation-international.com/case-studies/brompton-drives-roe-visual-screens-on-hilary-duff-tour"
+            }
+          ],
+          "spec": "4 x Tessera SX40, 8 x Tessera 10G XD; ROE V4ST; amphitheatre main wall 15m x 9m (3,240 x 1,944 px); arena main wall 17m x 9m (3,672 x 1,944 px)",
+          "status": "field",
+          "status_label": "On tour",
+          "tags": [
+            "led-processing",
+            "deployment"
+          ],
+          "title": "Four Tessera SX40s drive ROE V4ST walls on Hilary Duff tour",
+          "vendor": "Brompton Technology; ROE Visual; Upstaging",
+          "watch": "The tour adds 32 dates in 2027 across Europe, Latin America and the US.",
+          "what": "Per Installation (Dec 23), Brompton Tessera processing drives ROE Visual V4ST panels on Hilary Duff's the lucky me tour, supplied by Upstaging to a design by Rob Sinclair. The rig uses four SX40 processors and eight 10G XD distribution units, with processor and panel redundancy. The arena layout adds a wider main wall, two 4m x 9m IMAG screens and two 4m x 9m mid-stage walls.",
+          "why": "A concrete touring example of how many SX40s and XDs a main wall plus IMAG and mid-stage screens needs, and of redundancy modes in use. Mapping changes between amphitheatre and arena builds were handled in the processing, per Upstaging."
+        },
+        {
+          "beat": "replay",
+          "brief": "Ninja RAW, TX and TX GO get colorimeter calibration and wider USB-C and Ethernet camera control.",
+          "category": "Recording",
+          "id": "atomos-atomos-12-9-0-dec2026",
+          "sources": [
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/atomos-12-9-0-update/"
+            }
+          ],
+          "spec": "AU-SHX1 HDMI RAW up to 6000x4000, 23.98 to 119.88 fps depending on resolution; several high-frame-rate and 6000x4000 modes are Ninja TX only",
+          "status": "ship",
+          "status_label": "Firmware 12.9.0",
+          "tags": [
+            "recording",
+            "firmware",
+            "cameras"
+          ],
+          "title": "AtomOS 12.9.0 adds on-device calibration and Panasonic AU-SHX1 HDMI RAW",
+          "vendor": "Atomos",
+          "watch": "Whether Atomos or Panasonic publish their own release notes for the AU-SHX1 workflow.",
+          "what": "Per ProVideo Coalition (Dec 24), AtomOS 12.9.0 lets Ninja RAW, Ninja TX and Ninja TX GO calibrate their display with a USB colorimeter and no computer. It adds touch-to-focus and control over USB-C for more Panasonic LUMIX and Nikon bodies, Ethernet control for Canon C50, C80, C400 and Z CAM E2 models, and HDMI RAW recording from the Panasonic AU-SHX1.",
+          "why": "On-location monitor calibration without a laptop and AU-SHX1 RAW capture matter for camera-side recording on shoots and event IMAG feeds. Check which modes your recorder supports, since some are TX only."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-25",
@@ -4664,94 +4798,6 @@
           "vendor": "ROE Visual",
           "watch": "Pitch, pricing and shipping dates for the new rental platform, none of which have been stated.",
           "what": "Previously reported: ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve and show a new rental platform pitched as a single inventory for indoor and outdoor use. No new information today. (Carried forward as context; no new source was readable today.)",
-          "why": "Curved-capable tile and a unified rental inventory affect LED spec and prep decisions for touring and rental shops; worth knowing before the show floor."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Seat status unclear: the listing shows both \"1 seat left\" and \"Full session\".",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300. The exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-26",
-      "headline": "Quiet day",
-      "topline": "No new dated vendor, trade or standards news could be confirmed today (US holiday, and most source pages could not be opened); AWS re:Invent (Nov 30) and LDI (Dec 4-8) are the next catalysts.",
-      "items": [
-        {
-          "beat": "led",
-          "brief": "Booth 2203 will launch Graphite Curve and show a new indoor/outdoor rental platform.",
-          "id": "roe-ldi-2026-countdown-nov26",
-          "sources": [
-            {
-              "label": "Lighting&Sound America",
-              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
-            }
-          ],
-          "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
-          "status": "later",
-          "status_label": "LDI Dec 4-8",
-          "title": "ROE Visual LDI 2026 lineup (context)",
-          "vendor": "ROE Visual",
-          "watch": "Pitch, pricing and shipping dates for the new rental platform, none of which have been stated.",
-          "what": "Previously reported: ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve and show a new rental platform pitched as a single inventory for indoor and outdoor use. No new information today.",
           "why": "Curved-capable tile and a unified rental inventory affect LED spec and prep decisions for touring and rental shops; worth knowing before the show floor."
         }
       ],
