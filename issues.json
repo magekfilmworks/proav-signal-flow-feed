@@ -1,6 +1,113 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-27",
+      "headline": "Quiet day: next up is ISE 2027",
+      "topline": "Quiet day over the holiday weekend: no new launches, firmware or deployments from the tracked vendors, so the next date to plan around is ISE 2027 (Feb 2-5, Barcelona).",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "ISE 2027 runs Feb 2-5, 2027 at Fira Barcelona Gran Via; registration is open.",
+          "category": "Show news",
+          "id": "ise-2027-barcelona-context-dec2026",
+          "sources": [
+            {
+              "label": "ISE",
+              "url": "https://www.iseurope.org/"
+            }
+          ],
+          "status": "later",
+          "status_label": "Feb 2-5, 2027",
+          "tags": [
+            "show-news"
+          ],
+          "title": "ISE 2027 is the first major show of the year",
+          "vendor": "ISE",
+          "watch": "Exhibitor announcements from Barco, Analog Way, NovaStar and PixelHue ahead of the show.",
+          "what": "The ISE site lists the 2027 edition for 2 to 5 February at Fira Barcelona Gran Via, Barcelona, with a Broadcast Solutions section among its themes. Trade press already carries pre-show exhibitor previews.",
+          "why": "Screen-processing, switching and IP vendors tend to time launches and firmware around ISE, so spec and pricing decisions for Q1 may be better held until then."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-26",
@@ -4772,94 +4879,6 @@
           "name": "IBC2027",
           "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
           "place": "Venue not yet stated"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-27",
-      "headline": "Quiet day",
-      "topline": "No new dated vendor, trade or standards news could be confirmed today because the source pages could not be fetched; AWS re:Invent (Nov 30) and LDI (Dec 4-8) are the next catalysts.",
-      "items": [
-        {
-          "beat": "led",
-          "brief": "Booth 2203 will launch Graphite Curve and show a new indoor/outdoor rental platform.",
-          "id": "roe-ldi-2026-countdown-nov27",
-          "sources": [
-            {
-              "label": "Lighting&Sound America",
-              "url": "http://www.lightingandsoundamerica.com/news/story.asp?ID=TO3LRR"
-            }
-          ],
-          "spec": "Graphite Curve: OneCurveLock, 20° concave to 20° convex",
-          "status": "later",
-          "status_label": "LDI Dec 4-8",
-          "title": "ROE Visual LDI 2026 lineup (context)",
-          "vendor": "ROE Visual",
-          "watch": "Pitch, pricing and shipping dates for the new rental platform, none of which have been stated.",
-          "what": "Previously reported: ROE's LDI booth (2203, 2,000 sq ft) will officially launch Graphite Curve and show a new rental platform pitched as a single inventory for indoor and outdoor use. No new information today. (Carried forward as context; no new source was readable today.)",
-          "why": "Curved-capable tile and a unified rental inventory affect LED spec and prep decisions for touring and rental shops; worth knowing before the show floor."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-04",
-          "end": "2026-12-08",
-          "name": "LDI 2026 (incl. ROE Academy Dec 4–5)",
-          "note": "ROE booth 2203 (Graphite Curve, new rental tile); Analog Way 4430; Yes Tech 2622. Watch for more Barco LED Alliance members.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Seat status unclear: the listing shows both \"1 seat left\" and \"Full session\".",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300. The exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
         }
       ]
     }
