@@ -1,6 +1,322 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "issues": [
+    {
+      "kind": "weekly",
+      "date": "2026-12-28",
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-27",
+      "headline": "Week in review: ATEM 11.1 macro editor, OB and LED deployments",
+      "topline": "ATEM Switchers 11.1 public beta added a visual Macro Editor, and the week's deployments ran from a 10-truck Blackmagic OB fleet to Brompton Tessera and disguise LED/projection shows.",
+      "items": [
+        {
+          "beat": "switching",
+          "brief": "New drag-and-drop Macro Editor in ATEM Software Control; free public beta for Mini Pro through Constellation.",
+          "category": "Broadcast Switcher",
+          "id": "atem-switchers-11-1-beta-macro-editor",
+          "price": "Free download",
+          "sources": [
+            {
+              "label": "Blackmagic Design",
+              "url": "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers"
+            }
+          ],
+          "spec": "Models: ATEM Mini Pro, Mini Extreme, SDI Pro ISO, SDI Extreme ISO, Television Studio, all Constellation HD, 4K and IP",
+          "status": "announced",
+          "status_label": "Public beta",
+          "tags": [
+            "switching",
+            "software",
+            "firmware"
+          ],
+          "title": "ATEM Switchers 11.1 Public Beta adds the visual ATEM Macro Editor",
+          "vendor": "Blackmagic Design",
+          "watch": "Final 11.1 release timing and whether the beta is stable enough for live use on Constellation and Mini Extreme rigs; the beta also carries general performance and stability changes.",
+          "what": "Blackmagic Design announced ATEM Switchers 11.1 Public Beta, which adds a visual Macro Editor inside ATEM Software Control. Macros are built by dragging action blocks (transitions, keyers, media players, camera control and more) and adjusting each one's settings; they can be built with no switcher connected and copied over later. Recorded macros now appear step by step, so a single setting such as a transition rate can be edited without re-recording or hand-editing XML, and actions can be reordered, limited to chosen settings, or moved between slots. A built-in code editor exposes each macro's code for sharing, and Blackmagic says macros can control external devices over the network.",
+          "why": "Editing a recorded macro step by step, and building one offline before a show, removes the XML round trip for show-specific cues such as ad breaks and keyer fades. Blackmagic positions AI-assisted macro building as a use of the code editor; test any such macro before it goes on air."
+        },
+        {
+          "beat": "field",
+          "brief": "Mexican producer details 60 URSA Broadcast G2 cameras and 40+ ATEM switchers across 10 OB trucks.",
+          "category": "Switching",
+          "id": "aym-sports-blackmagic-10-ob-trucks-dec2026",
+          "sources": [
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/aym-sports-blackmagic-cameras/"
+            },
+            {
+              "label": "SVG (Sports Video Group)",
+              "url": "https://www.sportsvideo.org/2026/12/22/aym-sports-relies-on-blackmagic-design-workflow-across-10-ob-trucks/"
+            }
+          ],
+          "spec": "60 URSA Broadcast G2; 40+ ATEM (Constellation 8K, 4 M/E Constellation 4K and HD); ATEM Camera Control Panels; SmartScope Duo 4K, SmartView Duo",
+          "status": "field",
+          "status_label": "Deployment",
+          "tags": [
+            "switching",
+            "cameras",
+            "deployment"
+          ],
+          "title": "AyM Sports runs 10 OB trucks on Blackmagic ATEM and URSA Broadcast G2",
+          "vendor": "Blackmagic Design / AyM Sports",
+          "watch": "Whether the planned expandable trucks add Blackmagic IP or cloud-connected routing; the coverage names no router models.",
+          "what": "Per ProVideo Coalition's coverage, AyM Sports uses 60 Blackmagic URSA Broadcast G2 cameras and more than 40 ATEM switchers across 10 OB trucks. The switchers are tiered: ATEM Constellation 8K for flagship high-I/O shows, 4 M/E Constellation 4K for Ultra HD feeds, and 4 M/E Constellation HD for standard HD and remote events. The fleet covers the Mexican Baseball League (LMB), Liga de Expansion MX and other leagues, with more than 20 tournaments a day and a 400-person event team; AyM plans new expandable trucks.",
+          "why": "A working reference for tiering ATEM Constellation models by show size across a multi-truck fleet, with camera control panels and SmartScope monitoring standardised. The coverage is vendor-aligned, so treat the workflow claims as Blackmagic's and AyM's own."
+        },
+        {
+          "beat": "field",
+          "brief": "Training tour covered Tokyo, Osaka, Seoul, Taipei, Sydney and Auckland, with local organizers.",
+          "category": "Training",
+          "id": "smpte-lawo-st2110-apac-tour-dec2026",
+          "sources": [
+            {
+              "label": "Sports Video Group",
+              "url": "https://www.sportsvideo.org/2026/12/21/smpte-and-lawo-complete-six-city-st-2110-training-tour-across-asia-pacific/"
+            }
+          ],
+          "spec": "Stops: Tokyo and Osaka (Otaritec), Seoul (Dongyang Digital), Taipei (IP Systems), Sydney and Auckland",
+          "status": "field",
+          "status_label": "Tour complete",
+          "tags": [
+            "avoip",
+            "standards",
+            "training"
+          ],
+          "title": "SMPTE and Lawo complete six-city ST 2110 Foundations tour",
+          "vendor": "SMPTE, Lawo",
+          "watch": "Whether SMPTE and Lawo announce 2027 dates or further regions.",
+          "what": "SMPTE and Lawo announced they finished a six-city SMPTE ST 2110 Foundations training tour across Asia-Pacific and Oceania, per Sports Video Group's report of Dec 21, 2026. The page excerpt read did not detail the session content.",
+          "why": "Hands-on ST 2110 training is spreading beyond Europe and North America, widening the pool of crew who can commission IP routing and timing on shows."
+        },
+        {
+          "beat": "led",
+          "brief": "Tessera SX40 and 10G XD workflow runs the tour's amphitheatre and arena LED configurations.",
+          "category": "LED / Processing",
+          "id": "brompton-tessera-roe-v4st-hilary-duff-dec2026",
+          "sources": [
+            {
+              "label": "Installation",
+              "url": "https://www.installation-international.com/case-studies/brompton-drives-roe-visual-screens-on-hilary-duff-tour"
+            }
+          ],
+          "spec": "4 x Tessera SX40, 8 x Tessera 10G XD; ROE V4ST; amphitheatre main wall 15m x 9m (3,240 x 1,944 px); arena main wall 17m x 9m (3,672 x 1,944 px)",
+          "status": "field",
+          "status_label": "On tour",
+          "tags": [
+            "led-processing",
+            "deployment"
+          ],
+          "title": "Four Tessera SX40s drive ROE V4ST walls on Hilary Duff tour",
+          "vendor": "Brompton Technology; ROE Visual; Upstaging",
+          "watch": "The tour adds 32 dates in 2027 across Europe, Latin America and the US.",
+          "what": "Per Installation (Dec 23), Brompton Tessera processing drives ROE Visual V4ST panels on Hilary Duff's the lucky me tour, supplied by Upstaging to a design by Rob Sinclair. The rig uses four SX40 processors and eight 10G XD distribution units, with processor and panel redundancy. The arena layout adds a wider main wall, two 4m x 9m IMAG screens and two 4m x 9m mid-stage walls.",
+          "why": "A concrete touring example of how many SX40s and XDs a main wall plus IMAG and mid-stage screens needs, and of redundancy modes in use. Mapping changes between amphitheatre and arena builds were handled in the processing, per Upstaging."
+        },
+        {
+          "beat": "field",
+          "brief": "EX 2C renders a real-time Unreal scene to three 20K Epson projectors and an INFiLED wall.",
+          "category": "Playback",
+          "id": "disguise-ex2c-the-snowman-peacock-dec2026",
+          "sources": [
+            {
+              "label": "AV Network",
+              "url": "https://www.avnetwork.com/news/christmas-audiences-take-flight-with-the-snowman-thanks-to-disguise"
+            }
+          ],
+          "spec": "disguise EX 2C + Designer; 3 x 20K Epson projectors; INFiLED panel on a Brompton processor; Notch, NDI",
+          "status": "field",
+          "status_label": "Running to Jan 3",
+          "tags": [
+            "playback",
+            "projection",
+            "led-processing",
+            "deployment"
+          ],
+          "title": "disguise EX 2C drives projection and LED for The Snowman, London",
+          "vendor": "disguise; Blue-i; INFiLED; Brompton",
+          "watch": "Whether disguise publishes its own case study with server and output details; the show runs through Jan 3, 2027.",
+          "what": "Per AV Network, a disguise EX 2C media server renders and plays back the 3D environment for the Peacock Theatre production of The Snowman, feeding both the projection and LED systems. Performer tracking triggers floor effects, and tree-prop encoders let the server map lighting and textures onto the set.",
+          "why": "A compact example of one server driving projection surfaces and an LED backdrop with live tracking, with Designer used to previsualise the stage before load-in. Useful reference for small-venue theatre and live-event media server design."
+        },
+        {
+          "beat": "switching",
+          "brief": "New articulated Expander pairs with the UHD-2 truck; Sony ICP-X7000 4 M/E panel, Lawo mc²56 MkIII audio.",
+          "category": "Switching",
+          "id": "hd-broadcast-expander-ob-dec2026",
+          "sources": [
+            {
+              "label": "TV News Check",
+              "url": "https://tvnewscheck.com/tech/article/hd-broadcast-expands-ob-fleet-with-new-expander-vehicle/"
+            }
+          ],
+          "spec": "Seats 10; Production C with Sony ICP-X7000 (4 M/E); wall of six 49-inch screens, up to 96 sources; Lawo mc²56 MkIII, 32 faders, 5.1; UPS up to 35 min at full load",
+          "status": "field",
+          "status_label": "In service",
+          "tags": [
+            "switching",
+            "deployment"
+          ],
+          "title": "HD Broadcast adds double-expanding Expander OB trailer",
+          "vendor": "HD Broadcast; Broadcast Solutions; Sony; Lawo; EVS",
+          "watch": "When the standalone upgrade lands and what I/O it adds; the article gives no date.",
+          "what": "Per TV News Check (Dec 23), HD Broadcast has added the Expander, a double-expanding articulated trailer on a three-axle UHD-2 chassis built by Broadcast Solutions. It holds a production gallery, a sound control room and a combined vision control and EVS/edit area. Production C matches Production A in the UHD-2. For now it uses the UHD-2's resources over a fibre link, with an upgrade to run fully standalone planned.",
+          "why": "A second gallery that shares the main truck's infrastructure is a practical way to add a parallel feed or a second show to a compound. Until the standalone upgrade, it depends on the fibre link to the UHD-2. The article does not state camera count or IP/SDI architecture."
+        },
+        {
+          "beat": "field",
+          "brief": "NBC Sports replaces CBS Sports as production-services partner; Netflix layers cinematic imagery and festive graphics.",
+          "category": "Deployment",
+          "id": "netflix-nbc-sports-nfl-christmas-dec2026",
+          "sources": [
+            {
+              "label": "Sports Video Group",
+              "url": "https://www.sportsvideo.org/2026/12/23/netflix-continues-to-refine-its-nfl-production-playbook-with-christmas-day-doubleheader/"
+            }
+          ],
+          "status": "field",
+          "status_label": "Christmas Day",
+          "tags": [
+            "deployment"
+          ],
+          "title": "Netflix's NFL Christmas doubleheader: NBC Sports now the production partner",
+          "vendor": "Netflix; NBC Sports",
+          "watch": "Any post-game technical write-up naming trucks, camera counts and replay systems.",
+          "what": "Per Sports Video Group (Dec 23), NBC Sports is in its first season as Netflix's NFL production-services partner, replacing CBS Sports, which handled the 2024 and 2025 Christmas Day productions. Netflix adds cinematic imagery and storytelling, and festive variations of its graphics package. The halftime performance was moved to Thanksgiving Eve because of cold-weather logistics in Chicago and Denver. Chicago pregame runs two hours live from 11 a.m. ET; Denver coverage starts at 4 p.m. ET.",
+          "why": "A streamer running a double live NFL production on top of a broadcaster's baseline coverage is a working model for hybrid broadcaster/OTT crewing. The article names no trucks, cameras, replay or cloud vendors, so there is no technical detail to take from it."
+        },
+        {
+          "beat": "field",
+          "brief": "AW-UE160 4K integrated PTZ camera firmware updated to ver. 2.68; Auto Framing needs MPS 1.21 or later.",
+          "category": "PTZ",
+          "id": "panasonic-aw-ue160-fw-2-68-dec2026",
+          "sources": [
+            {
+              "label": "Panasonic Connect",
+              "url": "https://pro-av.panasonic.net/en/whatsnew/"
+            },
+            {
+              "label": "Panasonic Connect",
+              "url": "https://eww.pass.panasonic.co.jp/pro-av/support/content/download/EN/ep2main/soft/upgue160_e.htm"
+            }
+          ],
+          "status": "ship",
+          "status_label": "Firmware 2.68",
+          "tags": [
+            "ptz",
+            "firmware",
+            "cameras"
+          ],
+          "title": "Panasonic AW-UE160 firmware ver. 2.68",
+          "vendor": "Panasonic Connect",
+          "watch": "The ver. 2.68 release notes for any other changes.",
+          "what": "Panasonic lists AW-UE160 firmware ver. 2.68 with a Dec 24, 2026 last-update date. The download page says that to use Auto Framing, Media Production Suite 1.21 or later must be used with camera ver. 2.68 or later; updating the camera while MPS is 1.20 or earlier removes the built-in Auto Framing and the MPS version. The release notes could not be opened.",
+          "why": "If you run AW-UE160s with Auto Framing, update MPS (1.21.5 was posted Dec 2) before or with the camera, or the feature drops out."
+        },
+        {
+          "beat": "replay",
+          "brief": "Ninja RAW, TX and TX GO get colorimeter calibration and wider USB-C and Ethernet camera control.",
+          "category": "Recording",
+          "id": "atomos-atomos-12-9-0-dec2026",
+          "sources": [
+            {
+              "label": "ProVideo Coalition",
+              "url": "https://www.provideocoalition.com/atomos-12-9-0-update/"
+            }
+          ],
+          "spec": "AU-SHX1 HDMI RAW up to 6000x4000, 23.98 to 119.88 fps depending on resolution; several high-frame-rate and 6000x4000 modes are Ninja TX only",
+          "status": "ship",
+          "status_label": "Firmware 12.9.0",
+          "tags": [
+            "recording",
+            "firmware",
+            "cameras"
+          ],
+          "title": "AtomOS 12.9.0 adds on-device calibration and Panasonic AU-SHX1 HDMI RAW",
+          "vendor": "Atomos",
+          "watch": "Whether Atomos or Panasonic publish their own release notes for the AU-SHX1 workflow.",
+          "what": "Per ProVideo Coalition (Dec 24), AtomOS 12.9.0 lets Ninja RAW, Ninja TX and Ninja TX GO calibrate their display with a USB colorimeter and no computer. It adds touch-to-focus and control over USB-C for more Panasonic LUMIX and Nikon bodies, Ethernet control for Canon C50, C80, C400 and Z CAM E2 models, and HDMI RAW recording from the Panasonic AU-SHX1.",
+          "why": "On-location monitor calibration without a laptop and AU-SHX1 RAW capture matter for camera-side recording on shoots and event IMAG feeds. Check which modes your recorder supports, since some are TX only."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-27",
@@ -4617,170 +4933,6 @@
           "what": "(Nov 19, 2026) SMPTE shares survey findings and recommendations for trusted, interoperable media workflows as AI raises questions about content authenticity.",
           "why": "Relevant to live production and screen workflows.",
           "category": "Standards"
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-02",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-01-25",
-          "end": "2027-01-26",
-          "kind": "class",
-          "name": "Class: Millumin Certified Training in New York (advanced)",
-          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
-          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
-          "url": "https://millumin.com/nyc/"
-        },
-        {
-          "date": "2027-02-02",
-          "end": "2027-02-05",
-          "name": "ISE 2027",
-          "note": "Integrated Systems Europe, dates from iseurope.org.",
-          "place": "Fira Barcelona Gran Via, Barcelona"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        },
-        {
-          "date": "2027-04-04",
-          "end": "2027-04-07",
-          "name": "NAB Show 2027",
-          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
-          "place": "Las Vegas Convention Center, Las Vegas"
-        },
-        {
-          "date": "2027-06-12",
-          "end": "2027-06-18",
-          "name": "InfoComm 2027 (exhibits Jun 16-18)",
-          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
-          "place": "Orange County Convention Center, Orlando"
-        },
-        {
-          "date": "2027-09-10",
-          "end": "2027-09-13",
-          "name": "IBC2027",
-          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
-          "place": "Venue not yet stated"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-28",
-      "headline": "KAIROS 2.1.7 and Panasonic LED firmware",
-      "topline": "Panasonic posted KAIROS firmware 2.1.7 on Nov 26 and, on Nov 17, LED Color Adjustment firmware across its studio camera line; Barco and PixelHue pages still could not be read.",
-      "items": [
-        {
-          "beat": "switching",
-          "brief": "Panasonic lists KAIROS IT/IP platform firmware 2.1.7, five weeks after 2.1.6.",
-          "id": "panasonic-kairos-2-1-7",
-          "sources": [
-            {
-              "label": "Panasonic Connect",
-              "url": "https://pro-av.panasonic.net/en/whatsnew/"
-            }
-          ],
-          "status": "ship",
-          "status_label": "Firmware 2.1.7",
-          "title": "KAIROS firmware ver. 2.1.7",
-          "vendor": "Panasonic Connect",
-          "watch": "The 2.1.7 change list on Panasonic's KAIROS download page.",
-          "what": "Panasonic's What's New page lists firmware for the KAIROS IT/IP platform updated to ver. 2.1.7 on Nov 26, 2026; the previous entry was ver. 2.1.6 on Oct 20. The release-notes page could not be opened, so what changed is not stated here.",
-          "why": "KAIROS systems on a show network should not be updated blind: check the release notes before touching a rig that is in rotation.",
-          "category": "Switching"
-        },
-        {
-          "beat": "field",
-          "brief": "Four camera and control products gain an LED Color Adjustment feature via firmware (listed Nov 17).",
-          "id": "panasonic-led-color-adjustment-fw",
-          "sources": [
-            {
-              "label": "Panasonic Connect",
-              "url": "https://pro-av.panasonic.net/en/whatsnew/"
-            }
-          ],
-          "spec": "AK-UCX100 v1.92 · AK-UBX100 v1.35 · AK-UCU700 CCU ver. 0D.DC-000-01.00 · ROP AK-HRP1010GJ 1.29-00-0.02 / AK-HRP1015GJ 2.21-00-0.03",
-          "status": "ship",
-          "status_label": "Firmware",
-          "title": "Panasonic LED Color Adjustment firmware across studio camera line",
-          "vendor": "Panasonic Connect",
-          "watch": "Panasonic's description of the feature and whether it is limited to specific LED setups.",
-          "what": "Panasonic's What's New page lists firmware updates dated Nov 17, 2026 for the AK-UCX100 4K Studio Camera, AK-UBX100 4K Multi Purpose Camera, AK-UCU700 Series CCU and the AK-HRP1010GJ / AK-HRP1015GJ remote operation panels, each adding an LED Color Adjustment feature. The download pages could not be opened, so the feature's details are not stated here. First confirmed today.",
-          "why": "Cameras shooting LED walls and virtual sets often need color tuned against the panel; a camera-side adjustment in the CCU/ROP workflow may cut shading time.",
-          "category": "Cameras"
-        },
-        {
-          "beat": "field",
-          "brief": "Dec 7 Buford session lists \"0 seats left / Full session\"; next Buford is Feb 1, 2027.",
-          "id": "analogway-buford-aquilon-dec7-full",
-          "sources": [
-            {
-              "label": "Analog Way Academy",
-              "url": "https://academy.analogway.com/in-person-trainings/training-sessions"
-            }
-          ],
-          "status": "field",
-          "status_label": "Session full",
-          "title": "Analog Way Academy Aquilon Level 3, Buford (Dec 7-11)",
-          "vendor": "Analog Way",
-          "watch": "Whether the detail page or Analog Way sales shows a waitlist for Dec 7.",
-          "what": "The Analog Way Academy listing shows the Dec 7, 2026 Buford, GA Aquilon certification (5 days) as \"0 seats left, Full session\", while the detail page shows seat status as N/A. The listing's next Buford sessions are Level 3 on Feb 1, 2027 ($2,400, \"10 seats left\"), Mar 1 and Mar 15, 2027.",
-          "why": "If you need Aquilon certification for the spring season, the Dec session appears gone and February is the next window.",
-          "category": "Class"
         }
       ],
       "watch": [
