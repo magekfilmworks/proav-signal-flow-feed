@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:20:25Z",
+ "generated_at": "2026-12-28T17:11:58Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -261,8 +261,14 @@
    "ok": true,
    "feed_url": "https://www.tvtechnology.com/feeds.xml",
    "error": null,
-   "newest_item_date": "2026-12-24",
+   "newest_item_date": "2026-12-28",
    "items": [
+    {
+     "title": "Previewing 2027: Media Business and Finance",
+     "url": "https://www.tvtechnology.com/business/previewing-2027-media-business-and-finance",
+     "date": "2026-12-28",
+     "relevant": false
+    },
     {
      "title": "Gray Media Announces Upcoming Retirements of Five Veteran GMs",
      "url": "https://www.tvtechnology.com/business/people/gray-media-announces-upcoming-retirements-of-five-veteran-gms",
@@ -412,36 +418,6 @@
      "url": "https://www.tvtechnology.com/regulatory-legal/fcc/read-what-the-fcc-commissioners-said-about-the-ownership-order",
      "date": "2026-12-18",
      "relevant": false
-    },
-    {
-     "title": "House Democrat Tells Netflix to ‘Cut The Crap,’ Commit to Free World Cup Access",
-     "url": "https://www.tvtechnology.com/regulatory-legal/house-democrat-tells-netflix-to-cut-the-crap-commit-to-free-world-cup-access-cup",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Gray Media, Sinclair to Swap Stations in 6 Markets",
-     "url": "https://www.tvtechnology.com/business/gray-media-sinclair-to-swap-stations-in-6-markets",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Christmas Tops All Other Days for Heaviest SVOD Viewing, Says Digital i",
-     "url": "https://www.tvtechnology.com/platform/streaming/christmas-tops-all-other-days-for-heaviest-svod-viewing-says-digital-i",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "FCC Revises Local TV and Radio Ownership Rules",
-     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-revises-local-tv-and-radio-ownership-rules",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "California Awards Tax Credit to 11 TV Projects",
-     "url": "https://www.tvtechnology.com/regulatory-legal/california-awards-tax-credit-to-11-tv-projects",
-     "date": "2026-12-17",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -450,8 +426,92 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-24",
+   "newest_item_date": "2026-12-28",
    "items": [
+    {
+     "title": "NewsTECHForum Video: CBS News’ Ross Dagan Outlines A Connected Future For News Operations",
+     "url": "https://tvnewscheck.com/journalism/article/newstechforum-video-cbs-news-ross-dagan-outlines-a-connected-future-for-news-operations/",
+     "date": "2026-12-28",
+     "relevant": true
+    },
+    {
+     "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ Actor & Real-Life Cowboy, Dies At 80",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/marlin-boots-southerland-dead-yellowstone-actor/?auid=b6b14f69-7c36-4608-87a3-d1aa97dbe488&utm_medium=email&utm_campaign=Breaking%20News%208131332%20-%20Post%208131340%20-%202026-12-28%20063851&utm_content=Breaking%20News%208131332%20-%20Post%208131340%20-%202026-12-28%20063851+CID_ad0bbbd65a8af01ee254922cc2e95696&utm_source=Email%20marketing%20software&utm_term=Marlin%20Boots%20Southerland%20Yellowstone%20Actor%20and%20Real-Life%20Cowboy%20Dies%20at%2080",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "KATU Reporter Made Famous By 1970 ‘Exploding Whale’ Story Returns To Florence For Film’s Screening",
+     "url": "https://lincolnchronicle.org/tv-reporter-made-famous-by-1970-exploding-whale-story-is-back-in-florence-for-documentary-screening/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Writers Facing A Shrinking TV Industry Find A New Home: Advertising",
+     "url": "https://tvnewscheck.com/business/article/writers-facing-a-shrinking-tv-industry-find-a-new-home-advertising/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Big Tech’s Worst Nightmare Is A Lawyer From New Mexico",
+     "url": "https://tvnewscheck.com/tech/article/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "ESPN Shaking Up Its TGL Broadcast Team Ahead Of Season 3",
+     "url": "https://frontofficesports.com/article/espn-is-shaking-up-its-tgl-broadcast-team-ahead-of-season-3/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Entertainment & Media Layoffs Fell 63% In 2026",
+     "url": "https://tvnewscheck.com/business/article/entertainment-media-layoffs-fell-63-in-2026/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Rick Du Brow, Longtime TV Columnist For UPI, Los Angeles Herald-Examiner & L.A. Times, Dies At 94",
+     "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "‘Harry Potter’ Divides Critics",
+     "url": "https://tvnewscheck.com/programming/article/harry-potter-divides-critics/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Netflix Drops Christmas Day Look At ‘Bridgerton’ Season 5, Announces Premiere Date",
+     "url": "https://tvnewscheck.com/programming/article/netflix-drops-christmas-day-look-at-bridgerton-season-5-announces-premiere-date/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Weekly Ratings: Kimmel Leads, NBC Rallies Ahead Of Holiday Break",
+     "url": "https://latenighter.com/news/ratings/weekly-ratings-kimmel-nbc-holiday-break/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "The ‘Decoy Font’ Can Hide Messages From AI. Should Your Newsroom Be Using It?",
+     "url": "https://tvnewscheck.com/ai/article/the-decoy-font-can-hide-messages-from-ai-should-your-newsroom-be-using-it/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "NewsTECHForum Video: AI Moves From Experiment To Execution In Newsrooms",
+     "url": "https://tvnewscheck.com/ai/article/newstechforum-video-ai-moves-from-experiment-to-execution-in-newsrooms/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "NewsTECHForum Video: Journalists Reimagine Storytelling With Vertical Video, Digital Twins And AI Graphics",
+     "url": "https://tvnewscheck.com/journalism/article/newstechforum-video-journalists-reimagine-storytelling-with-vertical-video-digital-twins-and-ai-graphics/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
     {
      "title": "HAPPY HOLIDAYS",
      "url": "https://tvnewscheck.com/business/article/happy-holidays-to-all-2/",
@@ -607,90 +667,6 @@
      "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/22/marco-lopez-dead-emergency-dragnet-1967/93350345007/",
      "date": "2026-12-23",
      "relevant": false
-    },
-    {
-     "title": "70% Of CMOs Are Still Waiting On Their AI Payoff",
-     "url": "https://tvnewscheck.com/ai/article/70-of-cmos-are-still-waiting-on-their-ai-payoff/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Netflix’s World Cup Deal Gets Bipartisan Congressional Red Card",
-     "url": "https://tvnewscheck.com/programming/article/netflixs-world-cup-deal-gets-bipartisan-congressional-red-card/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "‘The Murder Of JonBenét Ramsey’ Jumps 52%, Hitting 12M Views In Week 2 On Netflix",
-     "url": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Indie Producers In Canada Find YouTube A Better Bet Than Hoping To Sell To TV Networks",
-     "url": "https://tvnewscheck.com/programming/article/indie-producers-in-canada-find-youtube-a-better-bet-than-hoping-to-sell-to-tv-networks/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Red Bee Media Completes Major DataMiner Rebuild",
-     "url": "https://www.tvtechnology.com/infrastructure/cloud/red-bee-media-completes-major-dataminer-rebuild",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "FCC To Fast-Track Spectrum Licensing For Recurring Public Events",
-     "url": "https://tvnewscheck.com/regulation/article/fcc-to-fast-track-spectrum-licensing-for-recurring-public-events/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Clint Eastwood, Tough-Guy Movie Star And Oscar-Winning Director, Dies At 96",
-     "url": "https://tvnewscheck.com/people/article/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "FreeCast Deal With AfricaXP Adds 11 New FAST Channels",
-     "url": "https://tvnewscheck.com/programming/article/freecast-deal-with-africaxp-adds-11-new-fast-channels/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "For News Technologists, Excitement, Optimism Come Back Into The Picture",
-     "url": "https://tvnewscheck.com/tech/article/for-news-technologists-excitement-optimism-come-back-into-the-picture/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "NBA Expands To Las Vegas With New Team Set For 2029",
-     "url": "https://tvnewscheck.com/business/article/nba-expands-to-las-vegas-with-new-team-set-for-2029/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Hearst Feature Writing Winners Announced",
-     "url": "https://tvnewscheck.com/journalism/article/hearst-feature-writing-winners-announced/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "DirecTV Adds Four FAST Channels To MyFree DirecTV",
-     "url": "https://tvnewscheck.com/programming/article/directv-adds-four-fast-channels-to-myfree-directv/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Dow Drops 19, Nasdaq Sinks 271, S&P 500 Loses 31",
-     "url": "https://tvnewscheck.com/business/article/dow-drops-19-nasdaq-sinks-271-sp-500-loses-31/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Tech Industry To SCOTUS: Kill Political Ad Disclosure Law",
-     "url": "https://tvnewscheck.com/regulation/article/tech-industry-to-scotus-kill-political-ad-disclosure-law/",
-     "date": "2026-12-22",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -713,8 +689,14 @@
    "ok": true,
    "feed_url": "https://www.avnetwork.com/rss",
    "error": null,
-   "newest_item_date": "2026-12-24",
+   "newest_item_date": "2026-12-28",
    "items": [
+    {
+     "title": "Historic Hotel Embraces Modern Audio",
+     "url": "https://www.avnetwork.com/news/historic-hotel-embraces-modern-audio",
+     "date": "2026-12-28",
+     "relevant": false
+    },
     {
      "title": "A New Multi-Zone Audio System Powers Scilla's Hospitality Design",
      "url": "https://www.avnetwork.com/news/a-new-multi-zone-audio-system-powers-scillas-hospitality-design",
@@ -846,30 +828,6 @@
      "url": "https://www.avnetwork.com/news/viewpoint-global-integrators-can-embrace-new-roles-in-2027",
      "date": "2026-12-18",
      "relevant": false
-    },
-    {
-     "title": "Broad Street Ballet: Nanolumens Illuminates Philadelphia Ballet",
-     "url": "https://www.avnetwork.com/news/broad-street-ballet-nanolumens-illuminates-philadelphia-ballet",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "SCN Stocking Stuffers: Vanco Dante Audio Adapters",
-     "url": "https://www.avnetwork.com/products/scn-stocking-stuffers-vanco-dante-audio-adapters",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Using New AI to Fix Old Problems",
-     "url": "https://www.avnetwork.com/news/using-new-ai-to-fix-old-problems",
-     "date": "2026-12-17",
-     "relevant": false
-    },
-    {
-     "title": "Assessing the Value of AI",
-     "url": "https://www.avnetwork.com/news/assessing-the-value-of-ai",
-     "date": "2026-12-17",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -885,8 +843,14 @@
    "ok": true,
    "feed_url": "https://www.digitalavmagazine.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-23",
+   "newest_item_date": "2026-12-28",
    "items": [
+    {
+     "title": "El teatro ETA Hoffmann de Bamberg hace balance de su primer año con Sennheiser Spectera",
+     "url": "https://www.digitalavmagazine.com/2026/12/28/teatro-eta-hoffmann-bamberg-balance-primer-ano-sennheiser-spectera/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
     {
      "title": "Sony y DisplayNote se alían para facilitar la colaboración en pantallas profesionales",
      "url": "https://www.digitalavmagazine.com/2026/12/23/displaynote-sony-bravia-bz-p/",
@@ -998,12 +962,6 @@
     {
      "title": "Epson comienza a enviar las primeras unidades de los proyectores PowerLite L320FG y L370EG",
      "url": "https://www.digitalavmagazine.com/2026/12/21/epson-powerlite-l320fg-l370eg-proyectores-laser-ultraportatiles/",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "L-Acoustics lanza Creative Studio, red mundial de estudios inmersivos equipados con L-Isa",
-     "url": "https://www.digitalavmagazine.com/2026/12/21/l-acoustics-creative-studio-red-estudios-inmersivos-l-isa/",
      "date": "2026-12-21",
      "relevant": false
     }
@@ -1143,8 +1101,38 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-27",
+   "newest_item_date": "2026-12-28",
    "items": [
+    {
+     "title": "The new MotionVFX tools in Final Cut Pro 13",
+     "url": "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "New 200MP ISOCELL HPU: the biggest sensor from Samsung",
+     "url": "https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Osmo Film Set MCP Launches With Tested Support for AMIRA, KOMODO 6K and FX3",
+     "url": "https://www.provideocoalition.com/osmo-film-set-mcp-ai-camera-control/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "Chris Gunn’s NASA Photography Documented Webb’s Construction",
+     "url": "https://www.provideocoalition.com/chris-gunn-nasa-webb-roman-telescope-photography/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
+    {
+     "title": "FUJIFILM X RAW STUDIO 1.29.0 Adds X-T6 Support",
+     "url": "https://www.provideocoalition.com/fujifilm-x-raw-studio-1-29-x-t6-support/",
+     "date": "2026-12-28",
+     "relevant": false
+    },
     {
      "title": "GlassCamera: free app puts Leica and Hasselblad cameras inside your iPhone",
      "url": "https://www.provideocoalition.com/glasscamera-free-app-puts-leica-and-hasselblad-cameras-inside-your-iphone/",
@@ -1173,36 +1161,6 @@
      "title": "Review: Detail Pro app for iPad/iPhone for inboard dual-cam recordings, with built-in teleprompter",
      "url": "https://www.provideocoalition.com/review-detail-pro-app-for-ipad-iphone-for-inboard-dual-cam-recordings-with-built-in-teleprompter/",
      "date": "2026-12-25",
-     "relevant": false
-    },
-    {
-     "title": "AtomOS 12.9.0 Adds On-Device Display Calibration to Ninja Recorders",
-     "url": "https://www.provideocoalition.com/atomos-12-9-0-update/",
-     "date": "2026-12-24",
-     "relevant": false
-    },
-    {
-     "title": "Art of the Frame Podcast: The Alan Smithee Round Table – CtrlMovie",
-     "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-ctrlmovie/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Art of the Frame Podcast: Editors on Editing with “Behemoth” Editor John Gilroy",
-     "url": "https://www.provideocoalition.com/art-of-the-frame-podcast-editors-on-editing-with-behemoth-editor-john-gilroy/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Fujifilm RAW FILE CONVERTER EX 3.0 Adds X-T30 III Support",
-     "url": "https://www.provideocoalition.com/fujifilm-raw-file-converter-ex-3-x-t30-iii-compatibility/",
-     "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Omnicom’s Adobe Practice Releases Adobe MAX 2026 Wrap-Up Report",
-     "url": "https://www.provideocoalition.com/omnicom-adobe-max-2026-report/",
-     "date": "2026-12-23",
      "relevant": false
     }
    ],
