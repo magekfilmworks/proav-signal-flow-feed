@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:23:37Z",
+ "generated_at": "2026-12-29T17:23:26Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -1032,6 +1032,24 @@
    "newest_item_date": "2026-12-29",
    "items": [
     {
+     "title": "Tool Tip Tuesday for Adobe Premiere: Turn off Auto-update in the Creative Cloud app",
+     "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-turn-off-auto-update-in-the-creative-cloud-app/",
+     "date": "2026-12-29",
+     "relevant": true
+    },
+    {
+     "title": "Cutefish, Reef and Vellum: not yet working together",
+     "url": "https://www.provideocoalition.com/cutefish-reef-and-vellum-not-yet-working-together/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Boris FX releases Vegas Pro 2027.0.2 with GPU export and playback fixes",
+     "url": "https://www.provideocoalition.com/vegas-pro-2027-0-2-update/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
      "title": "FCC Order Targets Imports and Sales of Rebranded DJI Gear From Nine Brands",
      "url": "https://www.provideocoalition.com/fcc-dji-white-label-brands-ban/",
      "date": "2026-12-29",
@@ -1071,24 +1089,6 @@
      "title": "GlassCamera: free app puts Leica and Hasselblad cameras inside your iPhone",
      "url": "https://www.provideocoalition.com/glasscamera-free-app-puts-leica-and-hasselblad-cameras-inside-your-iphone/",
      "date": "2026-12-27",
-     "relevant": false
-    },
-    {
-     "title": "AI is changing Adobe’s Creative Cloud",
-     "url": "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/",
-     "date": "2026-12-26",
-     "relevant": true
-    },
-    {
-     "title": "Adobe Camera Raw 19.1 Adds Analog Film Negative Conversion and Lighting Masks",
-     "url": "https://www.provideocoalition.com/adobe-camera-raw-19-1-update/",
-     "date": "2026-12-26",
-     "relevant": false
-    },
-    {
-     "title": "ASUS Announces ROG OLED Monitors for CES 2027 With Refresh Modes Up to 750Hz",
-     "url": "https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027/",
-     "date": "2026-12-26",
      "relevant": false
     }
    ],
