@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2026-12-29",
+      "headline": "Quiet day: Resolve 21.2.2 and BRAW 6.1",
+      "topline": "Quiet holiday day: no new screen-processing, switching or IP announcements surfaced; Blackmagic's Resolve 21.2.2 with BRAW 6.1 is the one fresh vendor item.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "Resolve 21.2.2 adds Blackmagic RAW 6.1; Studio adds Nikon camera control.",
+          "category": "Editing",
+          "id": "blackmagic-resolve-21-2-2",
+          "sources": [
+            {
+              "label": "Blackmagic Design",
+              "url": "https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary"
+            }
+          ],
+          "spec": "BRAW 6.1: Sony FX6 clips from Video Assist 12G HDR, Panasonic SHX1 clips, Apple Media Extensions",
+          "status": "ship",
+          "status_label": "Update 21.2.2",
+          "tags": [
+            "editing",
+            "software",
+            "cameras"
+          ],
+          "title": "DaVinci Resolve 21.2.2 and Blackmagic RAW 6.1",
+          "vendor": "Blackmagic Design",
+          "watch": "Blackmagic release pages for 21.2.2 were not fetchable; the date comes from Pro Video Coalition's Dec 15 article.",
+          "what": "Blackmagic's release notes list DaVinci Resolve 21.2.2 and Studio 21.2.2 with Blackmagic RAW 6.1 support. Studio also gains camera control for selected Nikon cameras; both fix nested-timeline 5.1 LFE output and ARRI RAW transforms in ACES AMF exports. Blackmagic RAW 6.1 and Video Assist 3.24 (BRAW from Sony FX6) are listed alongside.",
+          "why": "BRAW 6.1 reads Panasonic AU-SHX1 clips, so event-camera footage from that body can go straight into Resolve post. Studio-only Nikon control matters for tethered stills and photo-booth style setups."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "weekly",
       "date": "2026-12-28",
@@ -4726,213 +4836,6 @@
           "watch": "Watch Barco, Analog Way, NovaStar, PixelHue, disguise and LED tile makers for LDI announcements.",
           "what": "LDI's schedule page lists the 2026 show including the LDInnovation Conference, Pro Audio and Rigging tracks, the LDI Awards and a VJ Challenge. The page gives only the overall week and does not split the show floor from education days.",
           "why": "LED rental tile, processor and media-server launches usually cluster around LDI, so firmware and product news from the screen-processing vendors is likely this week."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-02",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-01-25",
-          "end": "2027-01-26",
-          "kind": "class",
-          "name": "Class: Millumin Certified Training in New York (advanced)",
-          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
-          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
-          "url": "https://millumin.com/nyc/"
-        },
-        {
-          "date": "2027-02-02",
-          "end": "2027-02-05",
-          "name": "ISE 2027",
-          "note": "Integrated Systems Europe, dates from iseurope.org.",
-          "place": "Fira Barcelona Gran Via, Barcelona"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        },
-        {
-          "date": "2027-04-04",
-          "end": "2027-04-07",
-          "name": "NAB Show 2027",
-          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
-          "place": "Las Vegas Convention Center, Las Vegas"
-        },
-        {
-          "date": "2027-06-12",
-          "end": "2027-06-18",
-          "name": "InfoComm 2027 (exhibits Jun 16-18)",
-          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
-          "place": "Orange County Convention Center, Orlando"
-        },
-        {
-          "date": "2027-09-10",
-          "end": "2027-09-13",
-          "name": "IBC2027",
-          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
-          "place": "Venue not yet stated"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-11-29",
-      "headline": "Quiet day",
-      "topline": "Quiet Sunday: no new dated vendor or trade announcements in the window, so today's items are recent vendor-tab posts. LDI opens Dec 2 and AWS re:Invent starts Nov 30.",
-      "items": [
-        {
-          "beat": "replay",
-          "brief": "Mitti 3 adds Playback Groups, a new Blackmagic playout engine and an HTTP REST API.",
-          "id": "imimot-mitti-3",
-          "sources": [
-            {
-              "label": "imimot",
-              "url": "https://imimot.com/blog/mitti-3-has-arrived"
-            }
-          ],
-          "status": "field",
-          "status_label": "Mitti 3.0",
-          "tags": [
-            "mittiplayback",
-            "playback",
-            "software"
-          ],
-          "title": "Mitti 3.0 released",
-          "vendor": "imimot",
-          "watch": "Holders of a 2026 perpetual license get Mitti 3 free; other upgrade prices are shown per account and are not stated in the post.",
-          "what": "(Nov 26, 2026) Playback Groups play up to eight Cues at once in three modes, and Cues can be assigned to specific video outputs. A new Blackmagic playout engine adds 10-bit keying on supported hardware and synchronized multiple Blackmagic outputs. Also new: web-based Countdown and Playlist outputs, Audio Countdown, an HTTP REST API, multi-track audio, customizable keyboard shortcuts and portable project bundles.",
-          "why": "Multi-cue playback, synced Blackmagic outputs and an API make Mitti easier to run as a show-control playback node.",
-          "category": "Playback"
-        },
-        {
-          "beat": "field",
-          "brief": "New LUMIX-based compact cinema camera plus a live production unit for multi-camera events.",
-          "id": "panasonic-au-shx1-au-lpu1",
-          "sources": [
-            {
-              "label": "Panasonic Connect",
-              "url": "https://pro-av.panasonic.net/en/products/au-shx1-lpu1/"
-            },
-            {
-              "label": "Panasonic press release",
-              "url": "https://news.panasonic.com/global/press/en261117-1"
-            }
-          ],
-          "spec": "6K full-frame sensor · L-Mount · Blackmagic RAW and ProRes RAW · 4K 120p",
-          "status": "field",
-          "status_label": "New",
-          "tags": [
-            "cameras"
-          ],
-          "title": "AU-SHX1 4K Video Camera and AU-LPU1 Live Production Unit",
-          "vendor": "Panasonic Connect",
-          "watch": "Watch for availability and show-floor demos at LDI and ISE.",
-          "what": "(Nov 17, 2026) Panasonic lists the AU-SHX1 as a 4K video camera built on the full-frame LUMIX S Series imaging system, with a 6K (24.1MP) full-frame partially stacked CMOS sensor and the L-Mount. It records Blackmagic RAW to an external SSD, ProRes RAW and unlimited 4K 120p. The AU-LPU1 Live Production Unit, sold separately, is designed for multi-camera recording at live events and adds live streaming and remote control. Price and release date are not stated on the page.",
-          "why": "Relevant to live production and screen workflows.",
-          "category": "Cameras"
-        },
-        {
-          "beat": "replay",
-          "brief": "CorePlay Tetra is a 2U media playback engine with four DisplayPort 1.4a outputs, built to work natively with Aquilon switchers.",
-          "id": "analogway-coreplay-tetra",
-          "sources": [
-            {
-              "label": "Analog Way",
-              "url": "https://www.analogway.com/news-center/analog-way-launches-coreplay-tetra-a-quad-output-media-playback-engine-for-live-production"
-            },
-            {
-              "label": "Product page",
-              "url": "https://www.analogway.com/products/tetra"
-            }
-          ],
-          "spec": "4 x DisplayPort 1.4a; up to 16 players, 32 viewports; 2 TB NVMe; 32-ch Dante",
-          "status": "field",
-          "status_label": "New product",
-          "tags": [
-            "playback"
-          ],
-          "title": "Analog Way launches CorePlay Tetra quad-output playback engine",
-          "vendor": "Analog Way",
-          "watch": "Maximum resolution, frame rate, pricing and availability are not stated on the product page.",
-          "what": "(Oct 22, 2026) Plays H.264, H.265/HEVC, ProRes, HAP, HAP-Q, HAP Alpha, AWX, DPX and stills natively, with no re-encoding. Outputs stay synchronized without external genlock when display configurations match. For Aquilon, Preview and Program feeds can be mapped to the switcher configuration with familiar Preview / Program / TAKE controls, and outputs can also drive displays and LED processors directly. Control options include CorePlay RCS, an API, a Bitfocus Companion module and Stream Deck.",
-          "why": "It puts the media server and the switcher on one control surface for shows that run lots of playback.",
-          "category": "Playback"
-        },
-        {
-          "beat": "field",
-          "brief": "SMPTE shares survey findings and recommendations for trusted, interoperable media workflows as AI raises questions about content authenticity.",
-          "id": "smpte-content-provenance-authenticity-ai",
-          "sources": [
-            {
-              "label": "SMPTE",
-              "url": "https://www.smpte.org/blog/smpte-identifies-key-requirements-for-content-provenance-and-authenticity-in-the-age-of-ai"
-            }
-          ],
-          "status": "field",
-          "status_label": "SMPTE blog",
-          "tags": [
-            "standards",
-            "ai"
-          ],
-          "title": "SMPTE Identifies Key Requirements for Content Provenance and Authenticity in the Age of AI",
-          "vendor": "SMPTE",
-          "watch": "Watch for availability and show-floor demos at LDI and ISE.",
-          "what": "(Nov 19, 2026) SMPTE shares survey findings and recommendations for trusted, interoperable media workflows as AI raises questions about content authenticity.",
-          "why": "Relevant to live production and screen workflows.",
-          "category": "Standards"
         }
       ],
       "watch": [
