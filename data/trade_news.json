@@ -1,12 +1,24 @@
 {
- "generated_at": "2026-12-29T17:23:26Z",
+ "generated_at": "2026-12-30T14:40:19Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
    "feed_url": "https://www.sportsvideo.org/feed/",
    "error": null,
-   "newest_item_date": "2026-12-23",
+   "newest_item_date": "2026-12-30",
    "items": [
+    {
+     "title": "TNT Sports Brings 4K SkyCam, Auto-Tracking Cameras, and Expanded Audio to NHL Winter Classic",
+     "url": "https://www.sportsvideo.org/2026/12/30/tnt-sports-brings-4k-skycam-auto-tracking-cameras-and-expanded-audio-to-nhl-winter-classic/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "SVG’s Best of 2026: Original Articles",
+     "url": "https://www.sportsvideo.org/2026/12/29/svgs-best-of-2026-original-articles/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
     {
      "title": "Netflix Continues To Refine Its NFL Production Playbook With Christmas Day Doubleheader",
      "url": "https://www.sportsvideo.org/2026/12/23/netflix-continues-to-refine-its-nfl-production-playbook-with-christmas-day-doubleheader/",
@@ -128,7 +140,7 @@
      "relevant": false
     },
     {
-     "title": "Red5’s Chris Allen on Company’s Constant Work With Media over QUIC",
+     "title": "Red5’s Chris Allen on Company’s Constant Work With Media Over QUIC",
      "url": "https://www.sportsvideo.org/2026/12/22/red5s-chris-allen-on-companys-constant-work-with-media-over-quic/",
      "date": "2026-12-22",
      "relevant": false
@@ -372,8 +384,134 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-29",
+   "newest_item_date": "2026-12-30",
    "items": [
+    {
+     "title": "What Makes Local Television Worth Saving?",
+     "url": "https://tvnewscheck.com/tech/article/what-makes-local-television-worth-saving/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Female Anchor Leaves WJET Erie After Settling Sex-Discrimination Suit Over $63K Salary While Male Co-Anchor Made $99K",
+     "url": "https://nypost.com/2026/12/29/media/female-tv-anchor-leaves-station-after-suing-over-63k-salary-while-male-co-anchor-made-99k/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Google Says Attacker Stole Code From Two Of Its AI Models",
+     "url": "https://tvnewscheck.com/ai/article/google-says-attacker-stole-code-from-two-of-its-ai-models/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "News Networks Plan Mix Of Festive & Introspective To Ring In 2027",
+     "url": "https://tvnewscheck.com/programming/article/news-networks-plan-mix-of-festive-introspective-to-ring-in-2027/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Trump Selling ‘Preferential Access’ To Truth Social Posts Likely Unconstitutional, Judge Rules",
+     "url": "https://tvnewscheck.com/regulation/article/trump-selling-preferential-access-to-truth-social-posts-likely-unconstitutional-judge-rules/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "The Moguls Who Saw Their Wealth Soar Or Collapse In 2026",
+     "url": "https://tvnewscheck.com/business/article/the-moguls-who-saw-their-wealth-soar-or-collapse-in-2026/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "2026 By The Ratings Numbers: A Deep ‘Pitt,’ ‘Dancing’ Days & World Cup Fever",
+     "url": "https://tvnewscheck.com/programming/article/2026-by-the-ratings-numbers-a-deep-pitt-dancing-days-world-cup-fever/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "TV Ratings: Kennedy Center Honors Rise In Return To Sunday Berth",
+     "url": "https://tvnewscheck.com/programming/article/tv-ratings-kennedy-center-honors-rise-in-return-to-sunday-berth/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "KTRK Houston Debuts New Studio Feature",
+     "url": "https://mikemcguff.blogspot.com/2026/12/abc13-houston-debuts-new-studio-feature.html",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Camryn Burchett Leaves KBMT Beaumont News",
+     "url": "https://mikemcguff.blogspot.com/2026/12/camryn-burchett-leaves-12news-kbmt.html",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "NewsTECHForum Video: Broadcasters Move Storycentric Workflows From Concept To Reality",
+     "url": "https://tvnewscheck.com/journalism/article/newstechforum-video-broadcasters-move-storycentric-workflows-from-concept-to-reality/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "NewsTECHForum Video: Broadcasters Move Beyond Simulcasts To Build Streaming-First News Businesses",
+     "url": "https://tvnewscheck.com/digital/article/newstechforum-video-broadcasters-move-beyond-simulcasts-to-build-streaming-first-news-businesses/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Wall Street Lost Ground Tuesday As Declines In Big Tech & Travel Stocks Weighed On The Market",
+     "url": "https://tvnewscheck.com/business/article/wall-street-lost-ground-tuesday-as-declines-in-big-tech-travel-stocks-weighed-on-the-market/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "It’s Been Another Brutal Year For Journalism. Here’s Where Media Leaders See Hope",
+     "url": "https://tvnewscheck.com/journalism/article/its-been-another-brutal-year-for-journalism-heres-where-media-leaders-see-hope/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "How ‘Seinfeld’ Deepfakes Capture The Zeitgeist",
+     "url": "https://tvnewscheck.com/ai/article/how-seinfeld-deepfakes-capture-the-zeitgeist/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Bari Weiss Relaunches ‘Honestly’ Podcast After CBS Role Put It On Year-Long Hiatus",
+     "url": "https://tvnewscheck.com/journalism/article/bari-weiss-relaunches-honestly-podcast-after-cbs-role-put-it-on-year-long-hiatus/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Advertisers Could See More Long-Form AI Slop On X In 2027",
+     "url": "https://tvnewscheck.com/ai/article/advertisers-could-see-more-long-form-ai-slop-on-x-in-2027/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Top-Rated Television Networks: Ranking 2026’s Winners & Losers",
+     "url": "https://tvnewscheck.com/programming/article/top-rated-television-networks-ranking-2026s-winners-losers/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Stephen Karpf, Co-Creator Of Soap Opera ‘Capitol,’ Dies At 86",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Barry Cutler, The Parrot Man On ‘Days Of Our Lives,’ Dies At 79",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Station Trading Roundup: 1 Deal, $4,850,000",
+     "url": "https://tvnewscheck.com/business/article/station-trading-roundup-1-deal-4850000/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
     {
      "title": "Why YouTube Is Working Hard To Keep Influencers On Its Platform",
      "url": "https://tvnewscheck.com/digital/article/why-youtube-is-working-hard-to-keep-influencers-on-its-platform/",
@@ -447,12 +585,6 @@
      "relevant": false
     },
     {
-     "title": "NewsTECHForum Video: CBS News’ Ross Dagan Outlines A Connected Future For News Operations",
-     "url": "https://tvnewscheck.com/journalism/article/newstechforum-video-cbs-news-ross-dagan-outlines-a-connected-future-for-news-operations/",
-     "date": "2026-12-28",
-     "relevant": true
-    },
-    {
      "title": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
      "url": "https://tvnewscheck.com/business/article/dow-drops-57-nasdaq-slides-97-sp-500-loses-12/",
      "date": "2026-12-28",
@@ -493,126 +625,6 @@
      "url": "https://tvnewscheck.com/business/article/former-variety-editor-paramount-exec-peter-bart-working-on-hollywood-memoir/",
      "date": "2026-12-28",
      "relevant": false
-    },
-    {
-     "title": "Paramount & Warner Bros. Archivists Are In Limbo",
-     "url": "https://tvnewscheck.com/programming/article/paramount-warner-bros-archivists-are-in-limbo/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Eve Brenner, Actress In ‘The Great Mouse Detective’ & ‘Baskets,’ Dies At 101",
-     "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "C-SPAN Cameras Will Be Inside U.S. House For Opening Day Of 120th Congress",
-     "url": "https://tvnewscheck.com/journalism/article/c-span-cameras-will-be-inside-u-s-house-for-opening-day-of-120th-congress/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Station Trading Roundup: 1 Deal, $425,000",
-     "url": "https://tvnewscheck.com/business/article/station-trading-roundup-1-deal-425000/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Remembering Bill Harris, Toledo’s First Black TV News Reporter",
-     "url": "https://newsblues.com/2026/12/28/remembering-toledos-first-black-tv-news-reporter/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ Actor & Real-Life Cowboy, Dies At 80",
-     "url": "https://www.thewrap.com/creative-content/tv-shows/marlin-boots-southerland-dead-yellowstone-actor/?auid=b6b14f69-7c36-4608-87a3-d1aa97dbe488&utm_medium=email&utm_campaign=Breaking%20News%208131332%20-%20Post%208131340%20-%202026-12-28%20063851&utm_content=Breaking%20News%208131332%20-%20Post%208131340%20-%202026-12-28%20063851+CID_ad0bbbd65a8af01ee254922cc2e95696&utm_source=Email%20marketing%20software&utm_term=Marlin%20Boots%20Southerland%20Yellowstone%20Actor%20and%20Real-Life%20Cowboy%20Dies%20at%2080",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "KATU Reporter Made Famous By 1970 ‘Exploding Whale’ Story Returns To Florence For Film’s Screening",
-     "url": "https://lincolnchronicle.org/tv-reporter-made-famous-by-1970-exploding-whale-story-is-back-in-florence-for-documentary-screening/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Writers Facing A Shrinking TV Industry Find A New Home: Advertising",
-     "url": "https://tvnewscheck.com/business/article/writers-facing-a-shrinking-tv-industry-find-a-new-home-advertising/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Big Tech’s Worst Nightmare Is A Lawyer From New Mexico",
-     "url": "https://tvnewscheck.com/tech/article/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "ESPN Shaking Up Its TGL Broadcast Team Ahead Of Season 3",
-     "url": "https://frontofficesports.com/article/espn-is-shaking-up-its-tgl-broadcast-team-ahead-of-season-3/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Entertainment & Media Layoffs Fell 63% In 2026",
-     "url": "https://tvnewscheck.com/business/article/entertainment-media-layoffs-fell-63-in-2026/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Rick Du Brow, Longtime TV Columnist For UPI, Los Angeles Herald-Examiner & L.A. Times, Dies At 94",
-     "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "‘Harry Potter’ Divides Critics",
-     "url": "https://tvnewscheck.com/programming/article/harry-potter-divides-critics/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Netflix Drops Christmas Day Look At ‘Bridgerton’ Season 5, Announces Premiere Date",
-     "url": "https://tvnewscheck.com/programming/article/netflix-drops-christmas-day-look-at-bridgerton-season-5-announces-premiere-date/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Weekly Ratings: Kimmel Leads, NBC Rallies Ahead Of Holiday Break",
-     "url": "https://latenighter.com/news/ratings/weekly-ratings-kimmel-nbc-holiday-break/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "The ‘Decoy Font’ Can Hide Messages From AI. Should Your Newsroom Be Using It?",
-     "url": "https://tvnewscheck.com/ai/article/the-decoy-font-can-hide-messages-from-ai-should-your-newsroom-be-using-it/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "NewsTECHForum Video: AI Moves From Experiment To Execution In Newsrooms",
-     "url": "https://tvnewscheck.com/ai/article/newstechforum-video-ai-moves-from-experiment-to-execution-in-newsrooms/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "NewsTECHForum Video: Journalists Reimagine Storytelling With Vertical Video, Digital Twins And AI Graphics",
-     "url": "https://tvnewscheck.com/journalism/article/newstechforum-video-journalists-reimagine-storytelling-with-vertical-video-digital-twins-and-ai-graphics/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "HAPPY HOLIDAYS",
-     "url": "https://tvnewscheck.com/business/article/happy-holidays-to-all-2/",
-     "date": "2026-12-24",
-     "relevant": false
-    },
-    {
-     "title": "NBA On Christmas Day: ESPN Tips Off Five-Game, 13-Hour Marathon Across Three Time Zones",
-     "url": "https://tvnewscheck.com/tech/article/nba-on-christmas-day-espn-tips-off-five-game-13-hour-marathon-across-three-time-zones/",
-     "date": "2026-12-24",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -635,8 +647,32 @@
    "ok": true,
    "feed_url": "https://www.avnetwork.com/rss",
    "error": null,
-   "newest_item_date": "2026-12-29",
+   "newest_item_date": "2026-12-30",
    "items": [
+    {
+     "title": "Kramer 4K AV over IP Powers Veterinary Laboratory",
+     "url": "https://www.avnetwork.com/news/kramer-4k-av-over-ip-powers-veterinary-laboratory",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Tateside Delivers Cisco-Powered AV Fit-Out at Alpha for New London Office",
+     "url": "https://www.avnetwork.com/news/tateside-delivers-cisco-powered-av-fit-out-at-alpha-for-new-london-office",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "AVPro Edge Goes Long... Distance, That Is",
+     "url": "https://www.avnetwork.com/news/avpro-edge-goes-long-distance-that-is",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "184 Martin Professional Fixtures Create Dynamic Lighting Effects and a Changing Nighttime Identity",
+     "url": "https://www.avnetwork.com/news/184-martin-professional-fixtures-create-dynamic-lighting-effects-and-a-changing-nighttime-identity",
+     "date": "2026-12-29",
+     "relevant": false
+    },
     {
      "title": "How HARMAN Professional Connects Wellness, Entertainment, and Community Spaces for a Community",
      "url": "https://www.avnetwork.com/news/how-harman-professional-connects-wellness-entertainment-and-community-spaces-for-a-community",
@@ -900,8 +936,38 @@
    "ok": true,
    "feed_url": "https://www.installation-international.com/feed",
    "error": null,
-   "newest_item_date": "2026-12-29",
+   "newest_item_date": "2026-12-30",
    "items": [
+    {
+     "title": "AIMS adds 4TheWall and BirdDog to expand IPMX ecosystem",
+     "url": "https://www.installation-international.com/avoip/aims-adds-4thewall-and-birddog-to-expand-ipmx-ecosystem",
+     "date": "2026-12-30",
+     "relevant": true
+    },
+    {
+     "title": "BrightSign prepares edge AI and fleet control demos",
+     "url": "https://www.installation-international.com/ise-daily/brightsign-prepares-edge-ai-and-fleet-management-showcase",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Lawo IP network connects 700-room Polish music campus",
+     "url": "https://www.installation-international.com/case-studies/lawo-ip-network-connects-700-room-polish-music-campus",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Clear-Com brings LTE/5G wireless and IP intercom to the Fira",
+     "url": "https://www.installation-international.com/ise-daily/clear-com-brings-lte-5g-wireless-and-ip-intercom-to-the-fira",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "JBL system sharpens audio across Indonesian church",
+     "url": "https://www.installation-international.com/case-studies/jbl-system-sharpens-audio-across-indonesian-church",
+     "date": "2026-12-30",
+     "relevant": false
+    },
     {
      "title": "Samsung pilots e-paper and 3D screens at LA music venue",
      "url": "https://www.installation-international.com/case-studies/samsung-pilots-e-paper-and-3d-screens-at-la-music-venue",
@@ -991,36 +1057,6 @@
      "url": "https://www.installation-international.com/business/ise-2027/vitec-prepares-to-highlight-datapath-integration",
      "date": "2026-12-22",
      "relevant": false
-    },
-    {
-     "title": "KV2 Audio system handles Tunisia’s coastal festival",
-     "url": "https://www.installation-international.com/case-studies/kv2-audio-system-handles-tunisias-coastal-festival",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "CLT appoints Lang UK to distribute LED displays",
-     "url": "https://www.installation-international.com/business/distribution/clt-appoints-lang-uk-to-distribute-led-displays",
-     "date": "2026-12-21",
-     "relevant": true
-    },
-    {
-     "title": "CODA Audio system drives Times Square festival",
-     "url": "https://www.installation-international.com/case-studies/coda-audio-system-drives-times-square-festival",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Genelec Smart IP handles Icelandic hotel soundscape",
-     "url": "https://www.installation-international.com/case-studies/genelec-smart-ip-handles-icelandic-hotel-soundscape",
-     "date": "2026-12-21",
-     "relevant": false
-    },
-    {
-     "title": "Aurora Multimedia set to highlight unified control platform",
-     "url": "https://www.installation-international.com/business/ise-2027/aurora-multimedia-set-to-highlight-unified-control-platform",
-     "date": "2026-12-21",
-     "relevant": false
     }
    ],
    "items_in_feed": 20
@@ -1032,10 +1068,34 @@
    "newest_item_date": "2026-12-29",
    "items": [
     {
+     "title": "The Week in Review: FCC Targets Rebranded DJI Gear as Sony Drops Its Tamron Bid",
+     "url": "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates/",
+     "date": "2026-12-29",
+     "relevant": true
+    },
+    {
      "title": "Tool Tip Tuesday for Adobe Premiere: Turn off Auto-update in the Creative Cloud app",
      "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-turn-off-auto-update-in-the-creative-cloud-app/",
      "date": "2026-12-29",
      "relevant": true
+    },
+    {
+     "title": "Adam Schiff to Renew Push for Federal Film and TV Tax Credit in 2027",
+     "url": "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Leica Maestro: a 25 year old Four Thirds camera project",
+     "url": "https://www.provideocoalition.com/leica-maestro-a-25-year-old-four-thirds-camera-project/",
+     "date": "2026-12-29",
+     "relevant": false
+    },
+    {
+     "title": "Update tests: GoPro Mission 1 Pro ILS",
+     "url": "https://www.provideocoalition.com/update-tests-gopro-mission-1-pro-ils/",
+     "date": "2026-12-29",
+     "relevant": false
     },
     {
      "title": "Cutefish, Reef and Vellum: not yet working together",
@@ -1065,30 +1125,6 @@
      "title": "New 200MP ISOCELL HPU: the biggest sensor from Samsung",
      "url": "https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung/",
      "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Osmo Film Set MCP Launches With Tested Support for AMIRA, KOMODO 6K and FX3",
-     "url": "https://www.provideocoalition.com/osmo-film-set-mcp-ai-camera-control/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Chris Gunn’s NASA Photography Documented Webb’s Construction",
-     "url": "https://www.provideocoalition.com/chris-gunn-nasa-webb-roman-telescope-photography/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "FUJIFILM X RAW STUDIO 1.29.0 Adds X-T6 Support",
-     "url": "https://www.provideocoalition.com/fujifilm-x-raw-studio-1-29-x-t6-support/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "GlassCamera: free app puts Leica and Hasselblad cameras inside your iPhone",
-     "url": "https://www.provideocoalition.com/glasscamera-free-app-puts-leica-and-hasselblad-cameras-inside-your-iphone/",
-     "date": "2026-12-27",
      "relevant": false
     }
    ],
