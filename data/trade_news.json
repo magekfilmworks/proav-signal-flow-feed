@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:40:19Z",
+ "generated_at": "2026-12-30T17:07:13Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -387,6 +387,12 @@
    "newest_item_date": "2026-12-30",
    "items": [
     {
+     "title": "Snap To Pay $350M In Social Media Addiction & Teen Safety Settlement With States",
+     "url": "https://tvnewscheck.com/regulation/article/snap-to-pay-350m-in-social-media-addiction-teen-safety-settlement-with-states/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
      "title": "What Makes Local Television Worth Saving?",
      "url": "https://tvnewscheck.com/tech/article/what-makes-local-television-worth-saving/",
      "date": "2026-12-30",
@@ -617,12 +623,6 @@
     {
      "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed For Season 2",
      "url": "https://tvnewscheck.com/programming/article/amy-poehlers-peacock-comedy-dig-renewed-for-season-2/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "Former Variety Editor & Paramount Exec Peter Bart Working On Hollywood Memoir",
-     "url": "https://tvnewscheck.com/business/article/former-variety-editor-paramount-exec-peter-bart-working-on-hollywood-memoir/",
      "date": "2026-12-28",
      "relevant": false
     }
@@ -1065,8 +1065,26 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-29",
+   "newest_item_date": "2026-12-30",
    "items": [
+    {
+     "title": "Fujifilm Tether App 1.35.0 Adds X-T6 Compatibility",
+     "url": "https://www.provideocoalition.com/fujifilm-tether-app-1-35-0-x-t6-compatibility/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "AI everywhere, camera innovations, the future of filmmaking and more for 2027 – A PVC Roundtable Discussion",
+     "url": "https://www.provideocoalition.com/ai-cameras-storytelling-2027-pvc-roundtable-discussion/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
+    {
+     "title": "Adobe Firefly Combines Multi-Model Video Generation With Clip Editing",
+     "url": "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",
+     "date": "2026-12-30",
+     "relevant": false
+    },
     {
      "title": "The Week in Review: FCC Targets Rebranded DJI Gear as Sony Drops Its Tamron Bid",
      "url": "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates/",
@@ -1107,24 +1125,6 @@
      "title": "Boris FX releases Vegas Pro 2027.0.2 with GPU export and playback fixes",
      "url": "https://www.provideocoalition.com/vegas-pro-2027-0-2-update/",
      "date": "2026-12-29",
-     "relevant": false
-    },
-    {
-     "title": "FCC Order Targets Imports and Sales of Rebranded DJI Gear From Nine Brands",
-     "url": "https://www.provideocoalition.com/fcc-dji-white-label-brands-ban/",
-     "date": "2026-12-29",
-     "relevant": false
-    },
-    {
-     "title": "The new MotionVFX tools in Final Cut Pro 13",
-     "url": "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13/",
-     "date": "2026-12-28",
-     "relevant": false
-    },
-    {
-     "title": "New 200MP ISOCELL HPU: the biggest sensor from Samsung",
-     "url": "https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung/",
-     "date": "2026-12-28",
      "relevant": false
     }
    ],
