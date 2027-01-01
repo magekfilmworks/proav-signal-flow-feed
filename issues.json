@@ -1,6 +1,114 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2027-01-01",
+      "headline": "Quiet day: InfoComm 2027 dates set",
+      "topline": "Quiet New Year's Day: no new screen-processing, switching, replay or cloud releases turned up inside the window, so today's one item is the next big US show on the calendar.",
+      "items": [
+        {
+          "beat": "field",
+          "brief": "Education Jun 12-18, exhibits Jun 16-18, Orange County Convention Center West Building.",
+          "category": "Show news",
+          "id": "infocomm-2027-orlando-jun2027",
+          "sources": [
+            {
+              "label": "InfoComm",
+              "url": "https://www.infocommshow.org/"
+            }
+          ],
+          "spec": "Education Jun 12-18; exhibits Jun 16-18; Orange County Convention Center, West Building, Orlando, FL",
+          "status": "later",
+          "status_label": "Jun 2027",
+          "tags": [
+            "show-news"
+          ],
+          "title": "InfoComm 2027: exhibits Jun 16-18 in Orlando",
+          "vendor": "InfoComm",
+          "watch": "Pre-show product announcements from screen-processing and presentation-switcher vendors from spring onward.",
+          "what": "InfoComm's own site lists Education on June 12-18 and Exhibits on June 16-18 at the Orange County Convention Center, West Building, Orlando. The year comes from the site's 2027 page labelling.",
+          "why": "Sets the summer planning window for LED processing, switching and AV-over-IP launches, after ISE (Feb 2-5) and NAB Show (Apr 4-7)."
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2026-12-31",
@@ -4575,180 +4683,6 @@
           "watch": "Vendor launch posts dated Dec 2 onward, verified against vendor pages before they run here.",
           "what": "LDI's own page lists LDI 2026 as Dec 2-8, 2026 and does not split the show floor from education days.",
           "why": "Rental LED tile and processor launches tend to land at LDI, so vendor posts this week may feed the next briefings."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-02",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-01-25",
-          "end": "2027-01-26",
-          "kind": "class",
-          "name": "Class: Millumin Certified Training in New York (advanced)",
-          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
-          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
-          "url": "https://millumin.com/nyc/"
-        },
-        {
-          "date": "2027-02-02",
-          "end": "2027-02-05",
-          "name": "ISE 2027",
-          "note": "Integrated Systems Europe, dates from iseurope.org.",
-          "place": "Fira Barcelona Gran Via, Barcelona"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        },
-        {
-          "date": "2027-04-04",
-          "end": "2027-04-07",
-          "name": "NAB Show 2027",
-          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
-          "place": "Las Vegas Convention Center, Las Vegas"
-        },
-        {
-          "date": "2027-06-12",
-          "end": "2027-06-18",
-          "name": "InfoComm 2027 (exhibits Jun 16-18)",
-          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
-          "place": "Orange County Convention Center, Orlando"
-        },
-        {
-          "date": "2027-09-10",
-          "end": "2027-09-13",
-          "name": "IBC2027",
-          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
-          "place": "Venue not yet stated"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-12-02",
-      "headline": "Quiet day: LDI opens",
-      "topline": "Quiet day for verified news: LDI 2026 opens today, and the newest trade items (AIMS IPMX event, Blackmagic Desktop Video 16.6) could only be confirmed at headline level.",
-      "items": [
-        {
-          "beat": "field",
-          "brief": "LDI's own page gives the 2026 show as Dec 2-8; watch for LED tile and processing launches.",
-          "category": "Show news",
-          "id": "ldi-2026-opens-today-dec2",
-          "sources": [
-            {
-              "label": "LDI Show",
-              "url": "https://www.ldishow.com/"
-            }
-          ],
-          "status": "field",
-          "status_label": "Opens today",
-          "tags": [
-            "show-news"
-          ],
-          "title": "LDI 2026 opens today",
-          "vendor": "LDI / Live Design",
-          "watch": "Vendor launch posts from Dec 2 onward, verified against vendor pages before they run here.",
-          "what": "LDI's own page lists LDI 2026 as Dec 2-8, 2026 and does not split the show floor from education days. The page does not name the city in the text read.",
-          "why": "Rental LED tile and processor launches tend to land at LDI, and booth announcements this week will feed the next briefings."
-        },
-        {
-          "beat": "cloud",
-          "brief": "AIMS has announced a Winter 2027 IPMX product testing and certification event (headline-level only).",
-          "category": "Standards",
-          "id": "aims-winter-2027-ipmx-testing-event",
-          "sources": [
-            {
-              "label": "SVG",
-              "url": "https://www.sportsvideo.org/2026/12/01/aims-announces-winter-2027-ipmx-product-testing-and-certification-event/"
-            }
-          ],
-          "status": "announced",
-          "status_label": "Announced",
-          "tags": [
-            "avoip",
-            "standards"
-          ],
-          "title": "AIMS announces Winter 2027 IPMX testing and certification event",
-          "vendor": "AIMS",
-          "watch": "The event dates and the list of participating vendors once AIMS or SVG details are readable.",
-          "what": "SVG reports on Dec 1, 2026 that AIMS announced a Winter 2027 IPMX product testing and certification event. The article itself could not be opened in this run, so dates, venue and entry terms are not stated here.",
-          "why": "IPMX certification is the practical test for whether AV-over-IP gear will interoperate in ST 2110-based venue and production workflows."
-        },
-        {
-          "beat": "cloud",
-          "brief": "Pro Video Coalition reports Desktop Video 16.6 with DeckLink IP network and sync fixes (headline-level only).",
-          "category": "Software",
-          "id": "blackmagic-desktop-video-16-6",
-          "sources": [
-            {
-              "label": "Pro Video Coalition",
-              "url": "https://www.provideocoalition.com/blackmagic-desktop-video-16-6-release/"
-            }
-          ],
-          "status": "ship",
-          "status_label": "Desktop Video 16.6",
-          "tags": [
-            "software",
-            "avoip"
-          ],
-          "title": "Blackmagic Desktop Video 16.6 released",
-          "vendor": "Blackmagic Design",
-          "watch": "Blackmagic's own support page for the full 16.6 change list.",
-          "what": "Pro Video Coalition's Dec 1, 2026 headline says Blackmagic released Desktop Video 16.6 with DeckLink IP network and sync fixes. The article and Blackmagic's own release page could not be opened in this run, so the full change list is not stated here.",
-          "why": "If you run DeckLink IP or sync-critical capture and playback cards, driver fixes in this area are worth reading before the next show load-in."
         }
       ],
       "watch": [
