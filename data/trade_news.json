@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:00:00Z",
+ "generated_at": "2027-01-02T16:24:08Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -710,6 +710,12 @@
    "newest_item_date": "2027-01-02",
    "items": [
     {
+     "title": "Lindong Bionics to debut Finlo underwater camera robot at CES 2027",
+     "url": "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027/",
+     "date": "2027-01-02",
+     "relevant": false
+    },
+    {
      "title": "CES 2027: Samsung, LG and Hisense promise a new era for TV",
      "url": "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv/",
      "date": "2027-01-02",
@@ -762,12 +768,6 @@
      "url": "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",
      "date": "2026-12-30",
      "relevant": false
-    },
-    {
-     "title": "The Week in Review: FCC Targets Rebranded DJI Gear as Sony Drops Its Tamron Bid",
-     "url": "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates/",
-     "date": "2026-12-29",
-     "relevant": true
     }
    ],
    "items_in_feed": 10
