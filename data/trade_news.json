@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:34:24Z",
+ "generated_at": "2027-01-02T14:00:00Z",
  "feeds": {
   "sportsvideo.org": {
    "ok": true,
@@ -29,126 +29,6 @@
      "title": "NBA on Christmas Day: ESPN Tips Off Five-Game, 13-Hour Marathon Across Three Time Zones",
      "url": "https://www.sportsvideo.org/2026/12/23/nba-on-christmas-day-espn-set-to-tip-off-five-game-13-hour-marathon-across-three-time-zones/",
      "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "Ross Video to Showcase Live Production Technology at ISE 2027",
-     "url": "https://www.sportsvideo.org/2026/12/22/ross-video-to-showcase-live-production-technology-at-ise-2027/",
-     "date": "2026-12-22",
-     "relevant": true
-    },
-    {
-     "title": "AyM Sports Relies on Blackmagic Design Workflow Across 10 OB Trucks",
-     "url": "https://www.sportsvideo.org/2026/12/22/aym-sports-relies-on-blackmagic-design-workflow-across-10-ob-trucks/",
-     "date": "2026-12-22",
-     "relevant": true
-    },
-    {
-     "title": "The Protect College Sports Act Passed. What Does It Mean for the Future of College Sports Video Production?",
-     "url": "https://www.sportsvideo.org/2026/12/22/the-protect-college-sports-act-passed-what-does-it-mean-for-the-future-of-college-sports-video-production/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Big West and ESPN Extend Media Rights Agreement Through 2032-33",
-     "url": "https://www.sportsvideo.org/2026/12/22/big-west-and-espn-extend-media-rights-agreement-through-2032-33/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "A Need for Speed: How MAM, PAM and DAM Systems Add Value During and After Live Events",
-     "url": "https://www.svgeurope.org/blog/headlines/a-need-for-speed-how-mam-pam-and-dam-systems-add-value-during-and-after-live-events/#new_tab",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Love Them or Loathe Them, the Influencers are Here to Stay",
-     "url": "https://www.svgeurope.org/blog/headlines/love-them-or-loathe-them-the-influencers-are-here-to-stay/#new_tab",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Low-Carbon Energy for Broadcast is a No-Brainer – But Someone Still Has to Pay For It",
-     "url": "https://www.svgeurope.org/blog/headlines/low-carbon-energy-for-broadcast-is-a-no-brainer-but-someone-still-has-to-pay-for-it/#new_tab",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "SSL to Show SSL Live, System T and Odyssey Consoles at ISE 2027",
-     "url": "https://www.sportsvideo.org/2026/12/22/ssl-to-show-ssl-live-system-t-and-odyssey-consoles-at-ise-2027/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "SSL to Debut Odyssey Future Analogue Console at The NAMM Show 2027",
-     "url": "https://www.sportsvideo.org/2026/12/22/ssl-to-debut-odyssey-future-analogue-console-at-the-namm-show-2027/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Dolby OptiView Selected by Roberts Communications Network for Live Horse Racing Streams",
-     "url": "https://www.sportsvideo.org/2026/12/22/dolby-optiview-selected-by-roberts-communications-network-for-live-horse-racing-streams/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Naoya Inoue and Bruce Carrington to Fight at Tokyo Dome in Netflix’s First Live Boxing Event From Japan",
-     "url": "https://www.sportsvideo.org/2026/12/22/naoya-inoue-and-bruce-carrington-to-fight-at-tokyo-dome-in-netflixs-first-live-boxing-event-from-japan/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Mary Nutter Collegiate Classic Adds The Nutter Derby and The Nutter Cup for 2027",
-     "url": "https://www.sportsvideo.org/2026/12/22/mary-nutter-collegiate-classic-adds-the-nutter-derby-and-the-nutter-cup-for-2027/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "NHL Releases Rendering of Rice-Eccles Stadium Field Design for Discover NHL Winter Classic in Salt Lake City",
-     "url": "https://www.sportsvideo.org/2026/12/22/nhl-releases-rendering-of-rice-eccles-stadium-field-design-for-discover-nhl-winter-classic-in-salt-lake-city/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "X Games CEO Jeremy Bloom Named to Sports Business Journal’s Inaugural Impact CEOs List",
-     "url": "https://www.sportsvideo.org/2026/12/22/x-games-ceo-jeremy-bloom-named-to-sports-business-journals-inaugural-impact-ceos-list/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Q&A: Albert Lai on AI Agents in the Control Room and the Rise of ‘Liquid Content’",
-     "url": "https://www.sportsvideo.org/2026/12/22/qa-albert-lai-on-ai-agents-in-the-control-room-and-the-rise-of-liquid-content/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Amid Regional Sports Network Upheaval, the Games Go On and Broadcast Innovation Still Reigns",
-     "url": "https://www.sportsvideo.org/2026/12/22/amid-regional-sports-network-upheaval-the-games-go-on-and-broadcast-innovation-still-reigns/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "HBS’s Ronald den Hollander on Producing 2026 FIFA Men’s World Cup, Adjusting to New Role of CEO",
-     "url": "https://www.sportsvideo.org/2026/12/22/hbss-ronald-den-hollander-on-producing-2026-fifa-mens-world-cup-adjusting-to-new-role-of-ceo/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "NEP Group’s Josh Liemer on the Recent Integration of NEP Platform",
-     "url": "https://www.sportsvideo.org/2026/12/22/nep-groups-josh-liemer-on-the-recent-integration-of-nep-platform/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Red5’s Chris Allen on Company’s Constant Work With Media Over QUIC",
-     "url": "https://www.sportsvideo.org/2026/12/22/red5s-chris-allen-on-companys-constant-work-with-media-over-quic/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Heart Rate Monitoring, New Virtual Camera Angles Highlight Busy Week for WTGL, TGL, and TMRW Sports",
-     "url": "https://www.sportsvideo.org/2026/12/22/heart-rate-monitoring-new-virtual-camera-angles-highlight-busy-week-for-wtgl-tgl-and-tmrw-sports/",
-     "date": "2026-12-22",
      "relevant": false
     }
    ],
@@ -208,42 +88,6 @@
      "url": "https://www.tvtechnology.com/regulatory-legal/congress-ramps-up-pressure-on-netflix-over-world-cup-access",
      "date": "2026-12-23",
      "relevant": false
-    },
-    {
-     "title": "FCC to Fast-Track Spectrum Licensing for Recurring Public Events",
-     "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-to-fast-track-spectrum-licensing-for-recurring-public-events",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Media HR Group C2HR to Shut Down Dec. 31 After 30-Year Run",
-     "url": "https://www.tvtechnology.com/business/people/media-hr-group-c2hr-to-shut-down-dec-31-after-30-year-run",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Red Bee Media Completes Major DataMiner rebuild",
-     "url": "https://www.tvtechnology.com/infrastructure/cloud/red-bee-media-completes-major-dataminer-rebuild",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "OpenArt AI Introduces IP Safety Check for AI-Generated Videos",
-     "url": "https://www.tvtechnology.com/infrastructure/security/openart-ai-introduces-ip-safety-check-for-ai-generated-videos",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "The Days are Numbered for D.C.'s Tallest Broadcast Tower",
-     "url": "https://www.tvtechnology.com/infrastructure/the-days-are-numbered-for-d-c-s-tallest-broadcast-tower",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Taking a Closer Look at the New TV Ownership Rules",
-     "url": "https://www.tvtechnology.com/regulatory-legal/taking-a-closer-look-at-the-new-tv-ownership-rules",
-     "date": "2026-12-22",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -252,8 +96,14 @@
    "ok": true,
    "feed_url": "https://tvnewscheck.com/feed/",
    "error": null,
-   "newest_item_date": "2026-12-31",
+   "newest_item_date": "2027-01-01",
    "items": [
+    {
+     "title": "Rose Bowl Game Postponed Until Saturday Due To Heavy California Rain",
+     "url": "https://tvnewscheck.com/programming/article/rose-bowl-game-postponed-until-saturday-due-to-heavy-california-rain/",
+     "date": "2027-01-01",
+     "relevant": false
+    },
     {
      "title": "Examining The Details Of The FCC’s Order Relaxing Local Radio-TV Ownership Rules",
      "url": "https://tvnewscheck.com/regulation/article/looking-at-the-details-of-the-fccs-order-relaxing-local-radio-tv-ownership-rules/",
@@ -487,12 +337,6 @@
      "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/",
      "date": "2026-12-29",
      "relevant": false
-    },
-    {
-     "title": "Station Trading Roundup: 1 Deal, $4,850,000",
-     "url": "https://tvnewscheck.com/business/article/station-trading-roundup-1-deal-4850000/",
-     "date": "2026-12-29",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
@@ -612,40 +456,54 @@
      "url": "https://www.avnetwork.com/news/you-voted-we-listened-here-is-pro-avs-favorite-holiday-movie-of-all-time",
      "date": "2026-12-23",
      "relevant": false
-    },
-    {
-     "title": "Cloud Power: Neoscalers Offer Custom Compute for Integrators",
-     "url": "https://www.avnetwork.com/news/cloud-power-neoscalers-offer-custom-compute-for-integrators",
-     "date": "2026-12-22",
-     "relevant": true
-    },
-    {
-     "title": "SCN Stocking Stuffers: CableEZ Sampler Pack",
-     "url": "https://www.avnetwork.com/products/cables-connectors/scn-stocking-stuffers-cableez-sampler-pack",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Kordz Group Makes Strategic Investment in Blustream",
-     "url": "https://www.avnetwork.com/news/kordz-group-makes-strategic-investment-in-blustream",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "AV/IT Experts On Audio",
-     "url": "https://www.avnetwork.com/news/av-it-experts-on-audio",
-     "date": "2026-12-22",
-     "relevant": false
     }
    ],
    "items_in_feed": 50
   },
   "avnation.tv": {
-   "ok": false,
-   "feed_url": null,
-   "error": "HTTP 429",
-   "newest_item_date": null,
-   "items": []
+   "ok": true,
+   "feed_url": "https://www.avnation.tv/feed/",
+   "error": null,
+   "newest_item_date": "2026-12-24",
+   "items": [
+    {
+     "title": "Panasonic Lights Up San Francisco for a Sixth Holiday Season with Let’s Glow SF",
+     "url": "https://www.avnation.tv/2026/12/24/panasonic-lights-up-san-francisco-for-a-sixth-holiday-season-with-lets-glow-sf/",
+     "date": "2026-12-24",
+     "relevant": true
+    },
+    {
+     "title": "SDVoE Alliance Earns AVIXA CTS Renewal Units for Houses of Worship and Esports Courses",
+     "url": "https://www.avnation.tv/2026/12/24/sdvoe-alliance-earns-avixa-cts-renewal-units-for-houses-of-worship-and-esports-courses/",
+     "date": "2026-12-24",
+     "relevant": false
+    },
+    {
+     "title": "AV Redundancy vs. Resilience: Are They the Same Thing?",
+     "url": "https://www.avnation.tv/2026/12/24/av-redundancy-vs-resilience-are-they-the-same-thing/",
+     "date": "2026-12-24",
+     "relevant": false
+    },
+    {
+     "title": "The AI Lab comes to ISE 2027: What would “AV” build if it could start again?",
+     "url": "https://www.avnation.tv/2026/12/23/the-ai-lab-comes-to-ise-2027-what-would-av-build-if-it-could-start-again/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
+     "title": "The Lyric Equips for National Touring Acts with an L-Acoustics L2 Concert Sound System",
+     "url": "https://www.avnation.tv/2026/12/23/the-lyric-equips-for-national-touring-acts-with-an-l-acoustics-l2-concert-sound-system/",
+     "date": "2026-12-23",
+     "relevant": false
+    },
+    {
+     "title": "Big Thief’s Engineers Get Big Sound on the Road with DiGiCo Quantum326 Pulse",
+     "url": "https://www.avnation.tv/2026/12/23/big-thiefs-engineers-get-big-sound-on-the-road-with-digico-quantum326-pulse/",
+     "date": "2026-12-23",
+     "relevant": false
+    }
+   ],
+   "items_in_feed": 600
   },
   "digitalavmagazine.com": {
    "ok": true,
@@ -711,54 +569,6 @@
      "title": "Micrófonos DPA y transmisión Wisycom para la monitorización en The Lucky Me Tour de Hilary Duff",
      "url": "https://www.digitalavmagazine.com/2026/12/23/dpa-microphones-wisycom-hilary-duff-monitorizacion/",
      "date": "2026-12-23",
-     "relevant": false
-    },
-    {
-     "title": "5G SA, XGS-PON y 64 metros cuadrados de LED: la nueva tecnología de LaCabina (Telefónica)",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/telefonica-lacabina-led-madrid/",
-     "date": "2026-12-22",
-     "relevant": true
-    },
-    {
-     "title": "Verdant Sound: un refugio sonoro equipado con monitores Genelec",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/verdant-sound-monitores-genelec/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Solid State Logic viaja a ISE 2027 con todas sus novedades: L350 Plus, S500m, Odyssey Future Analogue…",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/solid-state-logic-ise-2027-l350-plus-system-t-odyssey/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "L-Acoustics sonoriza la nueva sala de conciertos del Aston Villa: Sports Illustrated Warehouse One",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/l-acoustics-aston-villa-warehouse-one/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Powersoft y K-array entran en la aviación privada de la mano de SkyCinema Aviation",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/powersoft-k-array-skycinema-aviation-aviones-privados/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Navigalia vuelve al Guadalquivir con pantallas de agua, láser y fuego de la mano de Acciona",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/acciona-navigalia-tiempo-regalo-sevilla-guadalquivir/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Más de 60 altavoces convierten la sala de congresos de Heidelberg en un auditorio sinfónico",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/wireworx-vivace-acustica-activa-centro-congresos-heidelberg/",
-     "date": "2026-12-22",
-     "relevant": false
-    },
-    {
-     "title": "Lectrosonics L1: nuevo micrófono de solapa con cápsula MEMS de Sonaura y tolerancia de 0,5 dB",
-     "url": "https://www.digitalavmagazine.com/2026/12/22/lectrosonics-l1-nuevo-microfono-de-solapa-con-capsula-mems-de-sonaura-y-tolerancia-de-05-db/",
-     "date": "2026-12-22",
      "relevant": false
     }
    ],
@@ -897,8 +707,14 @@
    "ok": true,
    "feed_url": "https://www.provideocoalition.com/feed/",
    "error": null,
-   "newest_item_date": "2027-01-01",
+   "newest_item_date": "2027-01-02",
    "items": [
+    {
+     "title": "CES 2027: Samsung, LG and Hisense promise a new era for TV",
+     "url": "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv/",
+     "date": "2027-01-02",
+     "relevant": false
+    },
     {
      "title": "LumaFold 1.7 Adds Pause Control for iPhone Light Animations",
      "url": "https://www.provideocoalition.com/lumafold-iphone-light-app-version-1-7/",
@@ -952,12 +768,6 @@
      "url": "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates/",
      "date": "2026-12-29",
      "relevant": true
-    },
-    {
-     "title": "Adam Schiff to Renew Push for Federal Film and TV Tax Credit in 2027",
-     "url": "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027/",
-     "date": "2026-12-29",
-     "relevant": false
     }
    ],
    "items_in_feed": 10
@@ -971,12 +781,11 @@
   }
  },
  "summary": {
-  "ok": 7,
+  "ok": 8,
   "failed": [
    "svgeurope.org",
    "newscaststudio.com",
    "ravepubs.com",
-   "avnation.tv",
    "lightingandsoundamerica.com"
   ]
  }
