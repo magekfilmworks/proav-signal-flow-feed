@@ -1,6 +1,116 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "issues": [
+    {
+      "kind": "daily",
+      "date": "2027-01-02",
+      "headline": "Quiet day: TNT's onsite Winter Classic show",
+      "topline": "Quiet day for vendor releases; the notable item is TNT Sports' fully onsite NHL Winter Classic production with 4K SkyCam and auto-tracking PTZs.",
+      "items": [
+        {
+          "id": "tnt-nhl-winter-classic-2026-skycam-4k",
+          "beat": "field",
+          "category": "Show news",
+          "title": "TNT Sports NHL Winter Classic production",
+          "vendor": "TNT Sports / NEP / EVS / Sony",
+          "brief": "About 57 cameras, 4K SkyCam with EVS 4X slow motion, Sony FR7 auto-tracking tests, all produced onsite.",
+          "spec": "~57 cameras; 7 super slow-mo cameras (3 at 8X, 3 at 6X); NEP SS8 (game) and SS5 (studio)",
+          "status": "field",
+          "status_label": "Aired Dec 31",
+          "what": "Per Sports Video Group, TNT Sports covered the NHL Winter Classic at Rice-Eccles Stadium, Salt Lake City, with about 57 cameras. The 4K SkyCam paired with EVS 4K zoom shoots 4X super slow motion, and TNT is testing auto-tracking on Sony FR7 PTZ cameras. The whole show was produced onsite rather than in TNT's remote (REMI) model.",
+          "why": "A large outdoor show chose onsite production over REMI, with NEP trucks. Auto-tracking PTZ is being trialled on a marquee broadcast, which is a useful data point for automated camera coverage.",
+          "watch": "Whether auto-tracking PTZ moves from test to standard on TNT's later NHL outdoor games.",
+          "tags": [
+            "deployment",
+            "ptz",
+            "replay"
+          ],
+          "sources": [
+            {
+              "label": "Sports Video Group",
+              "url": "https://www.sportsvideo.org/2026/12/30/tnt-sports-brings-4k-skycam-auto-tracking-cameras-and-expanded-audio-to-nhl-winter-classic/"
+            }
+          ]
+        }
+      ],
+      "watch": [
+        {
+          "date": "2027-01-11",
+          "end": "2027-01-11",
+          "kind": "class",
+          "name": "Class: PixelHue Remote Training",
+          "note": "4-hour beginner course with certification, $300. Carried forward: the course page could not be re-read today; year inferred.",
+          "place": "Remote, 1-5 pm ET · Evolve Academy",
+          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
+        },
+        {
+          "date": "2027-01-13",
+          "end": "2027-01-13",
+          "kind": "class",
+          "name": "Class: Millumin Operator Fundamentals Workshop",
+          "note": "1-day in-person workshop, $500, not a Millumin certified course; lunch provided (evolveacademy.live).",
+          "place": "Las Vegas · Evolve Academy",
+          "url": "https://evolveacademy.live/product/millumin/"
+        },
+        {
+          "date": "2027-01-21",
+          "end": "2027-01-22",
+          "kind": "class",
+          "name": "Class: Analog Way LivePremier Level 1",
+          "note": "2-day in-person course, $1,200. Next date Apr 20-21.",
+          "place": "Orlando · Evolve Academy",
+          "url": "https://evolveacademy.live/product/live-premier-level-1/"
+        },
+        {
+          "date": "2027-01-25",
+          "end": "2027-01-26",
+          "kind": "class",
+          "name": "Class: Millumin Certified Training in New York (advanced)",
+          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. A second session runs Jan 28-29, 2027.",
+          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
+          "url": "https://millumin.com/nyc/"
+        },
+        {
+          "date": "2027-02-01",
+          "end": "2027-02-05",
+          "kind": "class",
+          "name": "Class: Aquilon Certified Operator Training, Level 3",
+          "note": "5-day Level 3 session (Level 1+2+3), $2,400; the listing shows 10 seats left (read Dec 13). Next Buford session Mar 1, 2027.",
+          "place": "Buford, GA · Analog Way Academy",
+          "url": "https://academy.analogway.com/in-person-certifications/nala---2027-02-01---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
+        },
+        {
+          "date": "2027-02-02",
+          "end": "2027-02-05",
+          "highlight": true,
+          "name": "ISE 2027",
+          "note": "First major show of 2027. Dates and venue from iseurope.org. Registration open; 1,751 exhibitors listed. Hours Tue-Thu 10:00-18:00, Fri 10:00-16:00.",
+          "place": "Fira Barcelona Gran Via, Barcelona"
+        },
+        {
+          "date": "2027-04-04",
+          "end": "2027-04-07",
+          "name": "NAB Show 2027",
+          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
+          "place": "Las Vegas Convention Center, Las Vegas"
+        },
+        {
+          "date": "2027-06-12",
+          "end": "2027-06-18",
+          "highlight": true,
+          "name": "InfoComm 2027 (exhibits Jun 16-18)",
+          "note": "Highlighted show. Education Jun 12-18, exhibits Jun 16-18. Year inferred from the page title.",
+          "place": "Orange County Convention Center, Orlando"
+        },
+        {
+          "date": "2027-09-10",
+          "end": "2027-09-13",
+          "name": "IBC2027",
+          "note": "Dates from show.ibc.org; no city or venue stated.",
+          "place": "Venue not yet stated"
+        }
+      ]
+    },
     {
       "kind": "daily",
       "date": "2027-01-01",
@@ -4531,158 +4641,6 @@
           "watch": "Vendor pre-show announcements in January, checked against each vendor's own page.",
           "what": "ISE's own site lists Integrated Systems Europe 2027 for Feb 2-5, 2027 at Fira Barcelona Gran Via, Barcelona.",
           "why": "It is the first big European show after LDI, so screen-processing, switching and AV-over-IP launches from the four screen-processing vendors you track are likely to be timed for it."
-        }
-      ],
-      "watch": [
-        {
-          "date": "2026-11-30",
-          "end": "2026-12-04",
-          "name": "AWS re:Invent 2026",
-          "note": "Watch for AWS Elemental / M&E live-cloud announcements ahead of the 2027 sports season.",
-          "place": "Las Vegas (Venetian, Caesars Forum, MGM Grand, Wynn)"
-        },
-        {
-          "date": "2026-12-02",
-          "end": "2026-12-08",
-          "name": "LDI 2026",
-          "note": "LDI's own page gives the week as Dec 2-8, 2026 and does not split the show floor from education. Watch for new LED rental tiles and processing launches.",
-          "place": "Las Vegas"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-11",
-          "kind": "class",
-          "name": "Class: Aquilon Certified Operator Training, Level 3",
-          "note": "5-day in-person certification (Levels 1+2+3), instructor Carl Houde. Requires the online course \"Aquilon from A to Z\". Price: contact Analog Way sales. Listing shows \"0 seats left / Full session\"; the detail page shows seat status N/A. Next Buford session: Feb 1, 2027 (Level 3, $2,400).",
-          "place": "Buford, GA · Analog Way Academy",
-          "url": "https://academy.analogway.com/in-person-certifications/nala---2026-12-07---livepremier-tm-presentation-systems---certification---level-3---u-s-a"
-        },
-        {
-          "date": "2026-12-07",
-          "end": "2026-12-07",
-          "kind": "class",
-          "name": "Class: PixelHue Remote Training",
-          "note": "4-hour beginner course with certification, $300, 1-5 pm ET. Exam is required before the in-person Advanced course. Next date Jan 11.",
-          "place": "Remote, 1–5 pm ET · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixelhue-remote-training/"
-        },
-        {
-          "date": "2027-01-13",
-          "end": "2027-01-13",
-          "kind": "class",
-          "name": "Class: Millumin Operator Fundamentals Workshop",
-          "note": "1-day in-person workshop, $500, no certification.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/millumin/"
-        },
-        {
-          "date": "2027-01-21",
-          "end": "2027-01-22",
-          "kind": "class",
-          "name": "Class: Analog Way LivePremier Level 1",
-          "note": "2-day in-person course, $1,200. Recommended: LivePremier from A to Z online course. Next date Apr 20–21.",
-          "place": "Orlando · Evolve Academy",
-          "url": "https://evolveacademy.live/product/live-premier-level-1/"
-        },
-        {
-          "date": "2027-01-25",
-          "end": "2027-01-26",
-          "kind": "class",
-          "name": "Class: Millumin Certified Training in New York (advanced)",
-          "note": "Advanced 2-day course, 9am-5pm, US$700, max 10 people. Certification exercise at the end; bring a Mac (macOS 11+). Topics include NDI, ATEM and PTZ control, hi-res LED, IP 2110. A second session runs Jan 28-29, 2027.",
-          "place": "New York, NY (AbelCine, Brooklyn) · Millumin",
-          "url": "https://millumin.com/nyc/"
-        },
-        {
-          "date": "2027-02-02",
-          "end": "2027-02-05",
-          "name": "ISE 2027",
-          "note": "Integrated Systems Europe, dates from iseurope.org.",
-          "place": "Fira Barcelona Gran Via, Barcelona"
-        },
-        {
-          "date": "2027-02-11",
-          "end": "2027-02-13",
-          "kind": "class",
-          "name": "Class: Pixera Operator Training",
-          "note": "3-day in-person course with Pixera Certified Operator test, $1,250. Next date Jun 19–21.",
-          "place": "Las Vegas · Evolve Academy",
-          "url": "https://evolveacademy.live/product/pixera/"
-        },
-        {
-          "date": "2027-04-04",
-          "end": "2027-04-07",
-          "name": "NAB Show 2027",
-          "note": "Show floor Apr 4-7; conferences and workshops from Apr 3 (nabshow.com).",
-          "place": "Las Vegas Convention Center, Las Vegas"
-        },
-        {
-          "date": "2027-06-12",
-          "end": "2027-06-18",
-          "name": "InfoComm 2027 (exhibits Jun 16-18)",
-          "note": "Education Jun 12-18, exhibits Jun 16-18. The year is inferred from the page title InfoComm 2027 (infocommshow.org).",
-          "place": "Orange County Convention Center, Orlando"
-        },
-        {
-          "date": "2027-09-10",
-          "end": "2027-09-13",
-          "name": "IBC2027",
-          "note": "Dates from show.ibc.org; the IBC pages read do not name a city or venue for 2027.",
-          "place": "Venue not yet stated"
-        }
-      ]
-    },
-    {
-      "kind": "daily",
-      "date": "2026-12-03",
-      "headline": "Quiet day",
-      "topline": "Quiet day: the only in-window update found is a Panasonic Media Production Suite release; LDI and AWS re:Invent continue.",
-      "items": [
-        {
-          "beat": "field",
-          "brief": "Panasonic lists Media Production Suite ver. 1.21.5 plus Image Adjust Pro 1.1.11 and Advanced Auto Framing 1.2.13.",
-          "category": "Software",
-          "date": "2026-12-03",
-          "id": "panasonic-media-production-suite-1-21-5",
-          "sources": [
-            {
-              "label": "Panasonic Connect",
-              "url": "https://pro-av.panasonic.net/en/whatsnew/"
-            }
-          ],
-          "status": "ship",
-          "status_label": "Software 1.21.5",
-          "tags": [
-            "software"
-          ],
-          "title": "Media Production Suite 1.21.5 and plug-in updates",
-          "vendor": "Panasonic Connect",
-          "watch": "Release notes on the Panasonic pages; the list entry gives titles and dates only.",
-          "what": "Panasonic's What's New list shows the Media Production Suite platform updated to ver. 1.21.5 on Dec 2, 2026, with the Image Adjust Pro plug-in at ver. 1.1.11 and the Advanced Auto Framing plug-in at ver. 1.2.13.",
-          "when": "Dec 2, 2026",
-          "why": "These are the camera-side image and framing tools for Panasonic PTZ and studio workflows, so anyone running them should check the release notes before the next show."
-        },
-        {
-          "beat": "field",
-          "brief": "LDI's own page gives the 2026 show as Dec 2-8; vendor launches to follow.",
-          "category": "Show news",
-          "id": "ldi-2026-continues-dec3",
-          "sources": [
-            {
-              "label": "LDI Show",
-              "url": "https://www.ldishow.com/"
-            }
-          ],
-          "status": "field",
-          "status_label": "Show underway",
-          "tags": [
-            "show-news"
-          ],
-          "title": "LDI 2026 runs through Dec 8",
-          "vendor": "LDI / Live Design",
-          "watch": "Vendor launch posts dated Dec 2 onward, verified against vendor pages before they run here.",
-          "what": "LDI's own page lists LDI 2026 as Dec 2-8, 2026 and does not split the show floor from education days.",
-          "why": "Rental LED tile and processor launches tend to land at LDI, so vendor posts this week may feed the next briefings."
         }
       ],
       "watch": [
